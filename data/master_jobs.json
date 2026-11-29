@@ -1,15 +1,57 @@
 {
   "metadata": {
-    "extracted_at": "2026-11-28T11:54:21.698289",
+    "extracted_at": "2026-11-29T11:40:53.830549",
     "model": "gpt-4o-mini",
-    "total_processed": 1201,
-    "duplicates_removed": 178,
-    "skipped_old": 14,
+    "total_processed": 1196,
+    "duplicates_removed": 175,
+    "skipped_old": 20,
     "skipped_empty": 0,
     "errors": 0,
-    "openai_calls": 220
+    "openai_calls": 185
   },
   "jobs": [
+    {
+      "job_title": "Registered Nurse / Registered Midwife",
+      "company": "St Anthony Clinic",
+      "location": "Gbaja Surulere, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Nurse",
+      "salary": "NGN200,000 - NGN200,000 / monthly",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-11-28",
+      "deadline": "2026-12-10",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/registered-nurse-registered-midwife-2476",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Male nurse assistant",
+      "company": "TSA",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Nurse",
+      "salary": "NGN80,000 - NGN100,000 / monthly",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-11-28",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/male-nurse-assistant-2475",
+      "_source": "medlocum"
+    },
     {
       "job_title": "Medical Laboratory Scientist",
       "company": "Unim Healthcare",
@@ -173,6 +215,50 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/psychosocial-support-worker-pss-royal-heritage-health-foundation",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Group Head, Marketing",
+      "company": "Foremost Radiology Consultants Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "₦750,000 - ₦1,000,000/month",
+      "experience": "15 - 18 years",
+      "qualification": "BSc",
+      "requirements": [
+        "Minimum of 15–18 years' proven experience in marketing, brand management, business development, or a related managerial role within a structured organization.",
+        "Minimum of B.Sc. or HND in Marketing, Business Administration, Mass Communication, or any related field. An M.Sc. or relevant professional certification will be an added advantage.",
+        "Proven track record of developing and implementing successful marketing strategies that drive brand awareness, customer acquisition, market penetration, and revenue growth.",
+        "Strong understanding of strategic marketing, brand positioning, market research, digital marketing, and customer relationship management.",
+        "Demonstrated ability to identify market opportunities, conduct competitor analysis, and develop strategies to improve organizational competitiveness.",
+        "Strong leadership and team management skills, with the ability to coordinate marketing activities across multiple locations and departments.",
+        "Excellent communication, presentation, negotiation, interpersonal, and stakeholder management skills.",
+        "Strong analytical, strategic thinking, and problem-solving abilities, with proficiency in marketing performance measurement and reporting.",
+        "Ability to work independently, manage multiple priorities, and deliver measurable results under pressure."
+      ],
+      "responsibilities": [
+        "Develop and implement the Company's overall marketing strategy in alignment with its corporate objectives, business growth plans, and revenue targets.",
+        "Provide strategic leadership and direction for marketing operations across all branches and business locations.",
+        "Develop and execute integrated marketing campaigns to strengthen brand awareness, increase market visibility, attract new patients, and promote the Company's diagnostic imaging services.",
+        "Establish and maintain a strong and consistent corporate brand identity across all marketing channels and customer touchpoints.",
+        "Identify new market opportunities, emerging trends, and potential business segments to drive market expansion and increase the Company's competitive advantage.",
+        "Build and maintain strategic relationships with corporate organizations, HMOs, insurance companies, hospitals, healthcare professionals, referral partners, and other key stakeholders.",
+        "Collaborate with the Corporate Sales and Business Development teams to drive corporate account acquisition, strengthen existing partnerships, and maximize revenue opportunities.",
+        "Establish marketing KPIs, monitor campaign performance, evaluate outcomes, and implement improvements to achieve set objectives.",
+        "Lead, supervise, and develop the marketing team, ensuring effective coordination, accountability, productivity, and achievement of departmental targets.",
+        "Work closely with other departments, particularly Operations, Customer Experience, and Corporate Sales, to ensure alignment of marketing initiatives with service delivery and customer expectations.",
+        "Prepare and present periodic marketing performance reports, campaign analysis, market intelligence, budget reports, and strategic recommendations to Management."
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-28",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/group-head-marketing-foremost-radiology-consultants-limited",
       "_source": "myjobmag"
     },
     {
@@ -2391,37 +2477,39 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Medical Laboratory Scientist",
-      "company": "MELSW Limited",
-      "location": "Benue, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
+      "job_title": "Business Development Consultant - Development of Tiered Patient Fee System",
+      "company": "DMMM - St. Joseph's Eye Hospital Mgbirichi",
+      "location": "Imo, Nigeria",
+      "job_type": "Contract",
+      "job_category": "Other",
       "salary": "",
-      "experience": "5 years",
+      "experience": "7",
       "qualification": "BSc",
       "requirements": [
-        "BMLS or equivalent recognised qualification",
-        "Full MLSCN registration and a current practising licence",
-        "At least five years’ post-registration clinical laboratory experience",
-        "Practical experience with analysers, microscopy, electrophoresis and blood transfusion procedures",
-        "Willingness to live in Olago or nearby",
-        "Experience with Mindray BS-230 or BA-88A analysers, laboratory setup or staff training is an advantage"
+        "BA/BSc/HND",
+        "7 years experience"
       ],
       "responsibilities": [
-        "Coordinate daily laboratory activities and maintain quality assurance",
-        "Perform investigations across clinical chemistry, haematology, microbiology, parasitology and serology",
-        "Support haemoglobin electrophoresis, blood grouping and compatibility testing",
-        "Operate and maintain laboratory analysers, manage records and supplies, and supervise support staff"
+        "Recommend workflow adjustments.",
+        "Propose digital and administrative systems needed for implementation.",
+        "Develop operational standard operating procedures (SOPs).",
+        "Develop governance structures for oversight of the fee system.",
+        "Recommend accountability and transparency mechanisms.",
+        "Develop monitoring indicators and reporting tools.",
+        "Define institutional roles and responsibilities.",
+        "Recommend audit and compliance measures.",
+        "Identify and assess financial, operational, reputational, ethical and social risks.",
+        "Propose practical mitigation measures for each identified risk.",
+        "Develop an implementation roadmap that includes pilot phase design, change management strategy, and capacity building."
       ],
       "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
+        "Apply via the Apply Now button for full details."
       ],
       "date_posted": "2026-11-26",
       "deadline": "",
       "contact_email": "",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-scientist-melsw-limited-1",
+      "apply_url": "https://www.myjobmag.com/job/business-development-consultant-development-of-tiered-patient-fee-system-at-dmmm-st-josephs-eye-hospital-mgbirichi-imo-state-nigeria",
       "_source": "myjobmag"
     },
     {
@@ -2964,6 +3052,40 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/clinical-research-manager-hrleverage-africa",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Medical Laboratory Scientist",
+      "company": "MELSW Limited",
+      "location": "Benue, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "",
+      "experience": "5 years",
+      "qualification": "BSc",
+      "requirements": [
+        "BMLS or equivalent recognised qualification",
+        "Full MLSCN registration and a current practising licence",
+        "At least five years’ post-registration clinical laboratory experience",
+        "Practical experience with analysers, microscopy, electrophoresis and blood transfusion procedures",
+        "Willingness to live in Olago or nearby",
+        "Experience with Mindray BS-230 or BA-88A analysers, laboratory setup or staff training is an advantage"
+      ],
+      "responsibilities": [
+        "Coordinate daily laboratory activities and maintain quality assurance",
+        "Perform investigations across clinical chemistry, haematology, microbiology, parasitology and serology",
+        "Support haemoglobin electrophoresis, blood grouping and compatibility testing",
+        "Operate and maintain laboratory analysers, manage records and supplies, and supervise support staff"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-26",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-scientist-melsw-limited-1",
       "_source": "myjobmag"
     },
     {
@@ -5019,41 +5141,6 @@
       "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/sonographer-lily-hospitals-limited-3",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Biomedical Engineer",
-      "company": "Lily Hospitals Limited",
-      "location": "Benin, Edo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "structure",
-      "experience": "2 - 3 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "2 - 3 years experience"
-      ],
-      "responsibilities": [
-        "Install, inspect, maintain, troubleshoot, and repair medical equipment and devices.",
-        "Carry out routine preventive and corrective maintenance of biomedical equipment.",
-        "Ensure medical equipment is safe, functional, and readily available for clinical use.",
-        "Identify equipment faults and implement appropriate corrective measures.",
-        "Maintain accurate records of equipment maintenance, repairs, and servicing.",
-        "Coordinate equipment calibration, testing, and performance assessments.",
-        "Liaise with equipment vendors and service providers for technical support.",
-        "Train healthcare personnel on the proper use and handling of medical equipment.",
-        "Monitor equipment performance and recommend replacement or upgrades where necessary.",
-        "Ensure compliance with relevant safety standards and hospital policies."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-24",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/biomedical-engineer-lily-hospitals-limited-3",
       "_source": "myjobmag"
     },
     {
@@ -8123,48 +8210,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://medlocumjobs.com/jobs/lead-physiologist-cardiology-2396",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Nurses",
-      "company": "Ezzycares Specialist Hospital",
-      "location": "Enugu, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-19",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/nurses-2395",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Medical Officer (Oncology)",
-      "company": "Ascentech Services Limited",
-      "location": "Nsukka, Enugu, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "NGN350,000 / monthly",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-19",
-      "deadline": "2026-11-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/medical-officer-oncology-2394",
       "_source": "medlocum"
     },
     {
@@ -11904,6 +11949,48 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Medical Officer (Oncology)",
+      "company": "Ascentech Services Limited",
+      "location": "Nsukka, Enugu, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "N350,000 Net Monthly",
+      "experience": "",
+      "qualification": "Medical Degree (MD or DO) from a recognised institution.",
+      "requirements": [
+        "Board certification or eligibility in Medical Oncology or a related oncology specialty.",
+        "Relevant clinical experience in oncology and radiotherapy.",
+        "Strong knowledge of oncology treatment protocols, evidence-based practices, and patient outcome monitoring.",
+        "Experience in clinical audits, quality assurance, and multidisciplinary team collaboration.",
+        "Excellent communication, leadership, patient counselling, and interpersonal skills.",
+        "Familiarity with current oncology technologies, treatment advancements, and research.",
+        "Membership or active involvement in relevant professional oncology organisations (e.g., ASCO or ASTRO) is an added advantage."
+      ],
+      "responsibilities": [
+        "Perform target organ contouring and ensure accurate CT simulations for radiotherapy treatment planning.",
+        "Conduct follow-up consultations and monitor patients' progress after treatment.",
+        "Assess patients, interpret laboratory and radiology results, and develop appropriate clinical management plans.",
+        "Provide clinical guidance on cancer management, including radiotherapy, chemotherapy, and surgical interventions.",
+        "Counsel patients and caregivers on treatment options, possible side effects, and lifestyle modifications.",
+        "Obtain informed consent while ensuring patient dignity, confidentiality, and safety.",
+        "Participate in tumour board meetings, clinical audits, departmental meetings, and medical seminars.",
+        "Drive continuous quality improvement initiatives and ensure compliance with clinical and infection control standards.",
+        "Support staff development through training and Continuing Medical Education (CME) programmes.",
+        "Collaborate with the Marketing and Operations teams to improve patient experience and support health education initiatives.",
+        "Participate in clinical research and the evaluation of emerging oncology technologies and treatment modalities."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-18",
+      "deadline": "2026-12-30",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/993272/medical-officer-oncology-at-ascentech-services-lim.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
       "job_title": "Lead Pathologist",
       "company": "African Medical Centre of Excellence (AMCE)",
       "location": "Abuja, Nigeria",
@@ -12582,88 +12669,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/992859/assistant-technical-officer-primary-health-care-ba.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Dental Assistant / Dental Therapist",
-      "company": "Glisten Dental Clinic",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Dentist",
-      "salary": "₦100,000 - ₦150,000/month",
-      "experience": "2 - 5 years",
-      "qualification": "BA/BSc/HND, OND",
-      "requirements": [
-        "Diploma or degree in Dental Therapy, Dental Surgery Assistance or a relevant qualification.",
-        "Relevant clinical experience is an advantage.",
-        "Good communication and interpersonal skills.",
-        "Excellent organisational skills and attention to detail.",
-        "Knowledge of dental procedures, instrument handling and sterilisation protocols.",
-        "Ability to work effectively within a multidisciplinary team.",
-        "Professional attitude, punctuality and willingness to learn.",
-        "Valid professional registration/licence where applicable to the role."
-      ],
-      "responsibilities": [
-        "Assist dentists during dental procedures and provide efficient chairside support.",
-        "Prepare dental instruments, materials and treatment rooms.",
-        "Perform proper cleaning, disinfection and sterilisation of dental instruments.",
-        "Maintain strict infection prevention and control standards.",
-        "Prepare and reassure patients before and during treatment.",
-        "Provide post-treatment instructions as directed by the dentist.",
-        "Maintain accurate clinical records and assist with patient documentation.",
-        "Monitor dental materials, equipment and clinical inventory.",
-        "Ensure the clinic maintains a clean, organised and professional clinical environment.",
-        "Contribute to excellent patient care and overall clinic operations."
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-18",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/dental-assistant-dental-therapist-glisten-dental-clinic",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Patient Services & Administrative Officer",
-      "company": "Harmony 360 Health",
-      "location": "Ibadan, Oyo",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦50,000 - ₦100,000/month",
-      "experience": "2 years",
-      "qualification": "OND",
-      "requirements": [
-        "OND",
-        "Others",
-        "2 years experience"
-      ],
-      "responsibilities": [
-        "Welcome patients and families warmly and professionally.",
-        "Register new patients and update existing patient information in the electronic health record (EHR) system.",
-        "Manage patient check-in, check-out, and appointment scheduling.",
-        "Respond to telephone calls, WhatsApp messages, and general patient enquiries.",
-        "Provide accurate information about clinic services, operating hours, and appointment procedures.",
-        "Coordinate patient flow and communicate waiting times or delays appropriately.",
-        "Maintain a clean, organized, and welcoming reception area.",
-        "Communicate applicable service fees to patients.",
-        "Receive and accurately record patient payments through approved payment channels.",
-        "Issue receipts and maintain accurate transaction records.",
-        "Record payments and outstanding balances in the clinic management system.",
-        "Reconcile daily transactions and prepare end-of-shift cashier reports.",
-        "Escalate payment discrepancies promptly.",
-        "Measure and document vital signs, including temperature, pulse, respiratory rate, blood pressure, oxygen saturation, height, and weight."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-18",
-      "deadline": "",
-      "contact_email": "careers@harmony360health.com",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/patient-services-administrative-officer-harmony-360-health",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Pharmacist",
@@ -14447,15 +14452,19 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Medical Laboratory Technician",
+      "job_title": "Front Desk Attendant",
       "company": "Peak Diagnostic Services Limited",
       "location": "Lagos, Nigeria",
       "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
+      "job_category": "Other",
       "salary": "₦100,000 - ₦150,000/month",
       "experience": "1 year",
-      "qualification": "rn",
-      "requirements": [],
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "BA/BSc/HND",
+        "1 year experience",
+        "Knowledgeable and responsible with hospitality personality"
+      ],
       "responsibilities": [],
       "how_to_apply": [
         "Email the address shown on the original listing.",
@@ -14463,39 +14472,9 @@
       ],
       "date_posted": "2026-11-16",
       "deadline": "",
-      "contact_email": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-technician-peak-diagnostic-services-limited-8",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Territory Sales Officer - Healthcare",
-      "company": "Sovereign Quint Iddeas Limited",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦200,000 - ₦300,000/month",
-      "experience": "2 years",
-      "qualification": "BA/BSc/HND, OND",
-      "requirements": [
-        "B.Sc./HND Medical Sciences/Life Sciences/marketing",
-        "OND degree holders in medical sciences and BSc/HND in marketing can be considered with 3 years and above cognate sales experience in healthcare sales/marketing",
-        "Minimum of 1-2 years’ cognate field sales experience preferably in Healthcare/Medical consumables and device sales",
-        "Proficiency in MS Office (basic level) and CRM sales automation platforms"
-      ],
-      "responsibilities": [
-        "Manage existing customers and seek new business opportunities",
-        "Develop excellent customer relationships and implement effective territory sales/marketing strategies to grow revenue"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-16",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/territory-sales-officer-healthcare-abuja-sovereign-quint-iddeas-limited-3",
+      "apply_url": "https://www.myjobmag.com/job/front-desk-attendant-peak-diagnostic-services-limited",
       "_source": "myjobmag"
     },
     {
@@ -15684,6 +15663,48 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/protection-and-mhpss-project-officer-sahei-gender-development-initiative",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Business Development Executive, HealthTech (EMR, Medical Devices and Telemedicine)",
+      "company": "a Reputable Company",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "₦200,000 - ₦300,000/month",
+      "experience": "5 - 8 years",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "5 to 8 years' or more experience in HealthTech sales, medical-device sales, EMR or EHR systems, pharmaceutical sales or hospital solutions",
+        "Strong understanding of hospital operations, clinical workflows and healthcare IT systems",
+        "Proven track record of selling enterprise healthcare solutions with long sales cycles",
+        "Strong presentation, negotiation and consultative selling skills",
+        "Experience engaging senior healthcare decision-makers such as hospital directors, consultants and procurement heads",
+        "Familiarity with telemedicine platforms, diagnostics equipment or hospital infrastructure solutions",
+        "MBA or relevant postgraduate qualification"
+      ],
+      "responsibilities": [
+        "Drive sales of EMR systems, telemedicine platforms and medical devices to hospitals, clinics and healthcare groups.",
+        "Identify, engage and close enterprise deals with hospital management, medical directors, procurement units and IT departments.",
+        "Lead end-to-end sales cycles including prospecting, product demonstrations, clinical walkthroughs, negotiation and contract closure.",
+        "Build relationships with doctors, hospital administrators, pharmacists, lab directors and HMO representatives.",
+        "Develop and execute territory and account-based sales strategies for healthcare institutions.",
+        "Conduct product presentations and clinical demonstrations tailored to hospital workflows and regulatory requirements.",
+        "Manage implementation handover with technical and onboarding teams to ensure smooth deployment.",
+        "Develop strategic partnerships with hospitals, diagnostic chains, government health agencies and private providers.",
+        "Monitor healthcare-technology trends, competitor offerings and regulatory developments.",
+        "Achieve and exceed quarterly revenue targets for enterprise healthcare accounts."
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-12",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/business-development-executive-healthtech-emr-medical-devices-and-telemedicine",
       "_source": "myjobmag"
     },
     {
@@ -19213,6 +19234,45 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Biomedical Engineer",
+      "company": "Lily Hospitals Limited",
+      "location": "Benin City, Edo, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Other",
+      "salary": "structure",
+      "experience": "Minimum of 2–3 years' relevant experience in biomedical engineering, preferably in a hospital or healthcare setting.",
+      "qualification": "Bachelor's degree (B.Sc./B.Eng.) in Biomedical Engineering, Electrical/Electronic Engineering, or a related discipline.",
+      "requirements": [
+        "High level of integrity, professionalism, and accountability.",
+        "Ability to work under pressure and respond promptly to equipment emergencies.",
+        "Willingness to work flexible hours when required.",
+        "Strong commitment to equipment safety, quality assurance, and patient care.",
+        "Ability to comply with organisational policies and procedures."
+      ],
+      "responsibilities": [
+        "Install, inspect, maintain, troubleshoot, and repair medical equipment and devices.",
+        "Carry out routine preventive and corrective maintenance of biomedical equipment.",
+        "Ensure medical equipment is safe, functional, and readily available for clinical use.",
+        "Identify equipment faults and implement appropriate corrective measures.",
+        "Maintain accurate records of equipment maintenance, repairs, and servicing.",
+        "Coordinate equipment calibration, testing, and performance assessments.",
+        "Liaise with equipment vendors and service providers for technical support.",
+        "Train healthcare personnel on the proper use and handling of medical equipment.",
+        "Monitor equipment performance and recommend replacement or upgrades where necessary.",
+        "Ensure compliance with relevant safety standards and hospital policies."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-09",
+      "deadline": "2026-11-30",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/988092/biomedical-engineer-at-lily-hospitals-limited.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
       "job_title": "Medical Physicist (Nuclear Medicine)",
       "company": "African Medical Centre of Excellence (AMCE)",
       "location": "Abuja, Nigeria",
@@ -19515,6 +19575,36 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/987250/emergency-department-ed-resident-doctor-at-cedarcr.html",
       "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Dental Surgery Assistant",
+      "company": "a Dental Clinic",
+      "location": "Ogba, Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Dentist",
+      "salary": "",
+      "experience": "None",
+      "qualification": "BSc",
+      "requirements": [
+        "Relevant dental nursing/DSA training or qualification.",
+        "Ability to assist dentists during clinical procedures.",
+        "Knowledge of sterilisation, infection control and clinical hygiene.",
+        "Good patient care and communication skills.",
+        "Professional, reliable, attentive and willing to learn.",
+        "Preferably residing within or close to Ogba/Ikeja.",
+        "Recent graduates are encouraged to apply."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-09",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/dental-surgery-assistant",
+      "_source": "myjobmag"
     },
     {
       "job_title": "Registered Orthopaedic Nurse",
@@ -29280,6 +29370,33 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "General Dentist (Abuja)",
+      "company": "Zoom Exclusive Dental Care",
+      "location": "Abuja, Nigeria",
+      "job_type": "",
+      "job_category": "Dentist",
+      "salary": "N350,000 - N400,000 monthly, plus annual accommodation allowance, paid leave, and other benefits.",
+      "experience": "at least two years of post-graduation experience, completed housemanship",
+      "qualification": "BDS-qualified dentist",
+      "requirements": [
+        "BDS-qualified dentist",
+        "at least two years of post-graduation experience",
+        "completed housemanship",
+        "valid practising licence"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-10-13",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/973674/general-dentist-abuja-at-zoom-exclusive-dental-car.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
       "job_title": "Medical Laboratory Technician",
       "company": "St Dominic Catholic Hospital",
       "location": "Nigeria",
@@ -31060,186 +31177,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/967588/histopathology-scientist-at-clinix-healthcare-nige.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Medical Doctor",
-      "company": "International Medical Corps (IMC)",
-      "location": "Borno",
-      "job_type": "Full-time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "2+ years relevant clinical work",
-      "qualification": "bsc",
-      "requirements": [
-        "Medical degree (primary care physician) with a valid license to practice",
-        "Board certified or equivalent (board eligible)",
-        "Experience in primary health care, maternal and child health, obstetrics/gynecology, communicable and non-communicable diseases and emergency/outbreak response",
-        "Previous NGO experience preferred",
-        "Excellent organizational skills",
-        "Ability to handle multiple tasks in a high-pressure environment",
-        "Excellent communications skills",
-        "Self-motivation skills",
-        "Sound judgment and decision-making skills",
-        "Ability to cope with stressful situations",
-        "Fluency in local languages and English is preferred"
-      ],
-      "responsibilities": [
-        "Provide high quality clinical care based on patient history and physical examination",
-        "Conduct daily rounds on patients and monitor their progress",
-        "Advise on further testing or advanced care",
-        "Initiate case discussions and training",
-        "Identify staff training gaps and provide training as needed",
-        "Participate in 24-hour health service delivery",
-        "Ensure adherence to Infection Prevention and Control measures",
-        "Provide health education to patients and the community"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-09-29",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medicalworldnigeria.com/post/Medical-Doctor-at-International-Medical-Corps-IMC?pid=78537",
-      "_source": "medicalworldnigeria"
-    },
-    {
-      "job_title": "Anaesthetic Nurse",
-      "company": "Benin Medical Care and Diagnostic Centre",
-      "location": "Benin City, Edo",
-      "job_type": "Full-time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "Minimum of 2–3 years' relevant clinical experience",
-      "qualification": "bsc",
-      "requirements": [
-        "Registered Nurse (RN) qualification",
-        "Valid registration and practising licence with the Nursing and Midwifery Council of Nigeria (NMCN)",
-        "Relevant post-basic qualification or certification in Perioperative/Theatre Nursing, Anaesthetic Nursing or a related speciality is an advantage",
-        "Current knowledge of anaesthetic procedures, patient monitoring and emergency care"
-      ],
-      "responsibilities": [
-        "Prepare and assess patients before anaesthesia and surgery",
-        "Assist the anaesthetist with induction, maintenance and recovery from anaesthesia",
-        "Monitor patients' vital signs and clinical condition throughout anaesthesia",
-        "Provide appropriate post-anaesthetic care, monitor recovery and ensure safe patient handover",
-        "Prepare, check, clean and maintain anaesthetic equipment, medications and supplies",
-        "Maintain strict infection prevention, patient safety and theatre standards",
-        "Accurately document patient care, anaesthetic procedures and relevant clinical observations",
-        "Communicate effectively with anaesthetists, surgeons, nurses and other healthcare professionals",
-        "Maintain patient confidentiality and comply with hospital policies"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-09-29",
-      "deadline": "2026-10-20",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medicalworldnigeria.com/post/Anaesthetic-Nurse-at-Benin-Medical-Care?pid=78539",
-      "_source": "medicalworldnigeria"
-    },
-    {
-      "job_title": "HR Officer",
-      "company": "a Reputable Company - Ellasot Consulting",
-      "location": "Port Harcourt, Rivers, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Other",
-      "salary": "N130,000 - N180,000 / month",
-      "experience": "in recruitment and candidate assessment.",
-      "qualification": "ond",
-      "requirements": [
-        "Bachelor's Degree / HND in Human Resources Management, Business Administration, Industrial Relations, Psychology, or a related field.",
-        "Minimum of 2 years' professional HR experience.",
-        "Good understanding of general HR operations and the employee lifecycle.",
-        "Practical experience in recruitment and candidate assessment.",
-        "Experience in onboarding, employee administration, employee relations, performance management, or related HR functions.",
-        "Strong written and verbal communication skills.",
-        "Excellent organizational and time-management abilities, with the capacity to manage multiple priorities."
-      ],
-      "responsibilities": [
-        "Support the implementation and administration of HR policies, procedures, and processes.",
-        "Manage and maintain accurate employee records, personnel files, HR databases, and other HR documentation.",
-        "Support recruitment activities, including sourcing, CV screening, candidate assessments, interviews, shortlisting, and interview coordination.",
-        "Liaise with hiring managers and relevant stakeholders to understand staffing requirements and support recruitment activities.",
-        "Coordinate onboarding, induction, probation, confirmation, and exit processes.",
-        "Prepare employment letters, HR correspondence, reports, trackers, and other HR documentation.",
-        "Support day-to-day employee relations and respond to routine HR enquiries.",
-        "Assist with leave, attendance, payroll inputs, and other employee administration.",
-        "Support the implementation of performance management processes and maintain relevant documentation.",
-        "Assist with employee engagement, welfare, training, and development initiatives.",
-        "Support the preparation of HR reports and provide accurate information for management decision-making.",
-        "Monitor employee documentation and HR processes to ensure they remain accurate, complete, and up to date.",
-        "Assist with HR audits, compliance activities, and internal reviews.",
-        "Maintain confidentiality and exercise sound judgment when handling employee and organizational information.",
-        "Identify opportunities to improve HR processes, systems, templates, and overall employee experience.",
-        "Stay informed about current HR practices, workplace trends, and developments relevant to the Nigerian employment environment.",
-        "Provide general HR support across different assignments and priorities as required."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-09-29",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/966553/hr-officer-at-a-reputable-company-ellasot-consulti.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Staff Nurse / Staff Midwife",
-      "company": "the Enugu State College of Education (Technical)",
-      "location": "Enugu, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "Grade CONTEDISS 7",
-      "experience": "",
-      "qualification": "NRN plus NRM; registered with the Nursing and Midwife Council of Nigeria (NMCN)",
-      "requirements": [
-        "Must possess an NRN plus NRM",
-        "Must be registered with the Nursing and Midwife Council of Nigeria (NMCN)"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-09-29",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/966947/staff-nurse-staff-midwife-at-the-enugu-state-colle.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Nurse / First Aider",
-      "company": "Habrams Energy Services Limited",
-      "location": "Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "n,",
-      "experience": "Practical competency in the applicable inspection, NDT, QA/QC, HSE or technical discipline",
-      "qualification": "rn",
-      "requirements": [
-        "Relevant academic/professional qualifications for the position",
-        "Valid and verifiable certifications, where applicable",
-        "Demonstrable and relevant industry experience",
-        "Practical competency in the applicable inspection, NDT, QA/QC, HSE or technical discipline",
-        "Experience in Oil & Gas, industrial, construction, fabrication, inspection or integrity-management environments is required as applicable to the position."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-09-29",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/966613/nurse-first-aider-at-habrams-energy-services-limit.html",
       "_source": "hotnigerianjobs"
     }
   ]
