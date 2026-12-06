@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "extracted_at": "2026-12-05T11:57:30.928424",
+    "extracted_at": "2026-12-06T11:35:37.013774",
     "model": "gpt-4o-mini",
-    "total_processed": 1136,
+    "total_processed": 1129,
     "duplicates_removed": 168,
-    "skipped_old": 24,
+    "skipped_old": 32,
     "skipped_empty": 0,
     "errors": 0,
-    "openai_calls": 219
+    "openai_calls": 171
   },
   "jobs": [
     {
@@ -30,6 +30,49 @@
       "contact_phone": "",
       "apply_url": "https://medlocumjobs.com/jobs/medical-doctor-2546",
       "_source": "medlocum"
+    },
+    {
+      "job_title": "Primary Health Care PHC Nurse",
+      "company": "Pinnacle of Aid and Relief Organization",
+      "location": "Borno, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "2 years",
+      "qualification": "BSc",
+      "requirements": [
+        "Registered Nurse (RN) / Registered Midwife (RM) / Double Qualified (RN/RM) from a recognized School / College of Nursing",
+        "Valid practicing license / registration with Nursing and Midwifery Council of Nigeria (NMCN) is required",
+        "Minimum 2 year relevant experience in a hospital, PHC, or NGO (Internship / NYSC counts)",
+        "Good knowledge of ANC, delivery, immunization, IMNCI, malaria case management, and emergency care",
+        "Ability to work in rural / field setting and live in Damboa full-time, including night shifts / on-call",
+        "Fluent in English and Hausa. Kanuri is a strong advantage.",
+        "Good clinical skills, empathy, honesty, and respect for patient confidentiality",
+        "Computer literacy (basic data entry) is an advantage"
+      ],
+      "responsibilities": [
+        "Provide outpatient care, triage, nursing assessment, and treatment of common illnesses according to protocols",
+        "Provide maternal and child health services: ANC, PNC, delivery support, postnatal care, immunization, and family planning",
+        "Administer medications, IV fluids, injections, wound dressing, and basic emergency care",
+        "Provide emergency response to disease outbreaks e.g cholera, measles, diphtheria, Ebola and others",
+        "Monitor vital signs, manage patient observation, and ensure proper patient documentation",
+        "Support infection prevention and control (IPC), sterilization, and safe waste management",
+        "Carry out clinical management of Rape and referrals for case management to other implementing partners",
+        "Support nutrition screening, malaria case management, and referral of severe/complicated cases",
+        "Conduct health education, community outreach, and support mobile clinic activities",
+        "Supervise and mentor CHEWs, CHPs, and other junior staff as needed",
+        "Maintain accurate nursing records, registers, and daily / weekly reports",
+        "Perform another responsibilities as may be assigned"
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-05",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/primary-health-care-phc-nurse-pinnacle-of-aid-and-relief-organization",
+      "_source": "myjobmag"
     },
     {
       "job_title": "Medical Officer",
@@ -117,6 +160,51 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/nutrition-officer-grow-strong-foundation-gsf-2",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Chief Technology Officer",
+      "company": "ISN Medical",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "Location",
+      "qualification": "Professional Certificate",
+      "requirements": [],
+      "responsibilities": [
+        "Develop and execute the organisation's technology strategy and roadmap.",
+        "Align technology investments and initiatives with business priorities.",
+        "Establish technology standards, policies and governance frameworks.",
+        "Oversee technology risks, cybersecurity and information security.",
+        "Advise executive management on technology opportunities, investments and risks.",
+        "Lead the organisation's digital transformation and automation agenda.",
+        "Identify opportunities to improve business processes through technology.",
+        "Oversee business requirements gathering and solution design.",
+        "Drive adoption of digital solutions and ensure they deliver intended business outcomes.",
+        "Promote continuous improvement through technology and process innovation.",
+        "Manage the ICT project and automation portfolio.",
+        "Prioritise initiatives based on business value, resources and strategic importance.",
+        "Oversee project delivery, implementation partners, risks and dependencies.",
+        "Ensure appropriate testing, deployment, change management and post-implementation support.",
+        "Monitor project performance and benefits realisation.",
+        "Oversee the reliability, availability and performance of ICT infrastructure and business applications.",
+        "Ensure effective ICT service delivery, incident management and technical support.",
+        "Oversee enterprise platforms including ERP, CRM, Microsoft 365, SENRI and other business applications.",
+        "Ensure effective systems integration, data management and operational reporting.",
+        "Drive improvements in service quality, system performance and operational continuity.",
+        "Manage relationships with technology vendors and implementation partners.",
+        "Monitor vendor performance and contractual service commitments.",
+        "Evaluate technology solutions and procurement proposals."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-05",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/chief-technology-officer-isn-medical",
       "_source": "myjobmag"
     },
     {
@@ -1118,39 +1206,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Counselor Tester - Taraba",
-      "company": "Ekklesiyar Yan'uwa a Nigeria (EYN PROJECT)",
-      "location": "Taraba, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "2 - 3 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "OND",
-        "Professional Certificate"
-      ],
-      "responsibilities": [
-        "Support scale-up of the community-level implementation of integrated HIV and TB surge strategies aimed at maximizing HIV case finding efficiencies based on the 95:95:95 strategies.",
-        "Support same-day linkage and enrolment in care for identified HIV-positive adult, adolescent, and paediatric clients at the community level.",
-        "Work closely with the Technical Leads to provide HIV Counselling, Testing, and referrals/linkages to the health facilities.",
-        "Support the community-level implementation of differentiated service delivery and other program strategies to reduce treatment interruption and address specific client needs in EYN-supported treatment locations.",
-        "Support the implementation of quality improvement initiatives in the delivery of comprehensive and integrated adult, adolescent, and paediatric HIV services in supported communities.",
-        "Support the implementation of targeted interventions for special populations aimed at improving treatment outcomes (paediatrics, adolescents and young girls and men, etc.) in supported communities.",
-        "Participate in the generation and use of data to guide decision-making and program improvement at state and facility levels."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-04",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/counselor-tester-taraba-ekklesiyar-yan-uwa-a-nigeria-eyn-project",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Counselor Tester",
       "company": "Ekklesiyar Yan'uwa a Nigeria (EYN PROJECT)",
       "location": "Yobe, Nigeria",
@@ -1227,6 +1282,39 @@
       "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/senior-medical-officer-practice-manager-hifu-and-womens-health-services-alfred-amp-victoria-associates",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Counselor Tester - Taraba",
+      "company": "Ekklesiyar Yan'uwa a Nigeria (EYN PROJECT)",
+      "location": "Taraba, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "2 - 3 years",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "OND",
+        "Professional Certificate"
+      ],
+      "responsibilities": [
+        "Support scale-up of the community-level implementation of integrated HIV and TB surge strategies aimed at maximizing HIV case finding efficiencies based on the 95:95:95 strategies.",
+        "Support same-day linkage and enrolment in care for identified HIV-positive adult, adolescent, and paediatric clients at the community level.",
+        "Work closely with the Technical Leads to provide HIV Counselling, Testing, and referrals/linkages to the health facilities.",
+        "Support the community-level implementation of differentiated service delivery and other program strategies to reduce treatment interruption and address specific client needs in EYN-supported treatment locations.",
+        "Support the implementation of quality improvement initiatives in the delivery of comprehensive and integrated adult, adolescent, and paediatric HIV services in supported communities.",
+        "Support the implementation of targeted interventions for special populations aimed at improving treatment outcomes (paediatrics, adolescents and young girls and men, etc.) in supported communities.",
+        "Participate in the generation and use of data to guide decision-making and program improvement at state and facility levels."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-04",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/counselor-tester-taraba-ekklesiyar-yan-uwa-a-nigeria-eyn-project",
       "_source": "myjobmag"
     },
     {
@@ -2455,42 +2543,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Senior Medical Officer",
-      "company": "Cypresshill Hospital",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "₦500,000 - ₦750,000/month",
-      "experience": "4 years",
-      "qualification": "ond",
-      "requirements": [
-        "Conduct thorough medical assessments and examinations of patients.",
-        "Diagnose and treat various medical conditions, injuries, and illnesses.",
-        "Develop and implement personalized treatment plans for patients.",
-        "Prescribe medications and monitor patient responses.",
-        "Perform medical procedures and surgeries as required.",
-        "Educate patients and their families about medical conditions and treatments.",
-        "Maintain accurate and up-to-date medical records for all patients.",
-        "Collaborate with multidisciplinary healthcare teams to coordinate patient care.",
-        "Stay informed about advancements in medical practices and treatments.",
-        "Adhere to medical protocols, standards, and regulations.",
-        "Mornings and night shifts with alternate weekends",
-        "4yrs and above working experience",
-        "Post-Nysc preferred"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/senior-medical-officer-cypresshill-hospital-1",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Medical Lab Scientist - Chemistry Major and Med Lab Tech",
       "company": "Cypresshill Hospital",
       "location": "Lagos, Nigeria",
@@ -2527,6 +2579,42 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/medical-lab-scientist-chemistry-major-and-med-lab-tech-cypresshill-hospital-1",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Medical Officer",
+      "company": "Cypresshill Hospital",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "₦500,000 - ₦750,000/month",
+      "experience": "4 years",
+      "qualification": "ond",
+      "requirements": [
+        "Conduct thorough medical assessments and examinations of patients.",
+        "Diagnose and treat various medical conditions, injuries, and illnesses.",
+        "Develop and implement personalized treatment plans for patients.",
+        "Prescribe medications and monitor patient responses.",
+        "Perform medical procedures and surgeries as required.",
+        "Educate patients and their families about medical conditions and treatments.",
+        "Maintain accurate and up-to-date medical records for all patients.",
+        "Collaborate with multidisciplinary healthcare teams to coordinate patient care.",
+        "Stay informed about advancements in medical practices and treatments.",
+        "Adhere to medical protocols, standards, and regulations.",
+        "Mornings and night shifts with alternate weekends",
+        "4yrs and above working experience",
+        "Post-Nysc preferred"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-03",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-medical-officer-cypresshill-hospital-1",
       "_source": "myjobmag"
     },
     {
@@ -3006,47 +3094,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/medical-officers-standard-specialist-hospital",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Technical Associate",
-      "company": "Excellence Community Education Welfare Scheme Ltd/Gte (ECEWS)",
-      "location": "Bayelsa, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Public Health",
-      "salary": "",
-      "experience": "3",
-      "qualification": "BSc",
-      "requirements": [
-        "MBBS",
-        "Bachelor of Pharmacy (B.Pharm)",
-        "B.Sc Nursing or similar degree with at least 3 years' public health experience.",
-        "Familiarity with Nigerian public sector health systems, NGOs and CBOs is required.",
-        "Familiarity with programming for key populations is required.",
-        "Good understanding of AYP peer-led interventions and DSD.",
-        "Excellent communication and interpersonal skills.",
-        "Demonstrated ability to work collaboratively in a multidisciplinary team environment and manage multiple priorities effectively.",
-        "Strong analytical and problem-solving skills, with the ability to develop innovative solutions to challenges in program implementation.",
-        "Passion for improving the health and well-being of adolescents and young people, with a commitment to gender equity and inclusion."
-      ],
-      "responsibilities": [
-        "Provide technical and programmatic support in the management of infectious diseases at facility and community level.",
-        "Support inventory management and the timely requests, distribution, and rational use of pharmaceuticals, including ARVs, PrEP, and other related medications at the facility and community levels.",
-        "Support service providers to optimize adherence support for clients receiving treatment.",
-        "Provide medication adherence counseling, address drug interactions, and promote patient education on HIV treatment.",
-        "Facilitate capacity building for peer navigators, ISPs and other community staff on commodity management and correct use of health products.",
-        "Work with facility management, implementing partners and other relevant stakeholders to coordinate supply and service delivery.",
-        "Support the development of knowledge management products, including best practice documents and success stories, and share lessons learned with stakeholders.",
-        "Perform other duties as assigned."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/technical-associate-excellence-community-education-welfare-scheme-ltd-gte-ecews",
       "_source": "myjobmag"
     },
     {
@@ -6882,39 +6929,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/999547/case-worker-at-royal-heritage-health-foundation-rh.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Radiographer",
-      "company": "IRIMA Hospital Ltd",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Allied Health",
-      "salary": "₦150,000 - ₦200,000/month",
-      "experience": "1 - 2 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BSc or HND in Radiography or Medical Imaging",
-        "Valid registration and practicing license from the Radiographers Registration Board of Nigeria (RRBN)",
-        "Minimum of 1 to 2 years' experience (fresh, well-trained graduates may be considered)",
-        "Good knowledge of radiation protection practice",
-        "Professional, patient-friendly and reliable"
-      ],
-      "responsibilities": [
-        "Perform general X-ray examinations and position patients correctly",
-        "Operate and maintain the X-ray machine and follow radiation safety rules",
-        "Ensure image quality, and record and store patient images and results",
-        "Work with doctors and the radiologist to support diagnosis",
-        "Keep the imaging room clean, safe and well organized"
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/radiographer-irima-hospital-ltd",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Registered Nurse / Registered Midwife",
@@ -13856,46 +13870,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Patient Services & Administrative Officer",
-      "company": "Harmony 360 Health",
-      "location": "Ibadan, Oyo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦50,000 - ₦100,000/month",
-      "experience": "2 years",
-      "qualification": "OND",
-      "requirements": [
-        "OND",
-        "Others",
-        "2 years experience"
-      ],
-      "responsibilities": [
-        "Welcome patients and families warmly and professionally.",
-        "Register new patients and update existing patient information in the electronic health record (EHR) system.",
-        "Manage patient check-in, check-out, and appointment scheduling.",
-        "Respond to telephone calls, WhatsApp messages, and general patient enquiries.",
-        "Provide accurate information about clinic services, operating hours, and appointment procedures.",
-        "Coordinate patient flow and communicate waiting times or delays appropriately.",
-        "Maintain a clean, organized, and welcoming reception area.",
-        "Communicate applicable service fees to patients.",
-        "Receive and accurately record patient payments through approved payment channels.",
-        "Issue receipts and maintain accurate transaction records.",
-        "Record payments and outstanding balances in the clinic management system.",
-        "Reconcile daily transactions and prepare end-of-shift cashier reports.",
-        "Escalate payment discrepancies promptly.",
-        "Measure and document vital signs, including temperature, pulse, respiratory rate, blood pressure, oxygen saturation, height, and weight."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-18",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/patient-services-administrative-officer-harmony-360-health",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Pharmacist",
       "company": "Medics Partners Multi-specialist",
       "location": "Elegushi Beach, Lagos, Nigeria",
@@ -15249,6 +15223,28 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/territory-sales-officer-healthcare-abuja-sovereign-quint-iddeas-limited-3",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Medical Laboratory Technician",
+      "company": "Peak Diagnostic Services Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "₦100,000 - ₦150,000/month",
+      "experience": "1 year",
+      "qualification": "rn",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-16",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-technician-peak-diagnostic-services-limited-8",
       "_source": "myjobmag"
     },
     {
@@ -29496,199 +29492,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/970814/clinical-research-manager-at-fidson-healthcare-plc.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Pharmacy Technician",
-      "company": "DrugFresh Pharmacy",
-      "location": "Elegushi Beach, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "N250,000 - N300,000 per month",
-      "experience": "",
-      "qualification": "rn",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "2026-10-20",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/969642/pharmacy-technician-at-drugfresh-pharmacy.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Aesthetic Nurse",
-      "company": "Mumtaaz Med Spa Clinic",
-      "location": "Abuja, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "relevant qualifications",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "09079301977",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/969748/aesthetic-nurse-at-mumtaaz-med-spa-clinic.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Dental Nurse",
-      "company": "Mumtaaz Med Spa Clinic",
-      "location": "Abuja, Nigeria",
-      "job_type": "",
-      "job_category": "Dentist",
-      "salary": "",
-      "experience": "",
-      "qualification": "relevant qualifications",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "09079301977",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/969746/dental-nurse-at-mumtaaz-med-spa-clinic.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Radiographer",
-      "company": "Reddington Multi-specialist Hospital",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Allied Health",
-      "salary": "Competitive / Negotiable salary",
-      "experience": "",
-      "qualification": "B.Sc. in Radiography or a related qualification.",
-      "requirements": [
-        "Valid professional registration/license where applicable.",
-        "Good communication, technical, and patient-care skills.",
-        "Ability to work effectively in a fast-paced healthcare environment.",
-        "Professional, compassionate, and patient-centred approach."
-      ],
-      "responsibilities": [
-        "Perform X-rays and other diagnostic imaging procedures as required.",
-        "Prepare patients and explain imaging procedures clearly.",
-        "Operate and maintain radiography equipment safely and effectively.",
-        "Ensure proper radiation protection and safety standards are followed.",
-        "Maintain accurate patient records and prepare imaging reports as required."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/970206/radiographer-at-reddington-multispecialist-hospita.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Consultant Radiologist",
-      "company": "Reddington Multi-specialist Hospital",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Doctor",
-      "salary": "Competitive / Negotiable salary",
-      "experience": "in diagnostic imaging and reporting",
-      "qualification": "Fellowship qualification in Radiology",
-      "requirements": [
-        "Valid practicing license",
-        "Proven experience in diagnostic imaging and reporting",
-        "Strong communication and interpersonal skills",
-        "Commitment to high-quality patient care and clinical excellence"
-      ],
-      "responsibilities": [
-        "Interpret and report a wide range of diagnostic imaging investigations including X- rays, CT scans, MRI, ultrasound, and mammography.",
-        "Ensure accurate, timely, and high-quality diagnostic reports.",
-        "Supervise and support radiographers and other imaging staff where necessary.",
-        "Maintain proper documentation and compliance with clinical and regulatory standards."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/970203/consultant-radiologist-at-reddington-multispeciali.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Sales Engineer (IVD / Clinical Chemistry)",
-      "company": "Sancare Biomedical Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Other",
-      "salary": "n,",
-      "experience": "3 years",
-      "qualification": "BSc/HND in Medical Laboratory Science, Biomedical Science, Biochemistry, Microbiology, Biomedical Engineering, or related fields",
-      "requirements": [
-        "2–3 years of experience in IVD, laboratory diagnostics, medical equipment, or diagnostic reagents",
-        "Good knowledge of clinical chemistry and laboratory workflows",
-        "Experience with biochemistry analyzers and/or chemistry reagents is highly preferred",
-        "Existing relationships with diagnostic laboratories, hospitals, distributors, or laboratory managers in Nigeria is a strong advantage",
-        "Good communication, negotiation, and customer relationship skills",
-        "Willing to travel within Nigeria",
-        "Ability to work independently and achieve sales targets",
-        "Good English communication skills"
-      ],
-      "responsibilities": [
-        "Develop and maintain customer relationships in hospitals, diagnostic laboratories and medical institutions",
-        "Promote clinical chemistry reagents and biochemistry analyzers",
-        "Conduct customer visits, product presentations, and demonstrations",
-        "Follow up on quotations, purchase orders and payments",
-        "Support analyzer installation, basic troubleshooting, and customer training",
-        "Maintain customer relationships and provide after-sales support",
-        "Collect market intelligence and competitor information",
-        "Work closely with the BSBE China team to develop the Nigerian market"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/969824/sales-engineer-ivd-clinical-chemistry-at-sancare-b.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Esthetician",
-      "company": "Mumtaaz Med Spa Clinic",
-      "location": "Abuja, Nigeria",
-      "job_type": "",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "",
-      "qualification": "relevant qualifications",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-06",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "09079301977",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/969750/esthetician-at-mumtaaz-med-spa-clinic.html",
       "_source": "hotnigerianjobs"
     }
   ]
