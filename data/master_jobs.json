@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "extracted_at": "2026-12-12T18:04:43.882359",
+    "extracted_at": "2026-12-13T17:11:07.938012",
     "model": "gpt-4o-mini",
-    "total_processed": 1112,
-    "duplicates_removed": 163,
-    "skipped_old": 21,
+    "total_processed": 1103,
+    "duplicates_removed": 161,
+    "skipped_old": 30,
     "skipped_empty": 0,
     "errors": 0,
-    "openai_calls": 202
+    "openai_calls": 167
   },
   "jobs": [
     {
@@ -3917,6 +3917,45 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Local Government Area Coordinator (Ungogo and Kumbotso)",
+      "company": "Nutrition International",
+      "location": "Kano, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Healthcare Management",
+      "salary": "",
+      "experience": "5",
+      "qualification": "rn",
+      "requirements": [
+        "At least a bachelor's degree in Human Nutrition, Nursing/Midwifery or Public Health from a recognized institution.",
+        "General understanding of maternal, newborn Health and Nutrition, and Child Health landscape in Northern Nigeria with at least 5 years of fieldwork experience.",
+        "Updated knowledge of child health and nutrition policies and guidelines in Nigeria.",
+        "Strong analytical, technical and reporting skills.",
+        "Strong knowledge of local governance structures and community dynamics within the LGA.",
+        "Excellent communication, facilitation, and report-writing skills.",
+        "Ability to work with diverse stakeholders, including government, community leaders, and frontline workers.",
+        "Fluency in English and Hausa, knowledge of other local languages spoken in Kano State is an advantage."
+      ],
+      "responsibilities": [
+        "Support LGA teams in developing detailed workplans and activity timelines for MNCHW.",
+        "Coordinate with LGA government counterparts, partners, and stakeholders to align roles, resources, and messaging.",
+        "Facilitate logistics planning, including procurement of materials, training of frontline workers, and community mobilization strategies.",
+        "Monitor community mobilization activities including town announcers, radio jingles, etc.",
+        "Provide hands-on guidance and supportive supervision to health workers and volunteers during MNCHW activities.",
+        "Monitor service delivery points to ensure quality, equity of Child Survival interventions at community and LGA levels.",
+        "Support the rollout of post-event coverage surveys, including data collection, analysis, and reporting of service uptake and gaps.",
+        "Work with LGA teams and stakeholders to review survey findings and address gaps in service delivery."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-10",
+      "deadline": "2026-12-17",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1006055/local-government-area-coordinator-ungogo-kumbotso.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
       "job_title": "Cosmetologist",
       "company": "Nova Plus Pharmacy",
       "location": "Lagos, Nigeria",
@@ -4019,6 +4058,68 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1005760/protection-officer-sgbv-srh-at-care-initiative.html",
       "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Nutrition Screener",
+      "company": "Medecins Du Monde",
+      "location": "Borno, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "₦300,000 - ₦400,000/month",
+      "experience": "2 years",
+      "qualification": "OND",
+      "requirements": [
+        "OND",
+        "Others",
+        "2 years of experience in a healthcare/medical setting"
+      ],
+      "responsibilities": [
+        "Screen children aged 6 to 59 months and pregnant and lactating women for acute malnutrition",
+        "Record results accurately and provide nutrition counseling",
+        "Refer malnourished individuals to appropriate nutrition services",
+        "Calibrate scales and maintain measuring equipment",
+        "Provide health education on infant and young child feeding"
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-10",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/nutrition-screener-medecins-du-monde-2",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Clinician / Community Health Officer (CHO) - Bama",
+      "company": "Medecins Du Monde",
+      "location": "Borno, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Public Health",
+      "salary": "₦400,000 - ₦500,000/month",
+      "experience": "2 years",
+      "qualification": "OND",
+      "requirements": [
+        "BA/BSc/HND",
+        "OND",
+        "Professional Certificate"
+      ],
+      "responsibilities": [
+        "Provide adult and paediatric consultations at the Bama mobile clinic",
+        "Assess, diagnose and treat patients within professional scope and protocols",
+        "Support triage and identify patients who need referrals",
+        "Document all care accurately",
+        "Contribute to integrated primary health care for IDPs, returnees and host communities"
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-10",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/clinician-community-health-officer-cho-bama-medecins-du-monde",
+      "_source": "myjobmag"
     },
     {
       "job_title": "Fertility Counsellor",
@@ -4949,61 +5050,53 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Registrar Mobile Clinic - Bama",
-      "company": "Medecins Du Monde",
-      "location": "Borno, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "₦300,000 - ₦400,000/month",
-      "experience": "2 years",
-      "qualification": "OND",
-      "requirements": [
-        "NCE",
-        "OND"
-      ],
-      "responsibilities": [
-        "Carry out day-to-day collection and entry of health data into MdM’s databases",
-        "Ensure data accuracy and confidentiality",
-        "Maintain a clean recording area",
-        "Coordinate data collection across various departments",
-        "Update patient records",
-        "Ensure the timely availability of data tools",
-        "Participate in internal and external referrals",
-        "Support mobile clinic operations",
-        "Attend relevant meetings"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-09",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/registrar-mobile-clinic-bama-medecins-du-monde",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Referral Nurse - Katsina",
+      "job_title": "Medical Supervisor - Katsina",
       "company": "Medecins Du Monde",
       "location": "Katsina, Nigeria",
       "job_type": "Full Time",
-      "job_category": "Nurse",
+      "job_category": "Other",
+      "salary": "₦750,000 - ₦1,000,000/month",
+      "experience": "3 years",
+      "qualification": "BA/BSc/HND, MBA/MSc/MA, Others",
+      "requirements": [
+        "BA/BSc/HND",
+        "MBA/MSc/MA",
+        "Others"
+      ],
+      "responsibilities": [
+        "Ensure high-quality implementation of MdM-supported services within Ministry of Health primary health facilities.",
+        "Collaborate with MoH authorities, MdM’s technical teams, community structures, UN/INGO partners, and other stakeholders to improve service delivery.",
+        "Ensure effective implementation of the health program in MoH facilities.",
+        "Lead and supervise the integration of SRH, GBV, MHPSS and Nutrition services into the PHC service package."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-09",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/medical-supervisor-katsina-medecins-du-monde",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Nutrition Officer",
+      "company": "Medecins Du Monde",
+      "location": "Katsina, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Public Health",
       "salary": "₦500,000 - ₦750,000/month",
       "experience": "3 years",
       "qualification": "BA/BSc/HND",
       "requirements": [
         "BA/BSc/HND",
-        "Others"
+        "3 years experience"
       ],
       "responsibilities": [
-        "Coordinate all nutrition and medical referrals from MdM-supported facilities to appropriate higher-level health facilities and stabilization centers.",
-        "Serve as the primary link between MdM field teams, OTP sites, and referral facilities, ensuring timely communication and seamless patient transition.",
-        "Personally receive and accompany referred patients at referral facilities, track their management, and ensure they receive appropriate and timely care.",
-        "Maintain a comprehensive, up-to-date referral register and ensure counter-referral documentation is received and filed for every case.",
-        "Collect, computerize, and analyze weekly referral data and submit reports to the Medical Supervisor.",
-        "Trace defaulters and patients lost to follow-up after referral in collaboration with community nutrition volunteers and the MEAL team.",
-        "Attend relevant internal MdM meetings and external health coordination meetings as directed by the Medical Supervisor."
+        "Support and monitor the implementation of nutrition activities within the Integrated Health and Nutrition program.",
+        "Lead the implementation of nutrition interventions at supported facilities and community levels.",
+        "Work collaboratively with the Medical Supervisor to align nutrition and clinical service delivery.",
+        "Conduct routine monitoring of all nutrition-related activities."
       ],
       "how_to_apply": [
         "Apply via the Apply Now button for full details."
@@ -5012,7 +5105,7 @@
       "deadline": "",
       "contact_email": "",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/referral-nurse-katsina-medecins-du-monde",
+      "apply_url": "https://www.myjobmag.com/job/nutrition-officer-katsina-medecins-du-monde",
       "_source": "myjobmag"
     },
     {
@@ -5930,6 +6023,50 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Beauty Therapist (Massage, Skincare & Wellness Specialist)",
+      "company": "Quaillan Company Ltd",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "₦150,000 - ₦200,000/month",
+      "experience": "3 - 5 years",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "Proven experience as a Beauty Therapist, Spa Therapist, or in a similar role.",
+        "Good practical knowledge of massage, facials, waxing, manicure, pedicure, and body treatments.",
+        "Relevant beauty therapy training or certification is an added advantage.",
+        "Excellent communication and interpersonal skills.",
+        "Good personal hygiene, grooming, and professional conduct.",
+        "Ability to understand clients' needs and recommend suitable treatments.",
+        "Attention to detail and a passion for beauty and wellness.",
+        "Ability to work independently and as part of a team.",
+        "Willingness to learn new techniques and improve professional skills.",
+        "Must be reliable, punctual, courteous, and client-focused."
+      ],
+      "responsibilities": [
+        "Perform different types of body massages and relaxation treatments.",
+        "Provide facial treatments, deep cleansing, and basic skincare services.",
+        "Carry out professional waxing and hair removal services.",
+        "Perform manicure and pedicure treatments.",
+        "Provide body scrubs, exfoliation, and body polishing treatments.",
+        "Offer other beauty, spa, and wellness treatments within their area of competence.",
+        "Advise clients on suitable beauty treatments and skincare routines.",
+        "Maintain cleanliness and proper hygiene of treatment rooms, tools, and equipment.",
+        "Ensure clients feel comfortable and receive excellent customer service.",
+        "Keep up with current beauty, skincare, and wellness trends."
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-08",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/beauty-therapist-massage-skincare-and-wellness-specialist-quaillan-company-ltd",
+      "_source": "myjobmag"
+    },
+    {
       "job_title": "Roving Sexual Reproductive Health Manager",
       "company": "The International Rescue Committee (IRC)",
       "location": "Maiduguri, Borno, Nigeria",
@@ -6464,49 +6601,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1003273/sonographer-at-jibsray-nigeria-limited.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Physiotherapist",
-      "company": "a Reputable Company",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "2 - 4 years",
-      "qualification": "BSc",
-      "requirements": [
-        "Bachelor’s degree or higher in Physiotherapy from an accredited institution.",
-        "Valid professional registration/licensure as required in Nigeria.",
-        "Interested Candidate must have completed NYSC programme.",
-        "Clinical expertise in physiotherapy, including patient assessment, diagnosis, treatment planning, and rehabilitation.",
-        "Strong skills in manual therapy techniques, therapeutic exercise prescription, and use of appropriate modalities and equipment.",
-        "Ability to communicate clearly and empathetically with patients, families, and colleagues, with strong interpersonal and counseling skills.",
-        "Effective time management, case prioritization, and organizational skills to handle a varied patient caseload.",
-        "Commitment to evidence-based practice, professional ethics, and continuous learning through courses, workshops, or certifications.",
-        "Comfort working in an on-site clinical environment in Lagos, with readiness to collaborate in a multidisciplinary team.",
-        "Experience in outpatient or orthopedic physiotherapy settings."
-      ],
-      "responsibilities": [
-        "Assess patients’ physical conditions, review medical histories, and perform physical examinations.",
-        "Develop individualized treatment plans.",
-        "Deliver manual therapy and exercise-based interventions.",
-        "Monitor progress and adjust treatment as needed.",
-        "Educate patients on rehabilitation programs and injury prevention.",
-        "Document assessments and treatments accurately.",
-        "Maintain high standards of safety and patient care.",
-        "Collaborate with other healthcare professionals.",
-        "Support clinic initiatives to enhance service quality and promote patient engagement."
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-07",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/physiotherapist-4",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Midwife",
@@ -8007,45 +8101,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1002008/mental-health-and-psychosocial-support-mhpss-offic.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Medical Lab Scientist - Chemistry Major and Med Lab Tech",
-      "company": "Cypresshill Hospital",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "₦200,000 - ₦300,000/month",
-      "experience": "3 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Proficient in using hematology analyzer, semi-auto chemistry analyzer, FIA immunoassay machine, ISE machine, ABG analyzer, and lab incubator",
-        "Minimum of 3 years working experience"
-      ],
-      "responsibilities": [
-        "Maintaining accurate, complete health care records and reports",
-        "Monitoring, reporting, recording changes and escalating critical values in patient laboratory results",
-        "Storing and setting up laboratory equipment",
-        "Collecting blood, tissue, and other samples from patients",
-        "Labeling and preparing samples for testing",
-        "Performing routine tests and analyzing samples",
-        "Recording test data and results in patients' medical records",
-        "Using and maintaining laboratory equipment, such as microscopes and cell counters",
-        "Discussing results and findings with physicians or supervisors",
-        "Maintaining quality control of samples and adhering to laboratory standards",
-        "Maintaining accurate records and reporting data",
-        "Matching blood for transfusions",
-        "Testing for drug levels in the blood"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-lab-scientist-chemistry-major-and-med-lab-tech-cypresshill-hospital-1",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Mental Health and Psychosocial Support (MHPSS) Officer",
@@ -10674,42 +10729,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/radiographer-irima-hospital-ltd",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Laboratory Scientist",
-      "company": "Unim Healthcare",
-      "location": "Cross River, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "2 - 3 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "OND",
-        "Minimum of 2–3 years of relevant work experience in a clinical laboratory setting."
-      ],
-      "responsibilities": [
-        "Perform routine and specialized laboratory tests in areas such as hematology, microbiology, clinical chemistry and immunology.",
-        "Collect, label, and process biological specimens (blood, urine, sputum, etc.) in line with safety protocols.",
-        "Operate and maintain laboratory equipment and instruments.",
-        "Analyze test results and validate findings for accuracy before releasing reports.",
-        "Work closely with physicians and other healthcare professionals to interpret lab results.",
-        "Maintain proper documentation, patient records, and laboratory logs.",
-        "Adhere strictly to infection control and biosafety guidelines.",
-        "Participate in quality control and quality assurance programs.",
-        "Assist in training new staff or interns when needed."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-28",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-scientist-unim-healthcare",
       "_source": "myjobmag"
     },
     {
@@ -29213,261 +29232,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/974311/senior-optometrist-at-a-reputable-eye-clinic-gcons.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Pharmacist",
-      "company": "Medplus Limited",
-      "location": "Apapa, Ikeja, Ikorodu, Ikoyi, Lekki, Opebi, and Victoria Island - Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "",
-      "experience": "in retail pharmacy is a plus",
-      "qualification": "ond",
-      "requirements": [
-        "Bachelor's Degree in Pharmacy or a related field",
-        "Pharmacist license and registration with the relevant regulatory body",
-        "Strong knowledge of pharmaceutical products, drug interactions, and proper medication usage",
-        "Skills in dispensing prescriptions and compounding medications",
-        "Experience in providing medication counseling and customer service",
-        "Excellent communication and interpersonal skills",
-        "Attention to detail and strong organizational skills",
-        "Ability to work on-site in Lagos and adapt to a dynamic retail environment"
-      ],
-      "responsibilities": [
-        "dispensing prescriptions",
-        "providing medication counseling and advice to customers",
-        "managing inventory",
-        "ensuring compliance with pharmaceutical regulations",
-        "compounding medications",
-        "conducting medical reviews",
-        "offering free consultations",
-        "providing customer service to ensure patient satisfaction"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/973732/pharmacist-at-medplus-limited-7-openings.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Aesthetic Nurse",
-      "company": "Dermaoaks Aesthetics & Laser Clinic",
-      "location": "Gbagada, Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "n,",
-      "experience": "in staff supervision, HR administration, operational management, performance monitoring and implementation of workplace policies.",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/974178/aesthetic-nurse-at-dermaoaks-aesthetics-laser-clin.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Nurse Aesthetician",
-      "company": "Dermasthetics Wellness Centre",
-      "location": "Lekki Phase 1, Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "N350,000 monthly + performance incentives",
-      "experience": "2",
-      "qualification": "rn",
-      "requirements": [
-        "Registered Nurse with valid professional licence.",
-        "Minimum 2 years experience in aesthetics",
-        "Strong knowledge of skincare and treatments",
-        "Excellent clinical judgement and attention to detail",
-        "Outstanding communication and interpersonal skills",
-        "High level of professionalism and discretion",
-        "Experience with HN/VIP clients is an advantage",
-        "Ability to work independently and with doctors."
-      ],
-      "responsibilities": [
-        "Client consultations, skin assessments and treatment evaluations",
-        "Develop personalised treatment plans",
-        "Perform esthetic procedures within scope of training and competence",
-        "Monitor clients before, during and after treatment",
-        "Maintain accurate and confidential client records",
-        "Ensure infection control, hygiene and sanitation",
-        "Maintain treatment rooms and equipment",
-        "Encourage follow-ups",
-        "Collaborate with the medical team and escalate concerns",
-        "Maintain the clinic's luxury image and standards."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/974026/nurse-aesthetician-at-dermasthetics-wellness-centr.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Nurse",
-      "company": "Aster Bloom Academy",
-      "location": "Benin City, Edo, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "ond",
-      "requirements": [
-        "Interested applicant(s) should possess relevant qualifications and experience."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/973957/nurse-at-aster-bloom-academy.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Aesthetician",
-      "company": "Dermasthetics Wellness Centre",
-      "location": "Lekki Phase 1, Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Other",
-      "salary": "N250,000 monthly + performance incentives",
-      "experience": "Stay updated on skincare products, techniques and trends",
-      "qualification": "Relevant qualification or certification in Aesthetic Beauty Therapy Cosmetology or related fields",
-      "requirements": [
-        "Strong skincare knowledge and product",
-        "Excellent communication and interpersonal skills",
-        "High personal grooming and professional",
-        "Discretion and client confidentiality",
-        "Customer-service and client-retention skills",
-        "Ability to work independently and as part of a team",
-        "Experience with premium clients is an advantage."
-      ],
-      "responsibilities": [
-        "Skin consultations and client assessments",
-        "Deep cleansing facials, chemical peels, hydrafacials",
-        "Recommend treatments and home-care products",
-        "Ensure rooms, tools and equipment are clean and sanitized",
-        "Provide a warm, decent and personalized experience",
-        "Stay updated on skincare products, techniques and trends",
-        "Support treatment and retail sales targets",
-        "Promote clinic services professionally",
-        "Follow health, safety and hygiene standards",
-        "Work with the medical and aesthetic team",
-        "Maintain a polished appearance and represent the clinic's beauty image."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/974029/aesthetician-at-dermasthetics-wellness-centre.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "General Dentist",
-      "company": "Zoom Exclusive Dental Care",
-      "location": "Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Dentist",
-      "salary": "N350,000 - N400,000 monthly, plus annual accommodation allowance, paid leave, and other benefits.",
-      "experience": "at least two years of post-graduation experience",
-      "qualification": "BDS-qualified dentist, completed housemanship, valid practising licence",
-      "requirements": [
-        "BDS-qualified dentist",
-        "at least two years of post-graduation experience",
-        "completed housemanship",
-        "valid practising licence"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/973676/general-dentist-lagos-at-zoom-exclusive-dental-car.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "General Dentist (Abuja)",
-      "company": "Zoom Exclusive Dental Care",
-      "location": "Abuja, Nigeria",
-      "job_type": "",
-      "job_category": "Dentist",
-      "salary": "N350,000 - N400,000 monthly, plus annual accommodation allowance, paid leave, and other benefits.",
-      "experience": "at least two years of post-graduation experience, completed housemanship",
-      "qualification": "BDS-qualified dentist",
-      "requirements": [
-        "BDS-qualified dentist",
-        "at least two years of post-graduation experience",
-        "completed housemanship",
-        "valid practising licence"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/973674/general-dentist-abuja-at-zoom-exclusive-dental-car.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Dental Surgery Assistant",
-      "company": "Zoom Exclusive Dental Care",
-      "location": "Abuja, Nigeria",
-      "job_type": "",
-      "job_category": "Dentist",
-      "salary": "N200,000 - N250,000 monthly, plus paid leave and other benefits.",
-      "experience": "2 years",
-      "qualification": "ND in Dental Surgery Assistance",
-      "requirements": [
-        "At least two years of hands-on experience",
-        "Valid practising licence",
-        "Chairside assistance",
-        "Infection-control",
-        "Sterilisation",
-        "Clinical preparation",
-        "Patient care",
-        "Team-working skills"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-10-13",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/973672/dental-surgery-assistant-at-zoom-exclusive-dental.html",
       "_source": "hotnigerianjobs"
     }
   ]
