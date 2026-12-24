@@ -1,15 +1,482 @@
 {
   "metadata": {
-    "extracted_at": "2026-12-23T09:57:21.904127",
+    "extracted_at": "2026-12-24T10:01:31.064233",
     "model": "gpt-4o-mini",
     "total_processed": 1010,
-    "duplicates_removed": 184,
-    "skipped_old": 17,
+    "duplicates_removed": 173,
+    "skipped_old": 12,
     "skipped_empty": 0,
     "errors": 0,
-    "openai_calls": 217
+    "openai_calls": 210
   },
   "jobs": [
+    {
+      "job_title": "Pharmacist",
+      "company": "Maciland Group of Hospitals",
+      "location": "Ijegun-Ikotun, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Pharmacist",
+      "salary": "",
+      "experience": "",
+      "qualification": "relevant qualification",
+      "requirements": [],
+      "responsibilities": [
+        "To manage the hospital pharmacy."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011468/pharmacist-at-maciland-group-of-hospitals.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Community Health Extension Worker (CHEW)",
+      "company": "Maciland Group of Hospitals",
+      "location": "Bariga, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Public Health",
+      "salary": "Accommodation within hospital premises.",
+      "experience": "with pharmaceuticals, dispensing, and drug management.",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [
+        "To manage a pharmacy within a hospital."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011467/community-health-extension-worker-chew-at-maciland.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Consultant Obstetrician & Gynaecologist",
+      "company": "CarePoint Hospitals",
+      "location": "Egbeda, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "package.",
+      "experience": "Minimum of 3 years' post-fellowship experience as a Consultant Obstetrician & Gynaecologist.",
+      "qualification": "MBBS or an equivalent recognised medical qualification.",
+      "requirements": [
+        "Full registration with the Medical and Dental Council of Nigeria (MDCN).",
+        "Valid annual practising licence.",
+        "Fellowship in Obstetrics and Gynaecology (FMCOG, FWACS or an equivalent recognised qualification).",
+        "Demonstrable experience in managing routine and high-risk pregnancies, obstetric emergencies and complex gynaecological cases.",
+        "Proven competence in obstetric and gynaecological surgical procedures, including Caesarean sections.",
+        "Strong clinical judgement, communication, leadership and interpersonal skills.",
+        "Ability to work effectively under pressure and as part of a multidisciplinary team."
+      ],
+      "responsibilities": [
+        "Conduct comprehensive antenatal, obstetric and gynaecological assessments.",
+        "Provide specialist management of normal and high-risk pregnancies.",
+        "Manage obstetric emergencies, including postpartum haemorrhage, pre-eclampsia, eclampsia and obstructed labour.",
+        "Perform and supervise Caesarean sections and other relevant obstetric and gynaecological procedures.",
+        "Diagnose and manage gynaecological conditions, including fibroids, menstrual disorders, infertility, endometriosis and pelvic infections.",
+        "Provide intrapartum and postnatal care, ensuring appropriate monitoring and management of maternal complications.",
+        "Provide family planning and contraceptive counselling.",
+        "Collaborate with Paediatricians, Anaesthetists, Midwives and other healthcare professionals to ensure comprehensive patient care.",
+        "Supervise, mentor and support Medical Officers and other clinical team members.",
+        "Participate in clinical audits, quality improvement initiatives and patient safety programmes.",
+        "Maintain accurate and timely clinical documentation and patient records.",
+        "Ensure compliance with professional, ethical and regulatory standards.",
+        "Participate in clinical meetings, departmental activities and continuous professional development.",
+        "Contribute to the development and implementation of clinical protocols and departmental guidelines.",
+        "Participate in on-call duties and clinical rosters as required."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2026-12-31",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011418/consultant-obstetrician-gynaecologist-at-carepoint.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Resident Medical Officer (Family Medicine)",
+      "company": "Alliance Hospital and Services Limited",
+      "location": "Abuja, FCT, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "",
+      "qualification": "MBBS or MBChB (or equivalent) from a recognized institution",
+      "requirements": [
+        "Full registration with the Medical and Dental Council of Nigeria (MDCN) and a current, valid annual practicing license",
+        "NYSC Discharge or Exemption Certificate",
+        "Evidence of passing the Primary Fellowship Examination of either the National Postgraduate Medical College of Nigeria (NPMCN) or the West African College of Physicians/Surgeons (WACP/WACS) is an advantage / required per specialty",
+        "Strong diagnostic and clinical reasoning skills",
+        "High ethical standards",
+        "Effective communication",
+        "Commitment to continuous medical education"
+      ],
+      "responsibilities": [
+        "Provide comprehensive inpatient, outpatient, and emergency medical care within assigned clinical rotations",
+        "Participate actively in daily ward rounds, outpatient clinics, surgical/procedural sessions, and on-call duties",
+        "Maintain accurate, timely, and confidential electronic/physical medical records in compliance with hospital protocols",
+        "Actively engage in structured academic activities, including grand rounds, clinical case presentations, journal clubs, and mortality/morbidity reviews",
+        "Collaborate with multidisciplinary healthcare teams (nurses, pharmacists, laboratory scientists, and allied health professionals) to ensure optimal patient outcomes",
+        "Fulfill all continuous clinical assessments and training milestones required for specialist progression"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011383/resident-medical-officer-family-medicine-at-allian.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Laboratory Technician",
+      "company": "Maciland Group of Hospitals",
+      "location": "Bariga, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "Accommodation within hospital premises.",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [
+        "To offer laboratory services within a hospital environment."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011462/laboratory-technician-at-maciland-group-of-hospita.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Physiotherapist",
+      "company": "Westcare Specialist Hospital",
+      "location": "Ejigbo, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Allied Health",
+      "salary": "N450,000 / Month",
+      "experience": "3",
+      "qualification": "Bachelor's Degree (B.Sc.) in Physiotherapy",
+      "requirements": [
+        "Bachelor's Degree (B.Sc.) in Physiotherapy from a recognised institution",
+        "1-3 years experience",
+        "Must be duly registered with the Medical Rehabilitation Therapists (Registration) Board of Nigeria (MRTB)",
+        "Must possess a valid practising licence",
+        "Must have successfully completed the compulsory NYSC programme",
+        "Excellent communication, interpersonal and patient-management skills",
+        "Ability to work effectively with other healthcare professionals",
+        "Applicants must be staying at Ejigbo and its environs."
+      ],
+      "responsibilities": [
+        "Conduct physical assessments and evaluate patients' mobility, muscle strength, joint movement and physical functionality.",
+        "Develop and implement individualised physiotherapy treatment and rehabilitation plans.",
+        "Provide therapeutic exercises and treatments to patients recovering from injuries, surgeries, strokes and other physical conditions.",
+        "Administer appropriate treatment techniques, including manual therapy, mobility training and electrotherapy where indicated.",
+        "Assist patients in improving their movement, balance, coordination, strength and overall physical independence.",
+        "Educate patients and their caregivers on prescribed exercises, posture correction and injury prevention.",
+        "Monitor and document patients' progress, adjusting treatment plans where necessary.",
+        "Collaborate with doctors, nurses and other healthcare professionals to ensure effective patient care.",
+        "Maintain accurate and up-to-date patient treatment records.",
+        "Ensure proper handling, maintenance and cleanliness of physiotherapy equipment.",
+        "Provide guidance on the use of assistive devices such as walking frames, crutches and wheelchairs.",
+        "Observe professional ethics, patient confidentiality and hospital policies at all times."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2026-12-27",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011433/physiotherapist-at-westcare-specialist-hospital.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Radiographer",
+      "company": "Perez MedCare Hospital",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "",
+      "experience": "1 - 2 years",
+      "qualification": "BSc",
+      "requirements": [
+        "Bachelor’s degree or HND in Radiography from a recognised institution.",
+        "Current registration and valid practising licence with the Radiographers Registration Board of Nigeria (RRBN).",
+        "1–2 years’ relevant work experience is preferred.",
+        "Good knowledge of radiographic techniques and radiation safety.",
+        "Ability to operate diagnostic imaging equipment.",
+        "Excellent communication and interpersonal skills.",
+        "Strong attention to detail and commitment to patient care.",
+        "Ability to work independently and as part of a multidisciplinary team.",
+        "Willingness to work shifts when required."
+      ],
+      "responsibilities": [
+        "Performing diagnostic imaging procedures, including X-rays and other available radiological examinations.",
+        "Operating and maintaining radiographic equipment safely and efficiently.",
+        "Ensuring proper patient positioning and image quality.",
+        "Applying radiation protection principles and ensuring patient and staff safety.",
+        "Preparing patients for imaging procedures and explaining the processes.",
+        "Maintaining accurate patient records and imaging documentation.",
+        "Ensuring proper handling, storage and retrieval of imaging records.",
+        "Carrying out routine equipment checks and reporting faults promptly.",
+        "Working collaboratively with doctors, nurses and other healthcare professionals.",
+        "Ensuring compliance with hospital policies, professional ethics and relevant regulatory standards."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/radiographer-perez-medcare-hospital-7",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant Obstetrician & Gynaecologist",
+      "company": "CarePoint Hospitals Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "package.",
+      "experience": "3 years",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "MBBS or an equivalent recognised medical qualification",
+        "Full registration with the Medical and Dental Council of Nigeria (MDCN)",
+        "Valid annual practising licence",
+        "Fellowship in Obstetrics and Gynaecology (FMCOG, FWACS or an equivalent recognised qualification)",
+        "Minimum of 3 years' post-fellowship experience as a Consultant Obstetrician & Gynaecologist"
+      ],
+      "responsibilities": [
+        "Conduct comprehensive antenatal, obstetric and gynaecological assessments.",
+        "Provide specialist management of normal and high-risk pregnancies.",
+        "Manage obstetric emergencies, including postpartum haemorrhage, pre-eclampsia, eclampsia and obstructed labour.",
+        "Perform and supervise Caesarean sections and other relevant obstetric and gynaecological procedures.",
+        "Diagnose and manage gynaecological conditions, including fibroids, menstrual disorders, infertility, endometriosis and pelvic infections.",
+        "Provide intrapartum and postnatal care, ensuring appropriate monitoring and management of maternal complications.",
+        "Provide family planning and contraceptive counselling.",
+        "Collaborate with Paediatricians, Anaesthetists, Midwives and other healthcare professionals to ensure comprehensive patient care.",
+        "Supervise, mentor and support Medical Officers and other clinical team members.",
+        "Participate in clinical audits, quality improvement initiatives and patient safety programmes.",
+        "Maintain accurate and timely clinical documentation and patient records.",
+        "Ensure compliance with professional, ethical and regulatory standards.",
+        "Participate in clinical meetings, departmental activities and continuous professional development.",
+        "Contribute to the development and implementation of clinical protocols and departmental guidelines.",
+        "Participate in on-call duties and clinical rosters as required."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-obstetrician-and-gynaecologist-carepoint-hospitals-limited-1",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Dental Assistant",
+      "company": "All Smiles Dental Clinic",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Dentist",
+      "salary": "₦100,000 - ₦150,000/month",
+      "experience": "Little or no experience required",
+      "qualification": "OND, Secondary School (SSCE)",
+      "requirements": [
+        "SSCE or OND holder",
+        "Little or no experience required",
+        "Willingness to learn and grow"
+      ],
+      "responsibilities": [
+        "Assist dentists during dental procedures and treatments.",
+        "Prepare and sterilise dental instruments and equipment.",
+        "Ensure treatment rooms are clean, organised and ready for patients.",
+        "Assist with patient reception, preparation and comfort during procedures.",
+        "Maintain proper infection prevention and control standards.",
+        "Monitor and replenish dental supplies and materials.",
+        "Follow clinic policies, procedures and instructions from supervisors.",
+        "Carry out other clinical support duties as assigned."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/dental-assistant-all-smiles-dental-clinic",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "CONSULTANT (Any speciality)",
+      "company": "Workbox Hub LTD",
+      "location": "Surulere, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/consultant-any-speciality-2701",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Medical Doctor",
+      "company": "Kingtrust Medical Center",
+      "location": "Yaba, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Doctor",
+      "salary": "NGN400,000 / monthly",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "2027-01-19",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/medical-doctor-2700",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Cardiac Sonographer",
+      "company": "Ronnie Diagnostic Center",
+      "location": "Gwarinpa, Abuja, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Allied Health",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/cardiac-sonographer-2699",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Microbiology/Biochemistry Intern",
+      "company": "Ronnie Diagnostic Center",
+      "location": "Gwarinpa, Abuja, Nigeria",
+      "job_type": "Temporary",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/microbiologybiochemistry-intern-2698",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Medical Laboratory Technician",
+      "company": "Ronnie Diagnostic Center",
+      "location": "Gwarinpa, Abuja, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/medical-laboratory-technician-2697",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Medical Laboratory Scientist",
+      "company": "Ronnie Diagnostic Center",
+      "location": "Gwarinpa, Abuja, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/medical-laboratory-scientist-2696",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Registered Nurse",
+      "company": "Ronnie Diagnostic Center",
+      "location": "Gwarinpa, Abuja, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/registered-nurse-2695",
+      "_source": "medlocum"
+    },
     {
       "job_title": "Community Health Worker",
       "company": "Ronnie Diagnostic Center",
@@ -29,27 +496,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://medlocumjobs.com/jobs/community-health-worker-2694",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Nutritionist/Dietitian",
-      "company": "Ronnie Diagnostic Center",
-      "location": "Gwarinpa, Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/nutritionistdietitian-2693",
       "_source": "medlocum"
     },
     {
@@ -74,6 +520,27 @@
       "_source": "medlocum"
     },
     {
+      "job_title": "Nutritionist/Dietitian",
+      "company": "Ronnie Diagnostic Center",
+      "location": "Gwarinpa, Abuja, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Allied Health",
+      "salary": "",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/nutritionistdietitian-2691",
+      "_source": "medlocum"
+    },
+    {
       "job_title": "Radiographer",
       "company": "Ronnie Diagnostic Center",
       "location": "Gwarinpa, Abuja, Nigeria",
@@ -93,6 +560,108 @@
       "contact_phone": "",
       "apply_url": "https://medlocumjobs.com/jobs/radiographer-2690",
       "_source": "medlocum"
+    },
+    {
+      "job_title": "Health Safety and Environment Officer",
+      "company": "Ginger Up Nigeria Limited",
+      "location": "Ojodu Berger, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "3-5 years",
+      "qualification": "B.Sc./HND in Environmental Science, Industrial Safety, Occupational Health & Safety or a related discipline.",
+      "requirements": [
+        "B.Sc./HND in Environmental Science, Industrial Safety, Occupational Health & Safety or a related discipline.",
+        "3–5 years of relevant work experience, preferably in FMCG or manufacturing.",
+        "Relevant HSE certifications will be an added advantage.",
+        "Good knowledge of workplace safety regulations and environmental standards.",
+        "Strong communication, inspection and reporting skills.",
+        "Must be proactive, organised and detail-oriented.",
+        "Proximity to Ojodu Berger is strongly preferred."
+      ],
+      "responsibilities": [
+        "Implement and monitor workplace health, safety and environmental policies.",
+        "Conduct routine safety inspections and risk assessments.",
+        "Ensure compliance with relevant HSE regulations and standards.",
+        "Identify workplace hazards and recommend preventive measures.",
+        "Organise safety training, toolbox talks and awareness programmes.",
+        "Investigate workplace accidents, incidents and near misses.",
+        "Monitor the proper use of Personal Protective Equipment (PPE).",
+        "Maintain HSE records and prepare periodic safety reports.",
+        "Promote a safe and healthy working environment across all departments."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "2027-01-10",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://jobsinnigeria.careers/jobs/health-safety-environment-officer-ginger-nigeria-limited/",
+      "_source": "jobsinnigeria"
+    },
+    {
+      "job_title": "Business Development Pharmacist",
+      "company": "Agary Pharmaceutical Limited",
+      "location": "Lagos, Kano, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Pharmacist",
+      "salary": "",
+      "experience": "3-5 years in product management, branding, medical marketing",
+      "qualification": "Bachelor of Pharmacy",
+      "requirements": [
+        "Must be a Licensed Pharmacist",
+        "Strong understanding of drug mechanisms, formulations, and market dynamics",
+        "Excellent written and verbal communication skills",
+        "Creative mindset with a keen eye for brand presentation, packaging, and messaging",
+        "Ability to collaborate across departments",
+        "Familiarity with regulatory guidelines (NAFDAC, PCN, SON) as they relate to promotional materials"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "2027-01-29",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011306/business-development-pharmacist-at-agary-pharmaceu.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Medical Officer",
+      "company": "Talent Pool Resources International Limited",
+      "location": "Alimosho, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "N600,000 monthly",
+      "experience": "4–6 years post graduation experience",
+      "qualification": "A valid practising license",
+      "requirements": [
+        "Good clinical judgment",
+        "Communication and patient-management skills",
+        "Experience in monitoring labour and managing normal vaginal deliveries",
+        "Recognizing and managing obstetric emergencies",
+        "Identifying and suturing cervical tears following delivery",
+        "Performing and repairing episiotomies",
+        "Carrying out Manual Vacuum Aspiration (MVA)",
+        "Performing biopsy procedures",
+        "Managing general medical cases",
+        "Knowing when to escalate or refer patients requiring specialist care"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "2026-12-30",
+      "contact_email": "",
+      "contact_phone": "08156392799",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011118/medical-officer-at-a-reputable-healthcare-facility.html",
+      "_source": "hotnigerianjobs"
     },
     {
       "job_title": "Born Again Medical Doctor",
@@ -176,6 +745,147 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Paramedic",
+      "company": "Lily Hospitals Limited",
+      "location": "Benin City, Edo, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Allied Health",
+      "salary": "",
+      "experience": "1–2 years of relevant experience in emergency medical services, ambulance operations or pre-hospital care.",
+      "qualification": "ND/HND or Bachelor's Degree in Paramedic Science/Technology or an equivalent recognised emergency medical care qualification.",
+      "requirements": [
+        "Valid Basic Life Support (BLS) certification; Advanced Cardiovascular Life Support (ACLS) certification is an added advantage.",
+        "Valid driver's licence and ability to drive an ambulance, where required.",
+        "Relevant professional certification and authorisation to practise, where applicable.",
+        "Physically and mentally capable of performing emergency response duties.",
+        "Willingness to work shifts, weekends and public holidays."
+      ],
+      "responsibilities": [
+        "Respond promptly to emergency calls and medical emergencies.",
+        "Assess patients' conditions and provide immediate emergency care.",
+        "Perform CPR, basic life support and other emergency interventions within professional competence.",
+        "Monitor and record patients' vital signs during emergency care and transportation.",
+        "Administer approved emergency medications and treatments within scope of practice.",
+        "Safely transport patients to designated healthcare facilities.",
+        "Operate, inspect and maintain ambulances and emergency medical equipment.",
+        "Ensure emergency supplies, medications and equipment are available and functional.",
+        "Maintain accurate patient care records and emergency reports.",
+        "Collaborate with doctors, nurses and other emergency response personnel."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "2027-01-06",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011131/paramedic-at-lily-hospitals-limited.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Senior Medical Laboratory Scientist",
+      "company": "Federal University Oye-Ekiti",
+      "location": "Ekiti, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "",
+      "experience": "2",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "Bachelor in Medical Laboratory Science (B.MLS)",
+        "Registration with the Medical Laboratory Council of Nigeria",
+        "Post NYSC or evidence of exemption",
+        "Associate Member of the Institute of Medical Laboratory Scientists (AIMLS) with 2 years of experience."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-medical-laboratory-scientist-federal-university-oye-ekiti",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Nursing Officer",
+      "company": "Federal University Oye-Ekiti",
+      "location": "Ekiti, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "6 years",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "BA/BSc/HND",
+        "6 years experience",
+        "B.Sc. Nursing registered with the Nursing and Midwifery Council of Nigeria (NMCN)",
+        "OR N.R.N or N.R.M plus 6 years cognate experience registered with NMCN"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-nursing-officer-federal-university-oye-ekiti",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Medical Officer",
+      "company": "Federal University Oye-Ekiti",
+      "location": "Ekiti, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "1 year",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "MBBS or MB Ch.B from a recognised University",
+        "Completion of 1 year housemanship",
+        "Full registration with the Medical and Dental Council of Nigeria (MDCN)",
+        "Completion of NYSC or evidence of exemption"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/medical-officer-federal-university-oye-ekiti",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Principal Medical Officer",
+      "company": "Federal University Oye-Ekiti",
+      "location": "Ekiti, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "9 years",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "Direct appointment of a candidate with MBBS or MB Ch.B from a recognised University plus 9 years residency or post housemanship.",
+        "Evidence of full registration with MDCN and completion of NYSC or evidence of exemption from NYSC."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/principal-medical-officer-federal-university-oye-ekiti",
+      "_source": "myjobmag"
+    },
+    {
       "job_title": "State Coordinator (Edo State)",
       "company": "Fostering Healthy Lifestyle Initiatives (FHLI)",
       "location": "Edo, Nigeria",
@@ -206,6 +916,337 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/state-coordinator-edo-state-fostering-healthy-lifestyle-initiatives-fhli",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Hospital Store Officer",
+      "company": "CarePoint Hospitals Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "2 years",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "HND/BSC in Purchasing and Supply, Inventory Management, Business Administration, Accounting or a related discipline.",
+        "Minimum of 2 years' relevant work experience in a hospital or healthcare facility is mandatory.",
+        "Demonstrable experience managing pharmacy stock, laboratory supplies, medical consumables and general hospital inventory.",
+        "Good knowledge of inventory control, stock reconciliation, documentation and storage procedures.",
+        "Knowledge of FIFO/FEFO inventory management principles.",
+        "Proficiency in Microsoft Excel and inventory management systems.",
+        "Strong numerical, analytical and organisational skills."
+      ],
+      "responsibilities": [
+        "Manage and maintain inventory across the hospital's Pharmacy, Laboratory and other departmental stores.",
+        "Receive, inspect and document all incoming medical supplies, drugs, laboratory reagents, consumables, equipment and general supplies.",
+        "Ensure proper storage and organisation of all items in line with their specific storage requirements.",
+        "Maintain accurate records of stock received, issued, transferred and remaining.",
+        "Monitor stock levels and initiate timely replenishment requests to prevent stockouts.",
+        "Monitor expiry dates, batch numbers and product conditions, particularly for drugs, laboratory reagents and other perishable medical supplies.",
+        "Apply appropriate stock rotation procedures, including FIFO and FEFO.",
+        "Issue items to authorised departments upon approved requests and maintain proper documentation.",
+        "Conduct routine physical stock counts and reconcile inventory records.",
+        "Investigate and report stock discrepancies, damages, losses and wastages.",
+        "Ensure proper documentation and accountability for all stock movements.",
+        "Prepare periodic inventory reports and update management on stock availability and replenishment needs.",
+        "Maintain a clean, orderly and secure store environment.",
+        "Liaise with Procurement, Pharmacy, Laboratory, Finance and other departments to ensure efficient inventory management."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/hospital-store-officer-carepoint-hospitals-limited-1",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Hospital Porters / Laundry Assistant",
+      "company": "CarePoint Hospitals Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "0 - 2 years",
+      "qualification": "Secondary School (SSCE)",
+      "requirements": [
+        "Minimum of SSCE with 0-2 years experience",
+        "Previous experience in a hospital, laundry or housekeeping role is an advantage",
+        "Ability to operate laundry equipment and use ironing equipment safely",
+        "Physically fit and capable of assisting with patient movement",
+        "Good communication and interpersonal skills",
+        "Attention to detail, neatness and good personal hygiene",
+        "Ability to follow instructions and work with minimal supervision",
+        "Willingness to work shifts, weekends and public holidays"
+      ],
+      "responsibilities": [
+        "Safely transport patients between wards, consultation rooms, laboratories and other hospital units",
+        "Assist patients with mobility using wheelchairs, stretchers and hospital trolleys",
+        "Handle and transport hospital supplies, equipment and materials as required",
+        "Collect, sort, wash, dry, fold and organise hospital laundry",
+        "Iron hospital linen and other designated clothing items",
+        "Ensure laundered items are properly arranged and returned to the appropriate units",
+        "Maintain cleanliness and orderliness of the laundry area and assigned equipment",
+        "Handle patients' belongings and hospital linen responsibly",
+        "Observe infection prevention and control procedures when handling used linen",
+        "Respond promptly to requests from nurses, doctors and other hospital staff",
+        "Perform other duties as assigned by the supervisor"
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/hospital-porters-laundry-assistant-carepoint-hospitals-limited",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Customer Service Associate",
+      "company": "CarePoint Hospitals Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "2",
+      "qualification": "BSc",
+      "requirements": [
+        "HND/BSC/BA in any relevant discipline",
+        "1–2 years of experience in customer service or a related role",
+        "Knowledge of HMO processes and healthcare administration is an advantage",
+        "Excellent verbal and written communication skills",
+        "Strong interpersonal and problem-solving abilities",
+        "Good computer literacy and proficiency in Microsoft Office",
+        "Ability to work under pressure and manage multiple requests",
+        "Must be willing to work shifts, weekends and public holidays"
+      ],
+      "responsibilities": [
+        "Welcome and attend to patients and visitors professionally.",
+        "Handle patient enquiries, complaints and feedback promptly.",
+        "Provide accurate information about hospital services and procedures.",
+        "Assist with patient registration, appointment scheduling and follow-ups.",
+        "Process and coordinate HMO requests, including service authorisations and approvals.",
+        "Liaise with HMO providers and internal hospital departments to facilitate timely approvals and resolve service-related issues.",
+        "Verify patients' HMO eligibility and coverage in line with established procedures.",
+        "Follow up on pending HMO requests and communicate updates to patients and relevant departments.",
+        "Maintain accurate customer service records and documentation.",
+        "Escalate unresolved complaints and service-related concerns appropriately.",
+        "Promote patient satisfaction and uphold the hospital's service standards."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/customer-service-associate-carepoint-hospitals-limited",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "ICT Officer",
+      "company": "Capitol Hill Hospital",
+      "location": "Warri, Delta, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "2",
+      "qualification": "BSc",
+      "requirements": [
+        "HND or Bachelor's Degree in Computer Science, Information Technology, Computer Engineering or a related field with 1-2 years experience",
+        "Previous experience in an ICT support or IT administration role",
+        "Good knowledge of computer hardware, software installation and troubleshooting",
+        "Practical experience in network configuration, Wi-Fi management and internet connectivity troubleshooting",
+        "Familiarity with Windows operating systems, Microsoft Office and other relevant applications",
+        "Knowledge of basic cybersecurity, data protection and backup procedures",
+        "Strong analytical, communication and problem-solving skills",
+        "Ability to work independently and respond promptly to technical issues"
+      ],
+      "responsibilities": [
+        "Manage and maintain the organisation's computer systems, network infrastructure and internet connectivity",
+        "Install, configure and maintain computer hardware, software and other ICT equipment",
+        "Troubleshoot and resolve hardware, software, network and connectivity issues",
+        "Provide technical support to staff and learners",
+        "Monitor and maintain Wi-Fi routers, switches and other networking devices",
+        "Manage user accounts, system access, data backups and basic IT security",
+        "Maintain an inventory of ICT equipment and monitor their condition",
+        "Support the setup and maintenance of projectors, printers and other electronic equipment",
+        "Ensure the proper functioning of ICT facilities and report technical faults when necessary",
+        "Recommend appropriate technology solutions to improve operational efficiency",
+        "Perform other ICT-related duties as assigned"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/ict-officer-capitol-hill-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Driver",
+      "company": "Eastern & Western Hospital",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "₦100,000 - ₦150,000/month",
+      "experience": "5 - 10 years",
+      "qualification": "Secondary School (SSCE)",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "5 - 10 years driving experience"
+      ],
+      "responsibilities": [
+        "Ensure that the vehicle is always fueled and ready for use.",
+        "Arrange for vehicle repairs as needed.",
+        "Keep mileage records and repair records up-to-date.",
+        "Transport staff, children and/or packages to and from destinations safely.",
+        "Arrive at destinations on schedule."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/driver-eastern-western-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Brand, Content & Communications Lead",
+      "company": "Lihaxa",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [
+        "Develop and execute brand and communication strategies",
+        "Plan content calendars",
+        "Create high-impact content for digital platforms, product launches, and stakeholder communications",
+        "Manage internal and external communications",
+        "Collaborate with cross-functional teams to translate complex concepts into clear narratives",
+        "Monitor brand performance and engagement metrics",
+        "Coordinate with external agencies or partners",
+        "Support sales and marketing campaigns",
+        "Safeguard brand integrity across all touchpoints."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/brand-content-and-communications-lead-lihaxa",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Enterprise Risk Management Associate",
+      "company": "Lily Hospitals Limited",
+      "location": "Warri, Delta",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Professional Certificate",
+        "Relevant experience in enterprise risk management, internal control, compliance or audit; healthcare experience is an advantage.",
+        "Professional certification in risk management, audit or a related discipline is an advantage."
+      ],
+      "responsibilities": [
+        "Identify and mitigate financial, IT, operational and strategic risks in collaboration with relevant teams.",
+        "Maintain and regularly update the organisation’s risk register.",
+        "Prepare clear risk and control reports, with practical recommendations for management.",
+        "Monitor compliance with statutory requirements and recommend measures to reduce financial and regulatory risks.",
+        "Lead risk champion activities and monitor staff awareness of risk management.",
+        "Conduct regular risk-based audits and test emergency response systems.",
+        "Monitor the functionality, condition and associated risks of key hospital assets and infrastructure."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/enterprise-risk-management-associate-lily-hospitals-limited-4",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Entry Level Accountant",
+      "company": "Vastovers Group",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "₦100,000 - ₦150,000/month",
+      "experience": "1 year",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "BSc in Accounting",
+        "Knowledge of bookkeeping and financial record keeping",
+        "Attention to details and integrity",
+        "Familiar with accounting softwares like Quickbooks"
+      ],
+      "responsibilities": [
+        "Maintain accurate financial records",
+        "Track daily sales and expenses",
+        "Prepare financial reports",
+        "Ensure proper book-keeping and documentation",
+        "Track and recover credit"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/entry-level-accountant-vastovers-group-1",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Customer Relations Officer",
+      "company": "iCare Clinics",
+      "location": "Oyo, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "₦50,000 - ₦100,000/month",
+      "experience": "1 - 5 years",
+      "qualification": "OND",
+      "requirements": [
+        "OND",
+        "1 - 5 years experience"
+      ],
+      "responsibilities": [
+        "Initiate relationships with potential clients",
+        "Introduce services and products to clients",
+        "Manage client relationships through effective communication"
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/customer-relations-officer-icare-clinics-2",
       "_source": "myjobmag"
     },
     {
@@ -602,30 +1643,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Intern Pharmacist",
-      "company": "Glonos Enterprise",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "N150,000 monthly",
-      "experience": "",
-      "qualification": "rn",
-      "requirements": [
-        "Relevant qualifications"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "2026-12-23",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010851/intern-pharmacist-at-glonos-enterprise-3-openings.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Pharmacist",
       "company": "BridgeHedge Limited",
       "location": "Ikeja, Lagos, Nigeria",
@@ -665,56 +1682,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010832/pharmacist-at-bridgehedge-limited.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Medical Doctor",
-      "company": "Kingtrust Medical Center",
-      "location": "Yaba, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Doctor",
-      "salary": "N300,000 - N400,000 monthly",
-      "experience": "2–5 years relevant clinical experience in a hospital setting (preferred)",
-      "qualification": "ond",
-      "requirements": [
-        "Must be a qualified Medical Doctor (MBBS or equivalent)",
-        "Valid practicing license with the Medical and Dental Council of Nigeria (MDCN)",
-        "Strong knowledge of clinical medicine, diagnosis, and patient management",
-        "Ability to work independently and as part of a multidisciplinary healthcare team",
-        "Strong clinical judgment and decision-making skills",
-        "Excellent communication and interpersonal skills",
-        "Strong clinical assessment and diagnostic skills",
-        "Compassionate and patient-focused approach",
-        "Ability to work under pressure in a fast-paced environment",
-        "Good organizational and time management skills",
-        "Critical thinking and problem-solving ability",
-        "Strong attention to detail",
-        "Professionalism and ethical conduct"
-      ],
-      "responsibilities": [
-        "Conduct comprehensive patient consultations, assessments, and physical examinations",
-        "Diagnose and manage a wide range of medical conditions",
-        "Develop and implement appropriate treatment plans for patients",
-        "Prescribe medications and treatments in line with established clinical guidelines",
-        "Monitor patients’ progress and adjust treatment plans when necessary",
-        "Request and interpret laboratory and diagnostic investigations",
-        "Attend to medical emergencies and provide prompt clinical intervention",
-        "Maintain accurate, complete, and up-to-date patient medical records",
-        "Provide appropriate referrals and coordinate care with specialists when required",
-        "Educate patients and their families on diagnoses, treatment plans, and preventive healthcare",
-        "Collaborate effectively with nurses and other healthcare professionals",
-        "Ensure compliance with hospital policies, clinical guidelines, safety regulations, and infection prevention standards",
-        "Support a clean, safe, and organized clinical environment"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "2027-01-19",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010910/medical-doctor-at-kingtrust-medical-center.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -961,47 +1928,6 @@
       "contact_phone": "08120796570",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010784/hospital-client-services-officer-at-a-reputable-ho.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Consultant Obstetrician & Gynaecologist",
-      "company": "CarePoint Hospitals Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "package (above N1.9 million monthly)",
-      "experience": "3 - 10 years",
-      "qualification": "PhD/Fellowship",
-      "requirements": [
-        "Fellowship of the National Postgraduate Medical College of Nigeria (FMCOG) and/or West African College of Surgeons (FWACS) in Obstetrics & Gynaecology",
-        "Valid practicing licence with the Medical and Dental Council of Nigeria (MDCN)",
-        "Minimum of 3 years post-fellowship experience as an added advantage",
-        "Strong clinical, surgical, and diagnostic skills",
-        "Excellent communication and interpersonal skills",
-        "Demonstrated leadership and team management abilities",
-        "Commitment to quality patient care and continuous improvement"
-      ],
-      "responsibilities": [
-        "Provide specialist obstetric and gynaecological consultations, diagnosis, and treatment.",
-        "Manage antenatal, intrapartum, and postnatal care services.",
-        "Perform elective and emergency obstetric and gynaecological surgeries.",
-        "Participate in ward rounds and multidisciplinary patient management meetings.",
-        "Supervise and mentor medical officers, resident doctors, and other healthcare professionals.",
-        "Ensure compliance with clinical governance, quality assurance, and patient safety standards.",
-        "Maintain accurate and timely medical documentation.",
-        "Participate in continuous medical education, clinical audits, and research activities.",
-        "Provide emergency on-call services as required.",
-        "Contribute to the development and implementation of departmental policies and protocols."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/consultant-obstetrician-and-gynaecologist-carepoint-hospitals-limited",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Staff Nurse II",
@@ -1773,6 +2699,39 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Single Qualified Registered Nurse",
+      "company": "Homa Clinic & Maternity Home",
+      "location": "Ota, Ogun, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "N130,000 on Employment, N150,000 on Confirmation",
+      "experience": "2",
+      "qualification": "RN",
+      "requirements": [
+        "BA/BSc/HND",
+        "OND",
+        "Others"
+      ],
+      "responsibilities": [
+        "Provide hands-on bedside nursing care, track patient vitals, and administer medications and treatments accurately.",
+        "Work alongside physicians during patient consultations, clinical examinations, and minor surgical procedures.",
+        "Manage and support mothers and newborns across antenatal clinics, labor/delivery, and postnatal care.",
+        "Keep clear, thorough, and up-to-date patient charts and nursing documentation.",
+        "Maintain strict ward hygiene, infection prevention practices, and patient safety standards.",
+        "Handle patient triage and respond swiftly during medical or obstetric emergencies."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-21",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/single-qualified-registered-nurse-homa-clinic-maternity-home",
+      "_source": "myjobmag"
+    },
+    {
       "job_title": "Medical Doctor",
       "company": "Desol Medical Solutions Limited",
       "location": "Nigeria",
@@ -1795,6 +2754,39 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/medical-doctor-desol-medical-solutions-limited-1",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Double Qualified Nurse",
+      "company": "Homa Clinic & Maternity Home",
+      "location": "Ota, Ogun, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "Minimum - N150,000 on Employment, Minimum - N175,000 on Confirmation",
+      "experience": "1 year",
+      "qualification": "Certified Registered Nurse (RN) / BNSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Others",
+        "1 year experience",
+        "Valid, up-to-date practicing license or an official notification letter from the council"
+      ],
+      "responsibilities": [
+        "Provide hands-on bedside nursing care, track patient vitals, and administer medications and treatments accurately.",
+        "Work alongside physicians during patient consultations, clinical examinations, and minor surgical procedures.",
+        "Manage and support mothers and newborns across antenatal clinics, labor/delivery, and postnatal care.",
+        "Keep clear, thorough, and up-to-date patient charts and nursing documentation.",
+        "Maintain strict ward hygiene, infection prevention practices, and patient safety standards.",
+        "Handle patient triage and respond swiftly during medical or obstetric emergencies."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-21",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/double-qualified-nurse-homa-clinic-maternity-home",
       "_source": "myjobmag"
     },
     {
@@ -1838,39 +2830,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/medical-doctor-edokita-health-3",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Double Qualified Nurse",
-      "company": "Homa Clinic & Maternity Home",
-      "location": "Ota, Ogun, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "Minimum - N150,000 on Employment, Minimum - N175,000 on Confirmation",
-      "experience": "1 year",
-      "qualification": "Certified Registered Nurse (RN) / BNSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "Others",
-        "1 year experience",
-        "Valid, up-to-date practicing license or an official notification letter from the council"
-      ],
-      "responsibilities": [
-        "Provide hands-on bedside nursing care, track patient vitals, and administer medications and treatments accurately.",
-        "Work alongside physicians during patient consultations, clinical examinations, and minor surgical procedures.",
-        "Manage and support mothers and newborns across antenatal clinics, labor/delivery, and postnatal care.",
-        "Keep clear, thorough, and up-to-date patient charts and nursing documentation.",
-        "Maintain strict ward hygiene, infection prevention practices, and patient safety standards.",
-        "Handle patient triage and respond swiftly during medical or obstetric emergencies."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/double-qualified-nurse-homa-clinic-maternity-home",
       "_source": "myjobmag"
     },
     {
@@ -2105,39 +3064,6 @@
       "_source": "myjobmag"
     },
     {
-      "job_title": "Single Qualified Registered Nurse",
-      "company": "Homa Clinic & Maternity Home",
-      "location": "Ota, Ogun, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "N130,000 on Employment, N150,000 on Confirmation",
-      "experience": "2",
-      "qualification": "RN",
-      "requirements": [
-        "BA/BSc/HND",
-        "OND",
-        "Others"
-      ],
-      "responsibilities": [
-        "Provide hands-on bedside nursing care, track patient vitals, and administer medications and treatments accurately.",
-        "Work alongside physicians during patient consultations, clinical examinations, and minor surgical procedures.",
-        "Manage and support mothers and newborns across antenatal clinics, labor/delivery, and postnatal care.",
-        "Keep clear, thorough, and up-to-date patient charts and nursing documentation.",
-        "Maintain strict ward hygiene, infection prevention practices, and patient safety standards.",
-        "Handle patient triage and respond swiftly during medical or obstetric emergencies."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/single-qualified-registered-nurse-homa-clinic-maternity-home",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Internal Control Associate",
       "company": "Lily Hospitals Limited",
       "location": "Benin, Edo, Nigeria",
@@ -2274,118 +3200,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/medical-laboratory-technician-zeda-medical-diagnostics-limited",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Laboratory Scientist",
-      "company": "Nnamdi Azikiwe University",
-      "location": "Awka, Anambra, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Relevant Degree/HND/OND/NCE as applicable to the position"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-19",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-scientist-nnamdi-azikiwe-university-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Nursing Officer II",
-      "company": "Nnamdi Azikiwe University",
-      "location": "Awka, Anambra, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Relevant Degree/HND/OND/NCE as applicable to the position"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-19",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/nursing-officer-ii-nnamdi-azikiwe-university-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Accountant",
-      "company": "Pinecrest Healthcare Ltd",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "5 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "5 years experience"
-      ],
-      "responsibilities": [
-        "General Accounting and Financial Reporting",
-        "Accounts Payable Management",
-        "Treasury and Cash Management",
-        "Internal Controls and Compliance"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-19",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/accountant-pinecrest-healthcare-ltd",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Practice Manager",
-      "company": "Beaconhill Smile Clinic Limited",
-      "location": "Victoria Island, Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Healthcare Management",
-      "salary": "",
-      "experience": "4 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "4 years experience"
-      ],
-      "responsibilities": [
-        "Oversee the daily operations of the branch, ensuring that the clinic opens on time and operates efficiently throughout the day.",
-        "Coordinate doctors’ schedules, staff rosters, patient appointments and treatment-room availability.",
-        "Ensure effective coordination of clinical and administrative activities.",
-        "Monitor patient flow and minimise unnecessary waiting times.",
-        "Ensure that operational issues are identified and addressed promptly.",
-        "Supervise front-desk employees, nurses, dental assistants, cleaners and other support employees.",
-        "Conduct regular staff briefings and monitor employee attendance, conduct and performance.",
-        "Promote accountability, teamwork and adherence to organisational policies and procedures.",
-        "Ensure that patient enquiries are followed up promptly and converted into booked appointments.",
-        "Monitor patient satisfaction, treatment-plan acceptance, patient retention, referrals and repeat visits.",
-        "Handle patient complaints professionally and ensure timely resolution."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-19",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/practice-manager-beaconhill-smile-clinic-limited-5",
       "_source": "myjobmag"
     },
     {
@@ -3961,213 +4775,6 @@
       "_source": "myjobmag"
     },
     {
-      "job_title": "Human Resource Specialist",
-      "company": "Lily Hospitals Limited",
-      "location": "Warri, Delta, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "package",
-      "experience": "5 years",
-      "qualification": "BSc",
-      "requirements": [
-        "Bachelor’s Degree in Human Resources, Business Administration, or a related field.",
-        "Must possess professional HR certification (CIPM, SHRM, HRCI, etc.)",
-        "5 years of relevant HR experience in a structured organization.",
-        "Strong knowledge of HR operations, labor laws, and people management practices.",
-        "Experience in performance management, recruitment, policy development, and compensation administration.",
-        "Excellent communication, interpersonal, and problem-solving skills.",
-        "Proficiency in Microsoft Office and HR systems/tools."
-      ],
-      "responsibilities": [
-        "Manage end-to-end recruitment and selection processes.",
-        "Coordinate onboarding, orientation, and employee documentation.",
-        "Maintain accurate employee records and HR databases.",
-        "Support performance management and employee appraisal processes.",
-        "Handle employee relations issues and provide guidance on HR policies.",
-        "Coordinate learning and development initiatives.",
-        "Ensure compliance with labour laws, company policies, and HR best practices.",
-        "Prepare HR reports, metrics, and workforce analytics.",
-        "Support compensation and benefits administration.",
-        "Assist with disciplinary and grievance procedures.",
-        "Participate in HR projects and process improvement initiatives.",
-        "Perform other HR-related duties as assigned."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/human-resource-specialist-lily-hospitals-limited-4",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Digital Marketer",
-      "company": "Falash Dental Clinic",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "N220,000 Net Monthly (after deductions)",
-      "experience": "2 - 3 years",
-      "qualification": "rn",
-      "requirements": [
-        "2–3 years of relevant experience in digital marketing",
-        "Practical knowledge of Meta Ads and Google Ads",
-        "Experience in lead generation and campaign management",
-        "Good understanding of digital marketing analytics and reporting",
-        "Knowledge of SEO, email marketing and other digital marketing channels is an advantage",
-        "Strong communication, analytical and problem-solving skills",
-        "Ability to develop and execute marketing strategies with measurable results",
-        "Experience in healthcare or service-based marketing is an added advantage"
-      ],
-      "responsibilities": [
-        "Develop and execute digital marketing strategies to promote the clinic's services",
-        "Plan and manage paid advertising campaigns across platforms such as Facebook, Instagram, Tiktok, Whatsapp and Google",
-        "Develop strategies to attract prospective patients and generate enquiries",
-        "Manage digital marketing campaigns from planning to execution and evaluation",
-        "Monitor campaign performance, analyse results and recommend improvements",
-        "Identify opportunities to increase online visibility and reach new audiences",
-        "Work with the social media team to ensure consistent marketing campaigns and brand messaging",
-        "Develop promotional campaigns for the clinic's services and special offers",
-        "Track marketing performance, leads and conversion rates",
-        "Research market trends and identify opportunities to improve the clinic's marketing efforts"
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/digital-marketer-falash-dental-clinic-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Social Media and IT Support Officer",
-      "company": "Falash Dental Clinic",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "N180,000 Net Monthly (after deductions)",
-      "experience": "1 - 2 years",
-      "qualification": "rn",
-      "requirements": [
-        "1–2 years of relevant experience in social media management.",
-        "Good content creation, writing and communication skills.",
-        "Graphic design and video editing skills.",
-        "Familiarity with social media analytics and management tools.",
-        "Basic IT troubleshooting skills and the ability to support business applications.",
-        "Good organisational skills and attention to detail.",
-        "Ability to work independently and take initiative."
-      ],
-      "responsibilities": [
-        "Manage the clinic's social media accounts and online presence.",
-        "Plan, create and publish engaging content across relevant social media platforms.",
-        "Develop content calendars and manage daily social media activities.",
-        "Create graphics, short-form videos and other promotional materials.",
-        "Monitor social media engagement and respond to messages and enquiries.",
-        "Support the clinic's digital communication and brand visibility.",
-        "Provide basic technical support for the applications and software used by the organisation.",
-        "Troubleshoot application-related issues and escalate technical problems where necessary.",
-        "Assist staff with basic technical challenges involving the clinic's digital tools."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/social-media-and-it-support-officer-falash-dental-clinic-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Senior Officer, Client Acquisition & Retention",
-      "company": "EHA Clinics",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦200,000 - ₦300,000/month",
-      "experience": "1 year",
-      "qualification": "BSc",
-      "requirements": [
-        "Minimum of Bachelor's Degree in Marketing, Business Administration, or related field.",
-        "Minimum of 1 year of proven post NYSC-related experience as a Business Development Executive, Marketing Executive, Customer Success Officer or Client Service Officer.",
-        "Experience in the healthcare industry or pharmaceutical distribution industry will be a strong advantage."
-      ],
-      "responsibilities": [
-        "Diligently promote, follow up, close sales/deals, up-sell or cross-sell services and products.",
-        "Work diligently to meet sales and revenue targets.",
-        "Creating plans to identify and address clients’ business needs.",
-        "Follow up on customers’ complaints and develop action plans to meet the identified needs, while liaising with concerned units for corrective action where necessary.",
-        "Collaborating with internal teams to address customer needs.",
-        "Ensuring service delivery meets agreed service level agreements and diagnosing and improving service delivery.",
-        "Optimizing customer lifecycle and enhancing effectiveness through technology."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/senior-officer-client-acquisition-and-retention-eha-clinics-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Practice & Quality Assurance Coordinator",
-      "company": "EHA Clinics",
-      "location": "Kano, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Healthcare Management",
-      "salary": "₦500,000 - ₦750,000/month",
-      "experience": "2 years",
-      "qualification": "BSc",
-      "requirements": [],
-      "responsibilities": [
-        "Develop medical policies and procedures and monitor adherence.",
-        "Assess trends in the health care needs of clients to effectively develop new and existing medical services.",
-        "Contribute to the operation and running of any research projects by providing clinical advice.",
-        "Review medical KPIs and OKRs regularly and provide ongoing advice to clinical staff.",
-        "Organise and assign duties to clinical team members and evaluate their performance.",
-        "Supervise the delivery of patient care and onboarding of new staff.",
-        "Conduct face-to-face medical consultations and provide clinical support remotely."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/practice-and-quality-assurance-coordinator-eha-clinics",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Storekeeper",
-      "company": "Trident Dental Services",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "",
-      "requirements": [
-        "Candidates should possess relevant qualifications with experience."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/storekeeper-trident-clinics-and-spa",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Nurse assistant",
       "company": "TSA",
       "location": "Jos, Plateau State, Nigeria",
@@ -5057,6 +5664,47 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Medical Laboratory Scientist (VGC Branch)",
+      "company": "Clinix Healthcare Nigeria",
+      "location": "VGC Branch, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Medical Laboratory Scientist",
+      "salary": "Competitive (commensurate with experience)",
+      "experience": "",
+      "qualification": "Bachelor of Medical Laboratory Science (BMLS) degree from a recognized institution; Valid practicing license from the Medical Laboratory Science Council of Nigeria (MLSCN); Completed NYSC.",
+      "requirements": [
+        "Previous experience in a diagnostic laboratory is preferred.",
+        "Additional certification in Quality Management or specialized laboratory areas is an added advantage.",
+        "Strong technical knowledge of laboratory procedures and modern diagnostic equipment.",
+        "High level of accuracy, attention to detail, and analytical thinking.",
+        "Excellent communication and interpersonal skills.",
+        "Ability to work independently and as part of a team.",
+        "Proficiency in laboratory information management systems and Microsoft Office.",
+        "Commitment to ethical practice, confidentiality, and continuous professional development."
+      ],
+      "responsibilities": [
+        "Perform and supervise a wide range of laboratory tests in Hematology, Clinical Chemistry, Microbiology, Immunology, and Serology.",
+        "Ensure strict adherence to quality control, quality assurance, and standard operating procedures.",
+        "Review and validate test results before release to clinicians.",
+        "Operate and maintain laboratory equipment, including calibration and troubleshooting.",
+        "Participate in the development, implementation, and review of laboratory policies and SOPs.",
+        "Train and mentor junior laboratory staff on techniques, safety protocols, and best practices.",
+        "Manage external quality assurance programs and support internal audits.",
+        "Ensure compliance with regulatory requirements, infection control, and biohazard waste management.",
+        "Collaborate with clinicians and management to improve laboratory services and turnaround time."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1008530/medical-laboratory-scientist-vgc-branch-at-clinix.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
       "job_title": "Radiographer / Sonographer",
       "company": "Pedro Medical World Limited Diagnostics Center",
       "location": "Somolu, Lagos, Nigeria",
@@ -5235,40 +5883,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Registered Nurse",
-      "company": "Crystal Thorpe",
-      "location": "Gwagwalada, Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Registration with Nursing and Midwifery Council of Nigeria with current licences",
-        "IT skills essential",
-        "Customer focus - must be pleasant, smart and very neat",
-        "Must be polite and gentle with patients",
-        "Completion of training from an accredited institution",
-        "Specialist training will be an advantage"
-      ],
-      "responsibilities": [
-        "Undertake nursing duties within the centre",
-        "Nursing triage function within outpatient clinics",
-        "Nursing duties within inpatient services",
-        "Use electronic medical records"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-16",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/registered-nurse-crystal-thorpe-1",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Female Housekeeper",
       "company": "TSA",
       "location": "Osogbo, Osun State, Nigeria",
@@ -5416,132 +6030,6 @@
       "_source": "medlocum"
     },
     {
-      "job_title": "Molecular Pathologist",
-      "company": "African Medical Centre of Excellence (AMCE)",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/molecular-pathologist-2619",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Consultant Cardiac Surgeon",
-      "company": "African Medical Centre of Excellence (AMCE)",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/consultant-cardiac-surgeon-2618",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Lead Pathologist",
-      "company": "African Medical Centre of Excellence (AMCE)",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/lead-pathologist-2617",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Consultant Oncologist",
-      "company": "African Medical Centre of Excellence (AMCE)",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/consultant-oncologist-2616",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Senior Technical Officer, Case Management",
-      "company": "Society for Family Health (SFH)",
-      "location": "Delta, Kano, Ogun and Taraba, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/senior-technical-officer-case-management-2615",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Technical Expert, Prevention Care & Treatment (PCT)",
-      "company": "Society for Family Health (SFH)",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-15",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/technical-expert-prevention-care-treatment-pct-2614",
-      "_source": "medlocum"
-    },
-    {
       "job_title": "Pharmacy Technician",
       "company": "Jobvet Services",
       "location": "Gwarimpa, Abuja (FCT), Nigeria",
@@ -5572,6 +6060,35 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://jobsinnigeria.careers/jobs/pharmacy-technician-jobvet-services/",
+      "_source": "jobsinnigeria"
+    },
+    {
+      "job_title": "Molecular Pathologist",
+      "company": "African Medical Centre of Excellence (AMCE)",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "in a molecular pathology or molecular diagnostics laboratory, with proven expertise in NGS, PCR, FISH, and Sanger sequencing.",
+      "qualification": "bsc",
+      "requirements": [],
+      "responsibilities": [
+        "Perform and supervise a wide range of molecular tests, including PCR, real-time PCR, next-generation sequencing (NGS), Sanger sequencing, fluorescence in situ hybridization (FISH), and fragment analysis.",
+        "Interpret complex molecular test results, correlating them with clinical, histological, and immunohistochemical findings.",
+        "Provide diagnostic, prognostic, and predictive reports to guide targeted therapy, immunotherapy, and personalized treatment plans.",
+        "Develop, optimize, and validate new molecular assays to meet emerging clinical and research needs.",
+        "Establish and maintain laboratory protocols, standard operating procedures (SOPs), and reference ranges for all molecular tests.",
+        "Lead the implementation of new technologies and platforms, ensuring rigorous analytical and clinical validation.",
+        "Ensure the molecular pathology laboratory operates in compliance with international standards (e.g., ISO 15189, CAP, CLIA) and local regulatory requirements."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://jobsinnigeria.careers/jobs/molecular-pathologist-african-medical-centre-excellence-amce/",
       "_source": "jobsinnigeria"
     },
     {
@@ -5763,6 +6280,89 @@
       "_source": "jobsinnigeria"
     },
     {
+      "job_title": "Lead Pathologist",
+      "company": "African Medical Centre of Excellence (AMCE)",
+      "location": "Abuja (FCT)",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "Minimum of 10 years’ post-fellowship experience in diagnostic pathology with significant subspecialty exposure.",
+      "qualification": "BSc",
+      "requirements": [
+        "Medical degree (MBBS or equivalent) from a recognized institution.",
+        "Board certification in Pathology and a valid medical license to practice in Nigeria.",
+        "Postgraduate training in pathology or equivalent (desirable).",
+        "Expertise in histopathology, cytopathology, and molecular pathology.",
+        "Proven knowledge of laboratory quality management systems and regulatory compliance.",
+        "Proficiency in advanced diagnostic technologies and laboratory information systems."
+      ],
+      "responsibilities": [
+        "Provide expert pathology services across histopathology, cytopathology, and molecular pathology.",
+        "Ensure timely, accurate, and comprehensive diagnostic reporting to support patient care.",
+        "Collaborate with oncologists, surgeons, physicians, and other specialists to support multidisciplinary care planning.",
+        "Establish and maintain best practices and standard operating procedures in pathology.",
+        "Implement and monitor laboratory quality management systems in line with national and international accreditation standards.",
+        "Ensure compliance with regulatory frameworks, ethical guidelines, and hospital protocols.",
+        "Oversee internal and external quality control programs, conducting regular audits of diagnostic outcomes.",
+        "Lead the development and adoption of new diagnostic protocols, technologies, and methodologies to enhance pathology services.",
+        "Participate in and encourage departmental research and publications, particularly in diagnostic innovations.",
+        "Provide strategic direction for the Diagnostics Services department in alignment with AMCE’s mission and vision.",
+        "Supervise, mentor, and train junior pathologists and laboratory staff."
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medicalworldnigeria.com/post/Lead-Pathologist-at-African-Medical-Centre-of-Excellence-AMCE?pid=78854",
+      "_source": "medicalworldnigeria"
+    },
+    {
+      "job_title": "Consultant Oncologist",
+      "company": "African Medical Centre of Excellence (AMCE)",
+      "location": "Abuja (FCT)",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "5 yrs or more post-completion of specialty training and certification",
+      "qualification": "bsc",
+      "requirements": [
+        "Medical Degree (MBBS, MBChB or its equivalent) from a recognized Institution",
+        "Completion of a residency program",
+        "Post-basic training in oncology",
+        "Valid medical license and registration",
+        "Membership of relevant bodies"
+      ],
+      "responsibilities": [
+        "Deliver high-quality inpatient and outpatient care to patients referred for cancer and haematological conditions",
+        "Conduct thorough clinical assessments, diagnostic evaluations, and consultations",
+        "Develop and manage individualized, evidence-based treatment plans aligned with best practices and patient preferences",
+        "Participate actively in multidisciplinary meetings and tumour boards to ensure integrated care delivery",
+        "Provide emotional and psychological support to patients and their families",
+        "Maintain comprehensive and accurate patient records in accordance with regulatory standards",
+        "Ensure compliance with Medical and Dental Council of Nigeria (MDCN) regulations and internal policies",
+        "Participate in clinical audits and quality assurance initiatives",
+        "Monitor and report quality indicators to ensure excellence in service delivery",
+        "Address physical and emotional symptoms such as pain, fatigue, and anxiety",
+        "Promote shared decision-making through clear patient education on diagnosis, treatment options, and risks",
+        "Conduct and support clinical trials and research projects",
+        "Mentor junior oncologists and allied healthcare professionals"
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medicalworldnigeria.com/post/Consultant-Oncologist-at-African-Medical-Centre-of-Excellence-AMCE?pid=78853",
+      "_source": "medicalworldnigeria"
+    },
+    {
       "job_title": "Deputy Intersectional Pharmacist",
       "company": "Médecins Sans Frontières - France",
       "location": "Abuja (FCT), Nigeria",
@@ -5898,6 +6498,44 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1007765/pharmacist-at-a-hospital-jobvet-services.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Consultant Cardiac Surgeon",
+      "company": "African Medical Centre of Excellence (AMCE)",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "10",
+      "qualification": "ond",
+      "requirements": [
+        "Medical degree (MBBS or equivalent) from a recognized institution.",
+        "Fellowship or equivalent postgraduate qualification in Cardiothoracic/ Cardiac Surgery from a recognized international board.",
+        "Possession of a valid medical license.",
+        "Minimum of 10 years of experience post fellowship-qualification (Consultant level) in Cardiac Surgery, with a proven track record of independent practice.",
+        "Proven experience in managing a broad range of complex cardiac surgical cases with excellent outcomes.",
+        "Experience in clinical research and a record of publications in peer-reviewed journals is highly desirable."
+      ],
+      "responsibilities": [
+        "Provide comprehensive consultant-level surgical care for patients requiring procedures including, but not limited to, coronary artery bypass grafting (CABG), valve repair/replacement, aortic surgery, and complex congenital heart defect repairs.",
+        "Perform and interpret specialized diagnostic tests and surgical planning procedures relevant to cardiac surgery, including echocardiography and cardiac catheterization data.",
+        "Develop, implement, and monitor individualized perioperative and long-term treatment plans for patients, ensuring the highest standards of evidence-based practice.",
+        "Provide expert consultation to colleagues in cardiology, intensive care, and other specialties on surgical aspects of patient care.",
+        "Work collaboratively with a multi-disciplinary team including cardiologists, cardiac anesthetists, intensivists, perfusionists, specialist nurses, and physiotherapists to provide integrated patient care throughout the surgical journey.",
+        "Actively participate in multi-disciplinary team (MDT) meetings, specifically the Heart Team, to discuss and determine the optimal treatment strategy for complex patient cases.",
+        "Adhere to and promote all hospital policies, clinical guidelines, and surgical safety protocols.",
+        "Participate in clinical audit, quality improvement initiatives, and risk management activities to enhance patient safety, surgical outcomes, and service delivery."
+      ],
+      "how_to_apply": [
+        "Submit your application through the employer’s online recruitment portal.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-15",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1007764/consultant-cardiac-surgeon-at-african-medical-cent.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -9393,34 +10031,6 @@
       "_source": "medicalworldnigeria"
     },
     {
-      "job_title": "Night Pharmacist",
-      "company": "a Reputable Pharmaceutical Company - Kiyix Recruitment Hub",
-      "location": "Surulere, Lagos, Nigeria",
-      "job_type": "Part-time",
-      "job_category": "Pharmacist",
-      "salary": "N170,000 – N200,000 monthly",
-      "experience": "",
-      "qualification": "ond",
-      "requirements": [
-        "B.Pharm or Pharm.D.",
-        "Must be PCN registered with a valid practising licence.",
-        "Relevant pharmacy experience.",
-        "Good communication and customer service skills.",
-        "Must reside around Surulere and its environs."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites).",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-09",
-      "deadline": "2026-12-23",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1005538/night-pharmacist-at-kiyix-recruitment-hub.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "In-Process Officer - Pharmaceutical Manufacturing",
       "company": "Jawa Group of Companies",
       "location": "Isolo, Industrial Estate - Lagos, Nigeria",
@@ -9454,33 +10064,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1005401/inprocess-officer-pharmaceutical-manufacturing-at.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "IVF Nurse (Registered Nurse / BNSc Nurse)",
-      "company": "JOJE Abebe Fertility Centre",
-      "location": "Gudu, Abuja (FCT), Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Nurse",
-      "salary": "N150,000 - N200,000 monthly",
-      "experience": "",
-      "qualification": "BNSc",
-      "requirements": [],
-      "responsibilities": [
-        "Care coordination and cycle management",
-        "Patient education and medical guidance",
-        "Clinical and procedure support",
-        "Emotional support and Advocacy"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-09",
-      "deadline": "2026-12-23",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1005225/ivf-nurse-registered-nurse-bnsc-nurse-at-joje-abeb.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -11490,53 +12073,6 @@
       "_source": "myjobmag"
     },
     {
-      "job_title": "Senior Medical Officer",
-      "company": "Cypresshill Hospital",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "₦500,000 - ₦750,000/month",
-      "experience": "4 years",
-      "qualification": "ond",
-      "requirements": [
-        "Conduct thorough medical assessments and examinations of patients.",
-        "Diagnose and treat various medical conditions, injuries, and illnesses.",
-        "Develop and implement personalized treatment plans for patients.",
-        "Prescribe medications and monitor patient responses.",
-        "Perform medical procedures and surgeries as required.",
-        "Educate patients and their families about medical conditions and treatments.",
-        "Maintain accurate and up-to-date medical records for all patients.",
-        "Collaborate with multidisciplinary healthcare teams to coordinate patient care.",
-        "Stay informed about advancements in medical practices and treatments.",
-        "Adhere to medical protocols, standards, and regulations.",
-        "Mornings and night shifts with alternate weekends",
-        "4yrs and above working experience",
-        "Post-Nysc preferred"
-      ],
-      "responsibilities": [
-        "Conduct thorough medical assessments and examinations of patients.",
-        "Diagnose and treat various medical conditions, injuries, and illnesses.",
-        "Develop and implement personalized treatment plans for patients.",
-        "Prescribe medications and monitor patient responses.",
-        "Perform medical procedures and surgeries as required.",
-        "Educate patients and their families about medical conditions and treatments.",
-        "Maintain accurate and up-to-date medical records for all patients.",
-        "Collaborate with multidisciplinary healthcare teams to coordinate patient care.",
-        "Stay informed about advancements in medical practices and treatments.",
-        "Adhere to medical protocols, standards, and regulations."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/senior-medical-officer-cypresshill-hospital-1",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Health, Safety & Environment (HSE) Lead",
       "company": "Group Aldelia Nigeria",
       "location": "Port Harcourt, Rivers, Nigeria",
@@ -13316,44 +13852,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Pharmacy Technician",
-      "company": "Smart Drugs Pharmacy",
-      "location": "Egbeda, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "N120,000 - N180,000 monthly",
-      "experience": "2 years",
-      "qualification": "Diploma from an accredited Pharmacy Tech program",
-      "requirements": [
-        "Proven experience as a pharmacy",
-        "Outstanding knowledge of MS Office and Pharmacy information system",
-        "Good organizing skills",
-        "Excellent communication skills with a customer-oriented approach",
-        "Integrity and compassion",
-        "Valid licensed to practice the profession",
-        "At least 2 years post NYSC experience"
-      ],
-      "responsibilities": [
-        "Greet patients, answer phone, take prescription drop-offs, explain wait times, handle payments and prescription intake",
-        "Count, pour, label, and package medications",
-        "Order stock, receive deliveries, check expiry dates, store medications properly",
-        "Help prepare creams, liquids, or other mixtures under pharmacist supervision",
-        "File prescriptions, update patient profiles, manage refills of medication",
-        "Maintain workspace: Keep counters, shelves, and equipment clean and organized, follow safety and privacy rules",
-        "Direct customers to over-the-counter products, but refer any medical questions to the pharmacist"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-26",
-      "deadline": "2026-12-23",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/998095/pharmacy-technician-at-smart-drugs-pharmacy.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Sales Manager - Education, Culture, and Healthcare Sector",
       "company": "NEO‑Earth New Energy",
       "location": "Lagos, Abuja, Nigeria",
@@ -13942,47 +14440,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/997477/medical-sales-representative-at-micronova-pharmace.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Pharmacy Technician",
-      "company": "Bradfield Consulting Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "N200,000 Monthly",
-      "experience": "Minimum of 2 years",
-      "qualification": "ond",
-      "requirements": [
-        "Must possess a recognised Pharmacy Technician qualification from an accredited institution.",
-        "Must have the appropriate registration and current practising authorisation with the Pharmacists Council of Nigeria (PCN).",
-        "Practical experience in prescription processing, medication preparation, labelling and dispensing support.",
-        "Experience in pharmaceutical stock management, inventory monitoring and medication storage.",
-        "Good understanding of medication safety, pharmaceutical handling procedures and pharmacy operations.",
-        "Previous experience working in a structured hospital pharmacy environment is an advantage."
-      ],
-      "responsibilities": [
-        "Receive and process prescriptions presented by patients and authorised medical personnel.",
-        "Assist in preparing and dispensing medications under the supervision of a registered pharmacist.",
-        "Accurately measure, count, package and label prescribed medications in accordance with approved instructions.",
-        "Verify medication names, strengths, quantities and labelling details before presenting prepared medications for pharmacist review.",
-        "Ensure medications are properly packaged and labelled with relevant dosage and administration instructions.",
-        "Assist with prescription documentation and maintain accurate records of medications dispensed.",
-        "Refer prescription discrepancies, unclear instructions and medication-related concerns to the supervising pharmacist.",
-        "Ensure patients receive the appropriate medications and understand the instructions provided by the pharmacist.",
-        "Monitor pharmacy stock levels and ensure the availability of essential medications and pharmaceutical supplies.",
-        "Receive, inspect and document incoming medications and pharmaceutical products.",
-        "Arrange and organise medications according to approved storage and classification procedures.",
-        "Monitor medication expiry dates and ensure expired, damaged or compromised products are identified and separated."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-25",
-      "deadline": "2026-12-23",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/997315/pharmacy-technician-at-bradfield-consulting-limite.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -16893,44 +17350,6 @@
       "contact_email": "",
       "contact_phone": "08023581413",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/993578/doctor-at-a-reputable-mental-health-servicesmental.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Clinical Director, NEST360 Nigeria",
-      "company": "APIN Public Health Initiatives (APIN)",
-      "location": "Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Healthcare Management",
-      "salary": "",
-      "experience": "5",
-      "qualification": "rn",
-      "requirements": [
-        "Medical degree (MBBS / MBChB or equivalent)",
-        "Specialist qualification in Paediatrics and/or Neonatology",
-        "Community health or Senior Medical Officer with extensive experience in maternal and newborn health for a minimum of 5 years",
-        "Advanced qualification in public health, global health, health policy, implementation science, or a related field is desirable",
-        "Extensive clinical experience in newborn/neonatal care",
-        "Demonstrated experience in programme implementation and clinical leadership",
-        "Experience working within Nigeria's health system and with government stakeholders",
-        "Experience in quality improvement, capacity building, and multidisciplinary team leadership",
-        "Experience with research, data use, publications, or implementation science",
-        "Experience with global health programmes and partnerships is highly desirable",
-        "Experience with neonatal technologies, innovation, or health systems strengthening is an advantage"
-      ],
-      "responsibilities": [
-        "Oversee and strengthen NEST360 Nigeria's performance on clinical matters",
-        "Report to the NEST360 Country Co-leads and represent NEST360 Nigeria externally on relevant clinical matters",
-        "Take full responsibility for efficient implementation of all clinical processes and activities related to the NEST360 clinical program",
-        "Work with the country team to translate program priorities into clear facility-level actions, timelines, and accountability"
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-11-19",
-      "deadline": "2026-11-23",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/993530/clinical-director-nest360-nigeria-at-apin-public-h.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -22308,47 +22727,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/987276/preoperative-nurse-at-cedarcrest-hospitals-limited.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Radiographer",
-      "company": "Perez Medcare Hospital",
-      "location": "Lekki, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "1–2 years’ relevant work experience is preferred.",
-      "qualification": "Bachelor’s degree or HND in Radiography from a recognised institution.",
-      "requirements": [
-        "Current registration and valid practising licence with the Radiographers Registration Board of Nigeria (RRBN).",
-        "Good knowledge of radiographic techniques and radiation safety.",
-        "Ability to operate diagnostic imaging equipment.",
-        "Excellent communication and interpersonal skills.",
-        "Strong attention to detail and commitment to patient care.",
-        "Ability to work independently and as part of a multidisciplinary team.",
-        "Willingness to work shifts when required."
-      ],
-      "responsibilities": [
-        "Performing diagnostic imaging procedures, including X-rays and other available radiological examinations.",
-        "Operating and maintaining radiographic equipment safely and efficiently.",
-        "Ensuring proper patient positioning and image quality.",
-        "Applying radiation protection principles and ensuring patient and staff safety.",
-        "Preparing patients for imaging procedures and explaining the processes.",
-        "Maintaining accurate patient records and imaging documentation.",
-        "Ensuring proper handling, storage and retrieval of imaging records.",
-        "Carrying out routine equipment checks and reporting faults promptly.",
-        "Working collaboratively with doctors, nurses and other healthcare professionals.",
-        "Ensuring compliance with hospital policies, professional ethics and relevant regulatory standards."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-09",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/988017/radiographer-at-perez-medcare-hospital.html",
       "_source": "hotnigerianjobs"
     },
     {
