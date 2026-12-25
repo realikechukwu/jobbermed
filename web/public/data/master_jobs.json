@@ -1,15 +1,58 @@
 {
   "metadata": {
-    "extracted_at": "2026-12-24T10:01:31.064233",
+    "extracted_at": "2026-12-25T10:11:52.024617",
     "model": "gpt-4o-mini",
-    "total_processed": 1010,
-    "duplicates_removed": 173,
-    "skipped_old": 12,
+    "total_processed": 1025,
+    "duplicates_removed": 166,
+    "skipped_old": 10,
     "skipped_empty": 0,
     "errors": 0,
-    "openai_calls": 210
+    "openai_calls": 242
   },
   "jobs": [
+    {
+      "job_title": "Dental Surgeon",
+      "company": "Stresert Services Limited",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Dentist",
+      "salary": "",
+      "experience": "10",
+      "qualification": "ond",
+      "requirements": [
+        "Professional Certificate",
+        "Bachelor of Dental Surgery (BDS) or equivalent dental degree recognised for practice in Nigeria",
+        "Current registration with the Medical and Dental Council of Nigeria (MDCN)",
+        "Valid annual practising licence",
+        "Evidence of continuing professional development",
+        "Specialist registration with the MDCN if applicable",
+        "Professional indemnity cover as applicable"
+      ],
+      "responsibilities": [
+        "Examine patients, take relevant medical and dental histories, and assess oral health.",
+        "Diagnose dental conditions and develop appropriate treatment plans.",
+        "Provide general dental care within the clinician’s competence and the clinic’s facilities.",
+        "Explain diagnoses, treatment options, risks, costs and aftercare clearly, and obtain informed consent.",
+        "Refer patients for specialist care when their needs fall outside the clinician’s competence or available services.",
+        "Maintain accurate, complete and confidential patient records.",
+        "Follow the clinic’s procedures for infection prevention, sterilisation, patient safety and clinical waste management.",
+        "Work collaboratively with dental nurses, hygienists, administrative staff and other clinicians.",
+        "Monitor treatment outcomes, arrange follow-up care and respond appropriately to complications or patient concerns.",
+        "Keep up to date with relevant clinical guidance and continuing professional development.",
+        "Contribute to clinical audits, service improvements and the development of clinic protocols.",
+        "Support patient education and preventive oral health initiatives."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-25",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/dental-surgeon-stresert-services-limited-1",
+      "_source": "myjobmag"
+    },
     {
       "job_title": "Pharmacist",
       "company": "Maciland Group of Hospitals",
@@ -142,6 +185,71 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Auxiliary Nurse",
+      "company": "Maciland Group of Hospitals",
+      "location": "Aparadija, Ogun, Nigeria",
+      "job_type": "",
+      "job_category": "Nurse",
+      "salary": "Accommodation within hospital premises.",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [
+        "Inpatient and outpatient nursing duties including vitals, medication administration, and general patient care."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2027-01-24",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011475/auxiliary-nurse-ogun-at-maciland-group-of-hospital.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Radiographer",
+      "company": "Perez Medcare hospital",
+      "location": "Lekki, Lagos, Nigeria",
+      "job_type": "Full-time",
+      "job_category": "Allied Health",
+      "salary": "",
+      "experience": "1–2 years’ relevant work experience is preferred",
+      "qualification": "Bachelor’s degree or HND in Radiography from a recognised institution.",
+      "requirements": [
+        "Current registration and valid practising licence with the Radiographers Registration Board of Nigeria (RRBN).",
+        "Good knowledge of radiographic techniques and radiation safety.",
+        "Ability to operate diagnostic imaging equipment.",
+        "Excellent communication and interpersonal skills.",
+        "Strong attention to detail and commitment to patient care.",
+        "Ability to work independently and as part of a multidisciplinary team.",
+        "Willingness to work shifts when required."
+      ],
+      "responsibilities": [
+        "Performing diagnostic imaging procedures, including X-rays and other available radiological examinations.",
+        "Operating and maintaining radiographic equipment safely and efficiently.",
+        "Ensuring proper patient positioning and image quality.",
+        "Applying radiation protection principles and ensuring patient and staff safety.",
+        "Preparing patients for imaging procedures and explaining the processes.",
+        "Maintaining accurate patient records and imaging documentation.",
+        "Ensuring proper handling, storage and retrieval of imaging records.",
+        "Carrying out routine equipment checks and reporting faults promptly.",
+        "Working collaboratively with doctors, nurses and other healthcare professionals.",
+        "Ensuring compliance with hospital policies, professional ethics and relevant regulatory standards."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2026-12-31",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011560/radiographer-at-perez-medcare-hospital.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
       "job_title": "Laboratory Technician",
       "company": "Maciland Group of Hospitals",
       "location": "Bariga, Lagos, Nigeria",
@@ -163,6 +271,51 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011462/laboratory-technician-at-maciland-group-of-hospita.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Consultancy - Development of a Training Curriculum on Incident Leadership and Emergency Management Principles for Subnational Preparedness",
+      "company": "Pro-Health International",
+      "location": "Nigeria",
+      "job_type": "Contract",
+      "job_category": "Public Health",
+      "salary": "",
+      "experience": "Minimum of ten years of relevant professional experience in public health, emergency preparedness, incident management, emergency response coordination, or related fields.",
+      "qualification": "Advanced university degree in Public Health, Epidemiology, Emergency Management, Health Security, Disaster Risk Management, or related discipline.",
+      "requirements": [
+        "Advanced university degree in Public Health, Epidemiology, Emergency Management, Health Security, Disaster Risk Management, or related discipline.",
+        "Additional professional training or certification in incident management, emergency preparedness, or public health emergency response.",
+        "Minimum of ten years of relevant professional experience in public health, emergency preparedness, incident management, emergency response coordination, or related fields.",
+        "Demonstrated experience developing competency-based training curricula and instructional materials.",
+        "Practical knowledge of Incident Management Systems and Public Health Emergency Operations Centers.",
+        "Familiarity with Nigeria's public health emergency preparedness and response architecture, particularly at the state level.",
+        "Experience working with government public health institutions, international development organizations, or public health emergency response programs.",
+        "Previous experience developing or facilitating leadership training for senior public health officials will be an added advantage.",
+        "Strong understanding of incident leadership and emergency management principles.",
+        "Proficiency in adult learning methodologies and instructional design.",
+        "Ability to develop practical simulation exercises and scenario-based learning materials.",
+        "Excellent technical writing, analytical, and communication skills.",
+        "Ability to translate complex emergency management concepts into practical learning resources."
+      ],
+      "responsibilities": [
+        "Decision-making, accountability, situational awareness, and adaptive leadership during emergencies.",
+        "Incident Management System (IMS) principles, organizational structures, command functions, coordination mechanisms, and operational responsibilities.",
+        "Emergency Operations Centre (EOC) Management including activation, operational coordination, information management, reporting, and leadership responsibilities.",
+        "Risk Assessment and Emergency Decision-Making including rapid risk assessment, prioritization, evidence-informed decisions, and management of uncertainty.",
+        "Emergency Preparedness and Response Planning including preparedness planning, contingency planning, incident action planning, and operational readiness.",
+        "Coordination and Stakeholder Engagement including multisectoral coordination, interagency collaboration, partner engagement, and communication across government structures.",
+        "Crisis Communication and Leadership including emergency risk communication, leadership communication, public messaging, and managing information during crises.",
+        "Resource Mobilization and Operational Management including resource prioritization, logistics coordination, personnel deployment, and operational continuity.",
+        "Simulation Exercises and Practical Application including scenario-based exercises, leadership decision-making, incident coordination simulations, and after-action reviews."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "2027-01-10",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011617/consultancy-development-of-a-training-curriculum-o.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -210,116 +363,319 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Radiographer",
-      "company": "Perez MedCare Hospital",
-      "location": "Lagos, Nigeria",
+      "job_title": "Optometrist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
       "job_type": "Full Time",
       "job_category": "Allied Health",
-      "salary": "",
-      "experience": "1 - 2 years",
+      "salary": "CONHESS 9",
+      "experience": "",
       "qualification": "BSc",
       "requirements": [
-        "Bachelor’s degree or HND in Radiography from a recognised institution.",
-        "Current registration and valid practising licence with the Radiographers Registration Board of Nigeria (RRBN).",
-        "1–2 years’ relevant work experience is preferred.",
-        "Good knowledge of radiographic techniques and radiation safety.",
-        "Ability to operate diagnostic imaging equipment.",
-        "Excellent communication and interpersonal skills.",
-        "Strong attention to detail and commitment to patient care.",
-        "Ability to work independently and as part of a multidisciplinary team.",
-        "Willingness to work shifts when required."
+        "Degree in relevant Discipline"
       ],
-      "responsibilities": [
-        "Performing diagnostic imaging procedures, including X-rays and other available radiological examinations.",
-        "Operating and maintaining radiographic equipment safely and efficiently.",
-        "Ensuring proper patient positioning and image quality.",
-        "Applying radiation protection principles and ensuring patient and staff safety.",
-        "Preparing patients for imaging procedures and explaining the processes.",
-        "Maintaining accurate patient records and imaging documentation.",
-        "Ensuring proper handling, storage and retrieval of imaging records.",
-        "Carrying out routine equipment checks and reporting faults promptly.",
-        "Working collaboratively with doctors, nurses and other healthcare professionals.",
-        "Ensuring compliance with hospital policies, professional ethics and relevant regulatory standards."
-      ],
+      "responsibilities": [],
       "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/optometrist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Orthotist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "CONHESS 9",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Degree in relevant Discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "registry.cmd@dufuth.gov.ng",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-orthotist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Psychologist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "CONHESS 9",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Degree in relevant Discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-psychologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Physiotherapist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "CONHESS 9",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Degree in relevant Discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/physiotherapist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Nursing Tutor",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "CONHESS 9",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Degree in relevant Discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
       ],
       "date_posted": "2026-12-24",
       "deadline": "",
       "contact_email": "",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/radiographer-perez-medcare-hospital-7",
+      "apply_url": "https://www.myjobmag.com/job/senior-nursing-tutor-david-umahi-federal-university-teaching-hospital",
       "_source": "myjobmag"
     },
     {
-      "job_title": "Consultant Obstetrician & Gynaecologist",
-      "company": "CarePoint Hospitals Limited",
+      "job_title": "Senior Nursing Officer",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "CONHESS 9",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "Degree in relevant Discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-nursing-officer-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Radiographer",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "CONHESS 9",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Degree in relevant Discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/radiographer-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Dental Officer",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Dentist",
+      "salary": "CONMESS 2",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "MBBS in relevant areas"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/dental-officer-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Registrar",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 2",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "MBBS in relevant areas",
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/registrar-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Medical Officer",
+      "company": "David Umahi Federal University Teaching Hospital",
       "location": "Lagos, Nigeria",
       "job_type": "Full Time",
       "job_category": "Doctor",
-      "salary": "package.",
-      "experience": "3 years",
+      "salary": "CONMESS 2",
+      "experience": "",
       "qualification": "BSc",
       "requirements": [
-        "BA/BSc/HND",
-        "MBBS or an equivalent recognised medical qualification",
-        "Full registration with the Medical and Dental Council of Nigeria (MDCN)",
-        "Valid annual practising licence",
-        "Fellowship in Obstetrics and Gynaecology (FMCOG, FWACS or an equivalent recognised qualification)",
-        "Minimum of 3 years' post-fellowship experience as a Consultant Obstetrician & Gynaecologist"
+        "MBBS in relevant areas"
       ],
-      "responsibilities": [
-        "Conduct comprehensive antenatal, obstetric and gynaecological assessments.",
-        "Provide specialist management of normal and high-risk pregnancies.",
-        "Manage obstetric emergencies, including postpartum haemorrhage, pre-eclampsia, eclampsia and obstructed labour.",
-        "Perform and supervise Caesarean sections and other relevant obstetric and gynaecological procedures.",
-        "Diagnose and manage gynaecological conditions, including fibroids, menstrual disorders, infertility, endometriosis and pelvic infections.",
-        "Provide intrapartum and postnatal care, ensuring appropriate monitoring and management of maternal complications.",
-        "Provide family planning and contraceptive counselling.",
-        "Collaborate with Paediatricians, Anaesthetists, Midwives and other healthcare professionals to ensure comprehensive patient care.",
-        "Supervise, mentor and support Medical Officers and other clinical team members.",
-        "Participate in clinical audits, quality improvement initiatives and patient safety programmes.",
-        "Maintain accurate and timely clinical documentation and patient records.",
-        "Ensure compliance with professional, ethical and regulatory standards.",
-        "Participate in clinical meetings, departmental activities and continuous professional development.",
-        "Contribute to the development and implementation of clinical protocols and departmental guidelines.",
-        "Participate in on-call duties and clinical rosters as required."
-      ],
+      "responsibilities": [],
       "how_to_apply": [
         "Apply via the Apply Now button for full details."
       ],
       "date_posted": "2026-12-24",
       "deadline": "",
-      "contact_email": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/consultant-obstetrician-and-gynaecologist-carepoint-hospitals-limited-1",
+      "apply_url": "https://www.myjobmag.com/job/medical-officer-david-umahi-federal-university-teaching-hospital",
       "_source": "myjobmag"
     },
     {
-      "job_title": "Dental Assistant",
-      "company": "All Smiles Dental Clinic",
+      "job_title": "Consultant Pharmacist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Pharmacist",
+      "salary": "CONHESS 13",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Doctor of Pharm."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-pharmacist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Obstetrics & Gynaecology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-obstetrics-and-gynaecology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Paediatrics Neonatologist)",
+      "company": "David Umahi Federal University Teaching Hospital",
       "location": "Lagos, Nigeria",
       "job_type": "Full Time",
-      "job_category": "Dentist",
-      "salary": "₦100,000 - ₦150,000/month",
-      "experience": "Little or no experience required",
-      "qualification": "OND, Secondary School (SSCE)",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BA/BSc/HND",
       "requirements": [
-        "SSCE or OND holder",
-        "Little or no experience required",
-        "Willingness to learn and grow"
+        "Part II Fellowship in relevant speciality"
       ],
-      "responsibilities": [
-        "Assist dentists during dental procedures and treatments.",
-        "Prepare and sterilise dental instruments and equipment.",
-        "Ensure treatment rooms are clean, organised and ready for patients.",
-        "Assist with patient reception, preparation and comfort during procedures.",
-        "Maintain proper infection prevention and control standards.",
-        "Monitor and replenish dental supplies and materials.",
-        "Follow clinic policies, procedures and instructions from supervisors.",
-        "Carry out other clinical support duties as assigned."
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
       ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-paediatrics-neonatologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Paediatrics Nephrologist)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
       "how_to_apply": [
         "Apply via the Apply Now button for full details."
       ],
@@ -327,7 +683,1341 @@
       "deadline": "",
       "contact_email": "",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/dental-assistant-all-smiles-dental-clinic",
+      "apply_url": "https://www.myjobmag.com/job/consultant-paediatrics-nephrologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Emergency Physician)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Anambra, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-emergency-physician-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Ophthalmologist)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-ophthalmologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Otolaryngology- Ent)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-otolaryngology-ent-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Anaesthesiology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-anaesthesiology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Oral Maxillofacial Surgery)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-oral-maxillofacial-surgery-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Psychiatrist)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality",
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-psychiatrist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Urology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-urology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Plastic Surgery)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Uburu, Ebonyi State, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-plastic-surgery-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Clinical Microbiologist)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-clinical-microbiologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Orthopaedic Surgery)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-orthopaedic-surgery-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Paediatric Surgery)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-paediatric-surgery-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Anatomic Pathologist)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality",
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-anatomic-pathologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Neurology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-neurology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Pulmonology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-pulmonology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Gastroenterology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-gastroenterology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Nephrology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-nephrology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Chemical Pathology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "registry.cmd@dufuth.gov.ng",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-chemical-pathology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Haematology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant specialty"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-haematology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Rheumatology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant speciality",
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-rheumatology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Dermatology)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Part II Fellowship in relevant speciality"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-dermatology-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Consultant (Neurosurgery)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "CONMESS 5",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "Part II Fellowship in relevant specialty"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/consultant-neurosurgery-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Health Attendant",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 02",
+      "experience": "",
+      "qualification": "ond",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/health-attendant-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Clerical Assistant",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 02",
+      "experience": "Location",
+      "qualification": "ond",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational",
+        "O'level/Trade Test"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/clerical-assistant-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Clerical Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Uburu, Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "",
+      "qualification": "Secondary School (SSCE), Vocational",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational",
+        "O'level/Trade Test"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/clerical-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Store Keeper",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Uburu, Ebonyi",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "",
+      "qualification": "Secondary School (SSCE), Vocational",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational",
+        "O'level/Trade Test"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/store-keeper-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Health Assistant",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "",
+      "qualification": "O'level/Trade Test",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-health-assistant-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Motor Driver/Mechanic",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "Location",
+      "qualification": "ond",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational",
+        "O'level/Trade Test"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/motor-driver-mechanic-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Porter",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "",
+      "qualification": "ond",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational",
+        "O'level/Trade Test"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-porter-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Fireman",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "Location",
+      "qualification": "ond",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/fireman-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Plant Operator II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 03",
+      "experience": "Location",
+      "qualification": "ond",
+      "requirements": [
+        "Secondary School (SSCE)",
+        "Vocational"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/plant-operator-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Data Processing Assistant",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 05",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "registry.cmd@dufuth.gov.ng",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/data-processing-assistant-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Assistant Environmental Health Technologist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 05",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "registry.cmd@dufuth.gov.ng",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/assistant-environmental-health-technologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Confidential Secretary",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 05",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/confidential-secretary-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Assistant Executive Officer (Account)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 05",
+      "experience": "Location",
+      "qualification": "OND",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/assistant-executive-officer-account-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Library Assistant",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 05",
+      "experience": "",
+      "qualification": "OND",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/library-assistant-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Pharmacy Technician",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Pharmacist",
+      "salary": "CONHESS 06",
+      "experience": "",
+      "qualification": "OND",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "registry.cmd@dufuth.gov.ng",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/pharmacy-technician-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Nursing Midwife",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "CONHESS 06",
+      "experience": "",
+      "qualification": "OND",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/nursing-midwife-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Staff Nurse",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Uburu, Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "CONHESS 06",
+      "experience": "",
+      "qualification": "OND",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/staff-nurse-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Community Health Technician",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Public Health",
+      "salary": "CONHESS 06",
+      "experience": "",
+      "qualification": "OND",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/community-health-technician-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Assistant Social Welfare Officer",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 06",
+      "experience": "Location",
+      "qualification": "OND",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/assistant-social-welfare-officer-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Health Information Management Technician",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 06",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "National Diploma/Technician Certificate in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/health-information-management-technician-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Population Programe Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/population-programe-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Higher Technical Officer",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/higher-technical-officer-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Building Technologist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/building-technologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Architect",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc or HND",
+      "requirements": [
+        "BA/BSc/HND",
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/architect-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Procurement Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/procurement-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Higher Executive Officer (Account)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/higher-executive-officer-account-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Higher Executive Officer (GD)",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Uburu, Ebonyi",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/higher-executive-officer-gd-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Health Information Management Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/health-information-management-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Environmental Health Technologist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Uburu, Ebonyi State, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/environmental-health-technologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Environmental Health Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline",
+        "Submit soft copies of application letters",
+        "Attach detailed CV and photocopies of relevant qualifications",
+        "Include letters from three referees addressed to the Chief Medical Director",
+        "Attach valid local government identification letter"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/environmental-health-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Health Education Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/health-education-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Medical Imaging Scientist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Allied Health",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "B.Sc or HND in relevant discipline.",
+      "requirements": [
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/medical-imaging-scientist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Dental Therapist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Dentist",
+      "salary": "CONHESS 7",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/dental-therapist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Dental Technologist",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Dentist",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/dental-technologist-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Information Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc or HND in relevant discipline",
+      "requirements": [
+        "B.Sc or HND in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/information-officer-ii-david-umahi-federal-university-teaching-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Community Health Officer II",
+      "company": "David Umahi Federal University Teaching Hospital",
+      "location": "Ebonyi, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Public Health",
+      "salary": "CONHESS 7",
+      "experience": "",
+      "qualification": "BSc",
+      "requirements": [
+        "B.Sc or HND in relevant discipline"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-24",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/community-health-officer-ii-david-umahi-federal-university-teaching-hospital",
       "_source": "myjobmag"
     },
     {
@@ -602,6 +2292,46 @@
       "_source": "jobsinnigeria"
     },
     {
+      "job_title": "Registered Nurse / Midwife",
+      "company": "Gynescope Specialist Hospital",
+      "location": "Port Harcourt, Rivers State and Lekki, Lagos State",
+      "job_type": "Full-time",
+      "job_category": "Nurse",
+      "salary": "package",
+      "experience": "3",
+      "qualification": "bsc",
+      "requirements": [
+        "Registered Nurse (RN)",
+        "Registered Midwife (RM)",
+        "Bachelors of Nursing Science (B.NSc) with current license to practice in Nigeria",
+        "Minimum 3 years’ post-registration nursing experience",
+        "Strong clinical skills",
+        "Excellent attention to detail",
+        "Calm under pressure",
+        "Excellent communication and counseling skills",
+        "Empathy and professionalism"
+      ],
+      "responsibilities": [
+        "Provide comprehensive nursing care to patients throughout the fertility treatment pathway",
+        "Assist in IVF/ICSI theatre during oocyte retrievals and embryo transfers",
+        "Support ultrasound-guided procedures and monitoring, blood tests, and medication administration",
+        "Educate and counsel patients and partners on treatment protocols and lifestyle factors",
+        "Maintain accurate clinical documentation",
+        "Coordinate with embryologists and consultants for seamless patient care",
+        "Participate in quality improvement and continuous professional development activities."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: “Application – IVF Fertility Nurse”.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-23",
+      "deadline": "28/12/2026",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medicalworldnigeria.com/post/Registered-Nurse-Midwife-at-Gynescope-Specialist-Hospital?pid=78879",
+      "_source": "medicalworldnigeria"
+    },
+    {
       "job_title": "Business Development Pharmacist",
       "company": "Agary Pharmaceutical Limited",
       "location": "Lagos, Kano, Nigeria",
@@ -782,496 +2512,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1011131/paramedic-at-lily-hospitals-limited.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Senior Medical Laboratory Scientist",
-      "company": "Federal University Oye-Ekiti",
-      "location": "Ekiti, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "2",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Bachelor in Medical Laboratory Science (B.MLS)",
-        "Registration with the Medical Laboratory Council of Nigeria",
-        "Post NYSC or evidence of exemption",
-        "Associate Member of the Institute of Medical Laboratory Scientists (AIMLS) with 2 years of experience."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/senior-medical-laboratory-scientist-federal-university-oye-ekiti",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Senior Nursing Officer",
-      "company": "Federal University Oye-Ekiti",
-      "location": "Ekiti, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "6 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "BA/BSc/HND",
-        "6 years experience",
-        "B.Sc. Nursing registered with the Nursing and Midwifery Council of Nigeria (NMCN)",
-        "OR N.R.N or N.R.M plus 6 years cognate experience registered with NMCN"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/senior-nursing-officer-federal-university-oye-ekiti",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Officer",
-      "company": "Federal University Oye-Ekiti",
-      "location": "Ekiti, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "1 year",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "MBBS or MB Ch.B from a recognised University",
-        "Completion of 1 year housemanship",
-        "Full registration with the Medical and Dental Council of Nigeria (MDCN)",
-        "Completion of NYSC or evidence of exemption"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-officer-federal-university-oye-ekiti",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Principal Medical Officer",
-      "company": "Federal University Oye-Ekiti",
-      "location": "Ekiti, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "9 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Direct appointment of a candidate with MBBS or MB Ch.B from a recognised University plus 9 years residency or post housemanship.",
-        "Evidence of full registration with MDCN and completion of NYSC or evidence of exemption from NYSC."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/principal-medical-officer-federal-university-oye-ekiti",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "State Coordinator (Edo State)",
-      "company": "Fostering Healthy Lifestyle Initiatives (FHLI)",
-      "location": "Edo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Healthcare Management",
-      "salary": "",
-      "experience": "3 - 10 years",
-      "qualification": "BSc",
-      "requirements": [
-        "Bachelor's degree or HND in Public Health, Nursing, Community Health, Biological Sciences, Social Sciences, or a related field",
-        "Minimum of 3 years of progressive experience coordinating community health, tuberculosis (TB), HIV, or maternal and child health programmes in Nigeria",
-        "Demonstrated experience supervising frontline workers/volunteers and working with PHC structures, State Ministries of Health, and community leaders",
-        "Strong reporting, data management, and digital tool skills (Microsoft Office; familiarity with CommCare, KoboToolbox, or similar mobile data tools is an advantage)"
-      ],
-      "responsibilities": [
-        "Coordinate and oversee all FHLI field programmes in Edo State, including community-based TB awareness, house-to-house case identification, referral tracking, and treatment linkage, as well as maternal/child health and WASH outreach.",
-        "Manage, coach, and supervise field teams, community health workers, and frontline volunteers across target LGAs, ensuring timely and accurate daily reporting (including digital tools such as CommCare where applicable).",
-        "Build and maintain strong working relationships with the Edo State Ministry of Health, Primary Health Care (PHC) facilities, State TB Control Programme, Ward Development Committees, traditional leaders, and partner organisations.",
-        "Work closely with the Finance Officer to plan activity budgets, track expenditures, review field retirement and reimbursement requests, and uphold accountability.",
-        "Monitor programme progress against targets, compile regular narrative and data reports for management and donors, and flag implementation gaps early.",
-        "Enforce FHLI's Code of Conduct, Safeguarding, Child Protection, and PSEA standards across all field sites."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/state-coordinator-edo-state-fostering-healthy-lifestyle-initiatives-fhli",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Hospital Store Officer",
-      "company": "CarePoint Hospitals Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "2 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "HND/BSC in Purchasing and Supply, Inventory Management, Business Administration, Accounting or a related discipline.",
-        "Minimum of 2 years' relevant work experience in a hospital or healthcare facility is mandatory.",
-        "Demonstrable experience managing pharmacy stock, laboratory supplies, medical consumables and general hospital inventory.",
-        "Good knowledge of inventory control, stock reconciliation, documentation and storage procedures.",
-        "Knowledge of FIFO/FEFO inventory management principles.",
-        "Proficiency in Microsoft Excel and inventory management systems.",
-        "Strong numerical, analytical and organisational skills."
-      ],
-      "responsibilities": [
-        "Manage and maintain inventory across the hospital's Pharmacy, Laboratory and other departmental stores.",
-        "Receive, inspect and document all incoming medical supplies, drugs, laboratory reagents, consumables, equipment and general supplies.",
-        "Ensure proper storage and organisation of all items in line with their specific storage requirements.",
-        "Maintain accurate records of stock received, issued, transferred and remaining.",
-        "Monitor stock levels and initiate timely replenishment requests to prevent stockouts.",
-        "Monitor expiry dates, batch numbers and product conditions, particularly for drugs, laboratory reagents and other perishable medical supplies.",
-        "Apply appropriate stock rotation procedures, including FIFO and FEFO.",
-        "Issue items to authorised departments upon approved requests and maintain proper documentation.",
-        "Conduct routine physical stock counts and reconcile inventory records.",
-        "Investigate and report stock discrepancies, damages, losses and wastages.",
-        "Ensure proper documentation and accountability for all stock movements.",
-        "Prepare periodic inventory reports and update management on stock availability and replenishment needs.",
-        "Maintain a clean, orderly and secure store environment.",
-        "Liaise with Procurement, Pharmacy, Laboratory, Finance and other departments to ensure efficient inventory management."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/hospital-store-officer-carepoint-hospitals-limited-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Hospital Porters / Laundry Assistant",
-      "company": "CarePoint Hospitals Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "0 - 2 years",
-      "qualification": "Secondary School (SSCE)",
-      "requirements": [
-        "Minimum of SSCE with 0-2 years experience",
-        "Previous experience in a hospital, laundry or housekeeping role is an advantage",
-        "Ability to operate laundry equipment and use ironing equipment safely",
-        "Physically fit and capable of assisting with patient movement",
-        "Good communication and interpersonal skills",
-        "Attention to detail, neatness and good personal hygiene",
-        "Ability to follow instructions and work with minimal supervision",
-        "Willingness to work shifts, weekends and public holidays"
-      ],
-      "responsibilities": [
-        "Safely transport patients between wards, consultation rooms, laboratories and other hospital units",
-        "Assist patients with mobility using wheelchairs, stretchers and hospital trolleys",
-        "Handle and transport hospital supplies, equipment and materials as required",
-        "Collect, sort, wash, dry, fold and organise hospital laundry",
-        "Iron hospital linen and other designated clothing items",
-        "Ensure laundered items are properly arranged and returned to the appropriate units",
-        "Maintain cleanliness and orderliness of the laundry area and assigned equipment",
-        "Handle patients' belongings and hospital linen responsibly",
-        "Observe infection prevention and control procedures when handling used linen",
-        "Respond promptly to requests from nurses, doctors and other hospital staff",
-        "Perform other duties as assigned by the supervisor"
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/hospital-porters-laundry-assistant-carepoint-hospitals-limited",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Customer Service Associate",
-      "company": "CarePoint Hospitals Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "2",
-      "qualification": "BSc",
-      "requirements": [
-        "HND/BSC/BA in any relevant discipline",
-        "1–2 years of experience in customer service or a related role",
-        "Knowledge of HMO processes and healthcare administration is an advantage",
-        "Excellent verbal and written communication skills",
-        "Strong interpersonal and problem-solving abilities",
-        "Good computer literacy and proficiency in Microsoft Office",
-        "Ability to work under pressure and manage multiple requests",
-        "Must be willing to work shifts, weekends and public holidays"
-      ],
-      "responsibilities": [
-        "Welcome and attend to patients and visitors professionally.",
-        "Handle patient enquiries, complaints and feedback promptly.",
-        "Provide accurate information about hospital services and procedures.",
-        "Assist with patient registration, appointment scheduling and follow-ups.",
-        "Process and coordinate HMO requests, including service authorisations and approvals.",
-        "Liaise with HMO providers and internal hospital departments to facilitate timely approvals and resolve service-related issues.",
-        "Verify patients' HMO eligibility and coverage in line with established procedures.",
-        "Follow up on pending HMO requests and communicate updates to patients and relevant departments.",
-        "Maintain accurate customer service records and documentation.",
-        "Escalate unresolved complaints and service-related concerns appropriately.",
-        "Promote patient satisfaction and uphold the hospital's service standards."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/customer-service-associate-carepoint-hospitals-limited",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "ICT Officer",
-      "company": "Capitol Hill Hospital",
-      "location": "Warri, Delta, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "2",
-      "qualification": "BSc",
-      "requirements": [
-        "HND or Bachelor's Degree in Computer Science, Information Technology, Computer Engineering or a related field with 1-2 years experience",
-        "Previous experience in an ICT support or IT administration role",
-        "Good knowledge of computer hardware, software installation and troubleshooting",
-        "Practical experience in network configuration, Wi-Fi management and internet connectivity troubleshooting",
-        "Familiarity with Windows operating systems, Microsoft Office and other relevant applications",
-        "Knowledge of basic cybersecurity, data protection and backup procedures",
-        "Strong analytical, communication and problem-solving skills",
-        "Ability to work independently and respond promptly to technical issues"
-      ],
-      "responsibilities": [
-        "Manage and maintain the organisation's computer systems, network infrastructure and internet connectivity",
-        "Install, configure and maintain computer hardware, software and other ICT equipment",
-        "Troubleshoot and resolve hardware, software, network and connectivity issues",
-        "Provide technical support to staff and learners",
-        "Monitor and maintain Wi-Fi routers, switches and other networking devices",
-        "Manage user accounts, system access, data backups and basic IT security",
-        "Maintain an inventory of ICT equipment and monitor their condition",
-        "Support the setup and maintenance of projectors, printers and other electronic equipment",
-        "Ensure the proper functioning of ICT facilities and report technical faults when necessary",
-        "Recommend appropriate technology solutions to improve operational efficiency",
-        "Perform other ICT-related duties as assigned"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/ict-officer-capitol-hill-hospital",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Driver",
-      "company": "Eastern & Western Hospital",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦100,000 - ₦150,000/month",
-      "experience": "5 - 10 years",
-      "qualification": "Secondary School (SSCE)",
-      "requirements": [
-        "Secondary School (SSCE)",
-        "5 - 10 years driving experience"
-      ],
-      "responsibilities": [
-        "Ensure that the vehicle is always fueled and ready for use.",
-        "Arrange for vehicle repairs as needed.",
-        "Keep mileage records and repair records up-to-date.",
-        "Transport staff, children and/or packages to and from destinations safely.",
-        "Arrive at destinations on schedule."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/driver-eastern-western-hospital",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Brand, Content & Communications Lead",
-      "company": "Lihaxa",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND"
-      ],
-      "responsibilities": [
-        "Develop and execute brand and communication strategies",
-        "Plan content calendars",
-        "Create high-impact content for digital platforms, product launches, and stakeholder communications",
-        "Manage internal and external communications",
-        "Collaborate with cross-functional teams to translate complex concepts into clear narratives",
-        "Monitor brand performance and engagement metrics",
-        "Coordinate with external agencies or partners",
-        "Support sales and marketing campaigns",
-        "Safeguard brand integrity across all touchpoints."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/brand-content-and-communications-lead-lihaxa",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Enterprise Risk Management Associate",
-      "company": "Lily Hospitals Limited",
-      "location": "Warri, Delta",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "Professional Certificate",
-        "Relevant experience in enterprise risk management, internal control, compliance or audit; healthcare experience is an advantage.",
-        "Professional certification in risk management, audit or a related discipline is an advantage."
-      ],
-      "responsibilities": [
-        "Identify and mitigate financial, IT, operational and strategic risks in collaboration with relevant teams.",
-        "Maintain and regularly update the organisation’s risk register.",
-        "Prepare clear risk and control reports, with practical recommendations for management.",
-        "Monitor compliance with statutory requirements and recommend measures to reduce financial and regulatory risks.",
-        "Lead risk champion activities and monitor staff awareness of risk management.",
-        "Conduct regular risk-based audits and test emergency response systems.",
-        "Monitor the functionality, condition and associated risks of key hospital assets and infrastructure."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/enterprise-risk-management-associate-lily-hospitals-limited-4",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Entry Level Accountant",
-      "company": "Vastovers Group",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦100,000 - ₦150,000/month",
-      "experience": "1 year",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "BSc in Accounting",
-        "Knowledge of bookkeeping and financial record keeping",
-        "Attention to details and integrity",
-        "Familiar with accounting softwares like Quickbooks"
-      ],
-      "responsibilities": [
-        "Maintain accurate financial records",
-        "Track daily sales and expenses",
-        "Prepare financial reports",
-        "Ensure proper book-keeping and documentation",
-        "Track and recover credit"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/entry-level-accountant-vastovers-group-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Customer Relations Officer",
-      "company": "iCare Clinics",
-      "location": "Oyo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦50,000 - ₦100,000/month",
-      "experience": "1 - 5 years",
-      "qualification": "OND",
-      "requirements": [
-        "OND",
-        "1 - 5 years experience"
-      ],
-      "responsibilities": [
-        "Initiate relationships with potential clients",
-        "Introduce services and products to clients",
-        "Manage client relationships through effective communication"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/customer-relations-officer-icare-clinics-2",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Business Development Officer – OSMH PPP Lab",
-      "company": "ISN Medical",
-      "location": "Ibadan, Oyo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [
-        "Drive sustainable revenue growth, patient volume, and market penetration for the Oyo State Central Diagnostic Laboratory and Blood Bank through strategic business development, referral network expansion, and high-impact stakeholder management.",
-        "Deliver approved commercial targets across institutional partnerships, corporate accounts, community activations, and sample collection expansion."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-23",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/business-development-officer-osmh-ppp-lab-isn-medical",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Laboratory Scientist (Anatomy)",
@@ -1685,64 +2925,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Audiology Consultant - Hearing Aid Assessment, Fitting and Follow-up",
-      "company": "Hallmark Leadership Initiative (HALI)",
-      "location": "Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "fitting and programming digital behind-the-ear hearing aids",
-      "qualification": "rn",
-      "requirements": [
-        "Qualified audiologist able to deliver assessment, fitting and follow-up at UMTH's ENT department",
-        "Experience fitting and programming digital behind-the-ear hearing aids"
-      ],
-      "responsibilities": [
-        "Assess hearing and fit digital behind-the-ear hearing aids for clients referred through the project's device pathway",
-        "Conduct one follow-up visit per client after fitting"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010898/audiology-consultant-hearing-aid-assessment-fittin.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Clinical Supervisor - PFA and Group Psychosocial Support",
-      "company": "Hallmark Leadership Initiative (HALI)",
-      "location": "Maiduguri, Borno, Nigeria",
-      "job_type": "Contract",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "supervising PFA and/or group PSS delivery, ideally in a humanitarian or protection setting",
-      "qualification": "Licensed/qualified clinical psychologist or equivalent mental health professional",
-      "requirements": [
-        "Licensed/qualified clinical psychologist or equivalent mental health professional",
-        "Experience supervising PFA and/or group PSS delivery, ideally in a humanitarian or protection setting",
-        "Able to provide supervision (remote or periodic in-person) to teams based in Jere and Mobbar LGAs"
-      ],
-      "responsibilities": [
-        "Monthly case-consultation and clinical supervision for the 6 lay counsellors/volunteers delivering PFA and group PSS.",
-        "Review anonymised case discussions; advise on complex-case handling and referral.",
-        "Support volunteer wellbeing and self-care."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010895/clinical-supervisor-pfa-and-group-psychosocial-sup.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Young Christian Medical Doctor",
       "company": "Christian Miracle Hospital",
       "location": "Enugu, Nigeria",
@@ -1778,55 +2960,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010794/young-christian-medical-doctor-at-christian-miracl.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Community Health Extension Worker (CHEW) or Auxiliary Nurse",
-      "company": "Glonos Enterprise",
-      "location": "Ogba, Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "relevant qualifications",
-      "requirements": [
-        "Must reside close to the location (no accommodation provided)."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010878/community-health-extension-worker-chew-or-auxiliar.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Female Registered Nurse",
-      "company": "an Aesthetics Clinic at Glonos Enterprise",
-      "location": "Victoria Island, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Nurse",
-      "salary": "N200,000 - N250,000 monthly",
-      "experience": "",
-      "qualification": "RN",
-      "requirements": [
-        "Must have a valid licence",
-        "Candidates who are currently enrolled in any academic programme are not eligible."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010855/female-registered-nurse-at-an-aesthetics-clinic-at.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -1928,308 +3061,6 @@
       "contact_phone": "08120796570",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1010784/hospital-client-services-officer-at-a-reputable-ho.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Staff Nurse II",
-      "company": "Federal Polytechnic, Bida",
-      "location": "Bida, Niger",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BSc",
-      "requirements": [
-        "Applicants must possess NRN/Midwife Certificate"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/staff-nurse-ii-federal-polytechnic-bida",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Staff Nurse I",
-      "company": "Federal Polytechnic, Bida",
-      "location": "Bida, Niger, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "3 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "NRN with 3 years' cognate experience"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/staff-nurse-i-federal-polytechnic-bida",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Laboratory Scientist",
-      "company": "Federal Polytechnic, Bida",
-      "location": "Bida, Niger, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "Applicants must possess MLS"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-scientist-federal-polytechnic-bida-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Officer",
-      "company": "Federal Polytechnic, Bida",
-      "location": "Bida, Niger, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "Applicants must possess MBBS"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-officer-federal-polytechnic-bida-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Mental Health Therapist",
-      "company": "Dame Chops and Events",
-      "location": "Ikeja, Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Allied Health",
-      "salary": "₦200,000 - ₦300,000/month",
-      "experience": "1 - 5 years",
-      "qualification": "BA/BSc/HND, OND",
-      "requirements": [
-        "Candidates should possess an OND or HND with 1-5 years experience.",
-        "Proven work experience as a Mental Health Therapist or similar role.",
-        "Excellent communication skills.",
-        "Empathy for clients.",
-        "Confidentiality with client information.",
-        "Relevant training and/or certifications as a Mental Health Therapist."
-      ],
-      "responsibilities": [
-        "Establish positive, trusting rapport with patients",
-        "Diagnose and treat mental health disorders",
-        "Create individualized treatment plans according to patient needs and circumstances",
-        "Meet with patients regularly to provide counseling, treatment and adjust treatment plans as necessary",
-        "Conduct ongoing assessments of patient progress",
-        "Involve and advise family members when appropriate"
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-personnel-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Doctor (National)",
-      "company": "International Medical Corps",
-      "location": "Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "2 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [],
-      "responsibilities": [
-        "Provide high quality clinical care to patients based on history, appropriate physical exam, available laboratory, imaging tests, and formulary for treatment of acute and chronic conditions.",
-        "Conduct daily rounds on patients, initiate case discussions, monitor and document patient progress with any changes in management and prognosis.",
-        "Advise if further testing and/or advanced care is required and initiate the referral process.",
-        "Initiate regular case discussions as part of hands-on training.",
-        "Identify gaps in staff training and provide didactic and/or hands-on training as needed.",
-        "Advocate to supervisors for other necessary training of the team staff working and provide necessary training.",
-        "Utilize given data collection tools and provide training to other staff as needed.",
-        "Collect and analyze medical service data to monitor and improve the quality of care for patients and services.",
-        "Ensure standard precautions of Infection Prevention and Control (IPC) measures are always implemented and adhered to as per MoH and international standards.",
-        "Participate in a 24-hour health service delivery system at the clinic/facility/hospital as per shift schedules.",
-        "Adhere to international protocols and standards related to patient assessment, diagnostic and medical prescription of drugs.",
-        "Manage and supervise other clinical staff as directed by supervisor; participate in hiring process if needed.",
-        "Provide health education to patients and community members concerning their diagnoses, healthy diets, physical activity, hygiene promotion, and disease prevention."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-doctor-national-international-medical-corps-6",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Doctor - Surgical (National)",
-      "company": "International Medical Corps",
-      "location": "Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "3 years",
-      "qualification": "ond",
-      "requirements": [],
-      "responsibilities": [
-        "Provide high quality clinical care based on patient history/records and appropriate physical examination.",
-        "Provide inpatient and outpatient services at the supported health facility based on assigned responsibilities.",
-        "Provide accurate prevention information, diagnoses, and treatment including referrals and patient follow-up.",
-        "Conduct routine and emergency procedures according to training and certification in outpatient and inpatient departments.",
-        "Implement primary/secondary health care packages with appropriate protocols and procedures.",
-        "Ensure all IPC measures, including standard sterilization practices, are implemented as per IMC, MoH, and WHO standards.",
-        "Adhere to international drug usage protocols.",
-        "Monitor disease trends and notify supervisor of any changes.",
-        "Identify reportable diseases and notify supervisor and local health authorities; assist with outbreak response if needed."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-doctor-surgical-national-international-medical-corps-2",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Officer, MHPSS",
-      "company": "International Medical Corps",
-      "location": "Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Public Health",
-      "salary": "",
-      "experience": "3 years",
-      "qualification": "BA/BSc/HND, MBA/MSc/MA",
-      "requirements": [
-        "BA/BSc/HND",
-        "MBA/MSc/MA",
-        "3 years experience"
-      ],
-      "responsibilities": [
-        "Support the oversight and organization of the work of MHPSS case management staff.",
-        "Follow up on and actively participate in the recruitment of IMC MHPSS field staff.",
-        "Assist in preparing work schedules and oversee their implementation.",
-        "Support proper planning in terms of logistics, procurements, human resources and budgeting.",
-        "Provide follow-up on program implementation and collect information through written reports and data collection sheets.",
-        "Attend and represent IMC MHPSS Department in meetings as requested.",
-        "Organize and attend MH case management technical meetings.",
-        "Conduct regular visits to communicate and follow up on Primary Health Care Centers.",
-        "Ensure all Psychotropic related measures are in place."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/officer-mhpss-international-medical-corps-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Storekeeper",
-      "company": "CarePoint Hospitals Limited",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "₦100,000 - ₦150,000/month",
-      "experience": "2 - 7 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Minimum of BSC/BA/HND",
-        "At least 2 years' experience in storekeeping, inventory management or warehouse operations",
-        "Good understanding of stock control and inventory management procedures",
-        "Basic computer skills, particularly Microsoft Excel",
-        "Good organisational, communication and record-keeping skills",
-        "High level of integrity, accuracy and accountability",
-        "Previous experience in a hospital or healthcare environment will be an added advantage."
-      ],
-      "responsibilities": [
-        "Receive, inspect and document all incoming goods and supplies.",
-        "Maintain accurate inventory records and stock registers.",
-        "Monitor stock levels and notify management of replenishment needs.",
-        "Ensure proper storage, labelling and arrangement of items.",
-        "Conduct routine stock counts and reconcile discrepancies.",
-        "Monitor expiry dates and ensure proper stock rotation (FIFO/FEFO).",
-        "Issue supplies to authorised departments and maintain proper records.",
-        "Report damaged, expired, missing or low-stock items.",
-        "Prepare periodic inventory reports.",
-        "Ensure the store is clean, organised and secure at all times."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/storekeeper-carepoint-hospitals-limited-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Student Recruitment Manager",
-      "company": "Navitas",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Healthcare Management",
-      "salary": "",
-      "experience": "3",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "1 - 3 years experience"
-      ],
-      "responsibilities": [
-        "Develop and execute targeted recruitment strategies and campaigns.",
-        "Monitor recruitment performance and evaluate campaign effectiveness.",
-        "Establish and maintain strong relationships with high schools and educational consultants.",
-        "Organize and manage recruitment events, including open houses and college fairs.",
-        "Utilise CRM tools to track application trends and monitor performance.",
-        "Collaborate with the marketing team to create recruitment materials."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-22",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/student-recruitment-manager-navitas-15",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Female nurse assistant",
@@ -2699,6 +3530,39 @@
       "_source": "hotnigerianjobs"
     },
     {
+      "job_title": "Double Qualified Nurse",
+      "company": "Homa Clinic & Maternity Home",
+      "location": "Ota, Ogun, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "Minimum - N150,000 on Employment, Minimum - N175,000 on Confirmation",
+      "experience": "1 year",
+      "qualification": "Certified Registered Nurse (RN) / BNSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Others",
+        "1 year experience",
+        "Valid, up-to-date practicing license or an official notification letter from the council"
+      ],
+      "responsibilities": [
+        "Provide hands-on bedside nursing care, track patient vitals, and administer medications and treatments accurately.",
+        "Work alongside physicians during patient consultations, clinical examinations, and minor surgical procedures.",
+        "Manage and support mothers and newborns across antenatal clinics, labor/delivery, and postnatal care.",
+        "Keep clear, thorough, and up-to-date patient charts and nursing documentation.",
+        "Maintain strict ward hygiene, infection prevention practices, and patient safety standards.",
+        "Handle patient triage and respond swiftly during medical or obstetric emergencies."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-21",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/double-qualified-nurse-homa-clinic-maternity-home",
+      "_source": "myjobmag"
+    },
+    {
       "job_title": "Single Qualified Registered Nurse",
       "company": "Homa Clinic & Maternity Home",
       "location": "Ota, Ogun, Nigeria",
@@ -2754,350 +3618,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/medical-doctor-desol-medical-solutions-limited-1",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Double Qualified Nurse",
-      "company": "Homa Clinic & Maternity Home",
-      "location": "Ota, Ogun, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "Minimum - N150,000 on Employment, Minimum - N175,000 on Confirmation",
-      "experience": "1 year",
-      "qualification": "Certified Registered Nurse (RN) / BNSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "Others",
-        "1 year experience",
-        "Valid, up-to-date practicing license or an official notification letter from the council"
-      ],
-      "responsibilities": [
-        "Provide hands-on bedside nursing care, track patient vitals, and administer medications and treatments accurately.",
-        "Work alongside physicians during patient consultations, clinical examinations, and minor surgical procedures.",
-        "Manage and support mothers and newborns across antenatal clinics, labor/delivery, and postnatal care.",
-        "Keep clear, thorough, and up-to-date patient charts and nursing documentation.",
-        "Maintain strict ward hygiene, infection prevention practices, and patient safety standards.",
-        "Handle patient triage and respond swiftly during medical or obstetric emergencies."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/double-qualified-nurse-homa-clinic-maternity-home",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Doctor",
-      "company": "eDokita Health",
-      "location": "Ibadan, Oyo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "1 - 3 years",
-      "qualification": "BSc",
-      "requirements": [
-        "MBBS or equivalent qualification from a recognised institution.",
-        "Valid and current registration with the Medical and Dental Council of Nigeria (MDCN).",
-        "Valid practising licence.",
-        "Minimum of 1–3 years of relevant clinical experience.",
-        "Strong diagnostic, clinical decision-making, and patient management skills.",
-        "Excellent communication and interpersonal skills.",
-        "Ability to work effectively within a multidisciplinary healthcare team.",
-        "Basic computer literacy and familiarity with telemedicine platforms.",
-        "A patient-centred approach with strong professional ethics."
-      ],
-      "responsibilities": [
-        "Conduct patient consultations, medical assessments, and physical examinations.",
-        "Diagnose illnesses and develop appropriate treatment plans.",
-        "Prescribe medications and provide necessary medical interventions.",
-        "Attend to patients through physical consultations and telemedicine platforms.",
-        "Monitor patients' progress and make appropriate referrals when necessary.",
-        "Maintain accurate and confidential patient medical records.",
-        "Provide health education, preventive healthcare advice, and lifestyle recommendations.",
-        "Collaborate with other healthcare professionals, including physiotherapists, psychologists, and nutritionists, to ensure holistic patient care.",
-        "Participate in medical outreach programmes and health awareness campaigns.",
-        "Ensure compliance with clinical standards, medical ethics, and healthcare regulations."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-doctor-edokita-health-3",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Radiologist- Diagnostics",
-      "company": "Shalina Healthcare",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "Medical degree (MD or DO) from an accredited institution",
-        "Completion of an ACGME-accredited residency in Diagnostic Radiology",
-        "Board-certified or board-eligible in Diagnostic Radiology",
-        "Valid state medical license",
-        "Previous experience in a diagnostic radiology setting is preferred",
-        "Familiarity with advanced imaging techniques (e.g., MRI, CT) is a plus",
-        "Strong analytical skills and attention to detail",
-        "Excellent communication and interpersonal skills",
-        "Ability to work collaboratively in a team-oriented environment",
-        "Proficiency in using radiology information systems and electronic medical records"
-      ],
-      "responsibilities": [
-        "Analyze and interpret a variety of imaging studies, including X-rays, CT scans, MRIs, ultrasounds, and mammograms",
-        "Provide timely and accurate reports on imaging findings to referring physicians",
-        "Communicate with patients to explain procedures and alleviate concerns",
-        "Discuss imaging results with patients and referring physicians, ensuring clarity and understanding",
-        "Participate in quality assurance and improvement initiatives to enhance the accuracy and efficiency of imaging services",
-        "Review and verify images for quality and completeness",
-        "Work closely with radiology technicians, nurses, and other healthcare professionals to coordinate patient care",
-        "Collaborate with multidisciplinary teams to develop comprehensive patient management plans",
-        "Adhere to all regulatory and safety standards, including radiation safety protocols",
-        "Ensure compliance with local, state, and federal regulations governing radiological practices"
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/radiologist-diagnostics-shalina-healthcare",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Radiographer",
-      "company": "British Community Hospital and Outpatient Clinics - BCHOC",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Relevant degree or recognised qualification in Radiography."
-      ],
-      "responsibilities": [
-        "Perform diagnostic imaging examinations and ensure quality patient care."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/radiographer-british-community-hospital-and-outpatient-clinics-bchoc",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Laboratory Technician",
-      "company": "Kingsfield Diagnostic Services",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "1 - 10 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BA/BSc/HND",
-        "1 - 10 years of experience"
-      ],
-      "responsibilities": [
-        "Perform routine laboratory investigations under appropriate supervision.",
-        "Operate, clean, and maintain laboratory equipment.",
-        "Carry out quality-control procedures to ensure accurate and reliable results.",
-        "Record, document, and report laboratory results accurately.",
-        "Maintain proper laboratory records and inventory.",
-        "Ensure compliance with laboratory safety, infection prevention, and waste-disposal procedures.",
-        "Assist with sample preparation and other laboratory procedures as required.",
-        "Maintain a clean, organized, and safe laboratory environment.",
-        "Work collaboratively with Medical Laboratory Scientists.",
-        "Maintain patient confidentiality and professional standards at all times.",
-        "Relevant professional registration/licensing where applicable.",
-        "Previous laboratory experience is an advantage.",
-        "Ability to work independently and as part of a team.",
-        "Must be reliable, responsible, and attentive to detail."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-technician-kingsfield-diagnostic-services-28",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Medical Laboratory Scientist",
-      "company": "Kingsfield Diagnostic Services",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "1 - 10 years",
-      "qualification": "BSc",
-      "requirements": [
-        "BMLS or equivalent qualifications",
-        "Valid practicing MLSCN license essential",
-        "Relevant laboratory experience",
-        "Strong attention to detail",
-        "Possess the prescribed academic and professional qualifications relevant to the position applied for",
-        "Be duly registered with the appropriate professional regulatory body, where applicable",
-        "Demonstrate relevant post-qualification experience and professional competence",
-        "Exhibit integrity, excellent interpersonal skills, and the ability to work effectively in a multidisciplinary setting."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-laboratory-scientist-kingsfield-diagnostic-services-12",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Patient Coordinator",
-      "company": "Grandville Medical & Laser",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Healthcare Management",
-      "salary": "",
-      "experience": "2 - 4 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "2 - 4 years of experience in a related field",
-        "BA/BSc/HND qualification"
-      ],
-      "responsibilities": [
-        "Act as the main point of contact for patients after consultation",
-        "Review clinician's documented plan within one hour post-consultation",
-        "Record each referral, investigation, and follow-up appropriately",
-        "Coordinate appointments and specialist referrals within specified timeframes",
-        "Follow up on billing and ensure patient understanding of charges",
-        "Confirm outcomes and document each step taken"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/patient-coordinator-grandville-medical-amp-laser",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Gynecologist",
-      "company": "Feetal Hospital & Maternity Home",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "BA/BSc/HND"
-      ],
-      "responsibilities": [
-        "Consultant Gynecologist is needed to join a newly built hospital & maternity home on full time and part time basis.",
-        "The position is suitable for candidates living around Lekki - Ajah axis."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/gynecologist-feetal-hospital-maternity-home",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Clinical Operations and Networks Lead",
-      "company": "Lihaxa",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "3 years",
-      "qualification": "BSc",
-      "requirements": [
-        "Licensed medical doctor",
-        "Experience in clinical practice, healthcare operations, telemedicine, HMOs or digital health",
-        "Strong clinical judgement, communication and relationship-building skills",
-        "Interest in healthcare technology, AI and improving access to care",
-        "Entrepreneurial mindset"
-      ],
-      "responsibilities": [
-        "Establish clinical protocols, patient-safety standards and oversight for Ally’s AI-powered triage, care navigation and referrals.",
-        "Build reliable referral, consultation, follow-up and care-coordination processes.",
-        "Build and manage CareNet, onboarding hospitals, clinics, pharmacies, laboratories and independent practitioners.",
-        "Develop relationships with healthcare providers, HMOs and healthcare institutions.",
-        "Translate real clinical needs into better digital health workflows, working closely with product and engineering."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/clinical-operations-and-networks-lead-lihaxa",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Internal Control Associate",
-      "company": "Lily Hospitals Limited",
-      "location": "Benin, Edo, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "2 - 3 years",
-      "qualification": "BA/BSc/HND, Professional Certificate",
-      "requirements": [
-        "BA/BSc/HND",
-        "Professional Certificate",
-        "2 - 3 years of relevant experience in internal control, audit, compliance, risk management or a related role."
-      ],
-      "responsibilities": [
-        "Monitor compliance with organisational policies, procedures and internal control standards.",
-        "Conduct routine operational and departmental checks to identify control weaknesses and irregularities.",
-        "Review financial, inventory and operational records for accuracy and completeness.",
-        "Investigate discrepancies, unauthorised transactions and reported irregularities.",
-        "Conduct periodic audits and verification of organisational assets and resources.",
-        "Identify potential operational risks and recommend appropriate control measures.",
-        "Prepare internal control reports and communicate findings to Management.",
-        "Follow up on corrective actions to ensure identified control gaps are addressed.",
-        "Ensure proper documentation and accountability across departments.",
-        "Collaborate with relevant departments to promote compliance and improve operational processes."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing. Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/internal-control-associate-lily-hospitals-limited-12",
       "_source": "myjobmag"
     },
     {
@@ -4337,39 +4857,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Midwife Assistant",
-      "company": "Kalthum Foundation for Peace",
-      "location": "Rann (Kala Balge), Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "2",
-      "qualification": "Diploma in Midwifery and Nursing",
-      "requirements": [
-        "Possession of a valid practicing license",
-        "At least 2 years post-qualifying experience in a similar environment/Humanitarian context",
-        "Essential computer literacy (word, excel, and internet)",
-        "Understanding of humanitarian operations principles, standards, and best practices"
-      ],
-      "responsibilities": [
-        "Ensuring the implementation and continuity of antenatal and postnatal care, family planning, obstetrical care, neonatal and comprehensive abortion care, management of victims of sexual violence, reproductive tract infections and Fistula care.",
-        "Collaborating with the medical doctor and /or nurse in the management of Sexual Violence cases",
-        "Ensuring hygiene and sterilization criteria are met according to National specifications.",
-        "Guaranteeing a regular and ongoing supply of drugs and equipment required for maternity activities.",
-        "Properly following up all new born babies from delivery until discharge."
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009627/midwife-assistant-at-kalthum-foundation-for-peace.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Laboratory Scientist - Microbiology Major",
       "company": "Emel Hospitals Limited",
       "location": "Lagos, Nigeria",
@@ -4488,216 +4975,6 @@
       "contact_email": "",
       "contact_phone": "+234 8062876330",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009194/sonographer-at-sublime-medical-diagnostics.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "NCD Clinician",
-      "company": "Kalthum Foundation for Peace",
-      "location": "Ngala, Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "2 to 5 years",
-      "qualification": "A degree or diploma in Community Health Extension Worker or A diploma in Community Nursing",
-      "requirements": [
-        "Active professional license to practice",
-        "Practical 2 to 5 years clinical experience in managing NCD diseases",
-        "Proficiency in electronic health records (EHR) or health management information systems",
-        "Strong patient communication",
-        "Clinical problem-solving",
-        "Team leadership"
-      ],
-      "responsibilities": [
-        "Conduct initial and follow-up patient consultations",
-        "Order and interpret diagnostic tests",
-        "Prescribe individualized treatment plans",
-        "Track treatment response and adjust medications",
-        "Screen for chronic complications",
-        "Educate patients on lifestyle modifications",
-        "Identify severe NCD cases and coordinate safe referrals",
-        "Maintain accurate patient files",
-        "Update NCD registries",
-        "Work alongside midwives/nurses and public health teams"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009632/ncd-clinician-at-kalthum-foundation-for-peace.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Community Health Extension Worker",
-      "company": "Kalthum Foundation for Peace",
-      "location": "Rann (Kala Balge), Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Public Health",
-      "salary": "",
-      "experience": "in Rann (Kala Balge), Borno State, Nigeria, or similar humanitarian/emergency contexts, is a significant advantage.",
-      "qualification": "Certificate of Junior Community Health extension work, with certificate and license form CHPRBN",
-      "requirements": [
-        "Able to communicate and work well with people in the community.",
-        "Willing to work in the outskirt communities.",
-        "Matured, approachable, friendly and honest.",
-        "Able to work independently when necessary.",
-        "Fluency in ENGLISH, KANURI and HAUSA"
-      ],
-      "responsibilities": [
-        "Provide basic healthcare services to community members, under the supervision and guidance of Senior Community Health Extension Worker.",
-        "Conduct health assessments and screenings, including vital signs measurement, basic medical history taking, and health education.",
-        "Assist in the implementation of community health programs, including vaccination campaigns, child health initiatives, and disease prevention activities.",
-        "Conduct home visits and community outreach to educate and raise awareness about health issues, promoting healthy behaviours and practices.",
-        "Administer basic treatments and medications as directed by Senior Community Health Extension Worker, following established protocols and guidelines.",
-        "Support in the management and maintenance of medical records and documentation, ensuring accuracy and confidentiality.",
-        "Collaborate with other healthcare team members, such as nurses, doctors, and community health workers, in providing comprehensive healthcare services.",
-        "Participate in training and capacity-building activities to enhance knowledge and skills in community health promotion and primary healthcare.",
-        "Monitor and report on community health indicators and trends, contributing to the assessment and evaluation of program effectiveness.",
-        "Assist in the organization and coordination of health education sessions, workshops, and community events.",
-        "Conduct health counselling and provide guidance on preventive measures, disease management, and healthy lifestyle choices.",
-        "Support in the identification and referral of cases requiring specialized healthcare services or further medical attention."
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009631/community-health-extension-worker-at-kalthum-found.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Senior Community Health Extension Worker",
-      "company": "Kalthum Foundation for Peace",
-      "location": "Rann (Kala Balge), Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Public Health",
-      "salary": "",
-      "experience": "in Rann, (Kala Balge) Borno State, Nigeria, or similar humanitarian/emergency contexts, is a significant advantage.",
-      "qualification": "Diploma in Community Health with certificate and license from CHPRBN",
-      "requirements": [
-        "Able to communicate and work well with people in the community.",
-        "Able to guide, supervise and give good leadership to his subordinates.",
-        "Willing to work in the outskirt communities.",
-        "Matured, approachable, friendly and honest.",
-        "Able to work independently when necessary.",
-        "Fluency in ENGLISH, KANURI and HAUSA"
-      ],
-      "responsibilities": [
-        "Treatment of common medical conditions and injuries according to CHPRBN SCHEW standing orders or protocol.",
-        "Maternal and child health, including reproductive health, e.g. provision of antenatal care and delivery of normal pregnancy, postnatal care and specified reproductive health services.",
-        "Managing logistics and cold chain system, carrying out of equipment sterilization according to established protocol.",
-        "Performing simple laboratory tests and examinations e.g. hemoglobin estimation, stool and urine testing etc.",
-        "Provide leadership and supervision to a team of Community Health Extension Workers, ensuring they deliver high-quality healthcare services within the community.",
-        "Coordinate and oversee the implementation of health programs and interventions in line with the objectives and guidelines of the medical intervention program.",
-        "Plan and organize community health outreach activities, including health education sessions, immunization campaigns, and screening programs.",
-        "Train and mentor Community Health Extension Workers on clinical skills, health promotion, and disease prevention strategies.",
-        "Ensure the availability and proper use of medical equipment, supplies, and pharmaceuticals by conducting regular inventory checks and monitoring stock levels.",
-        "Collaborate with local community leaders, stakeholders, and organizations to foster partnerships and promote community engagement in health initiatives.",
-        "Monitor and evaluate the performance of Community Health Extension Workers, providing feedback, guidance, and support to enhance their skills and competencies.",
-        "Collect and analyse data on health indicators, disease patterns, and health outcomes to inform program planning, decision-making, and reporting.",
-        "Ensure compliance with national health policies, guidelines, and protocols in the delivery of healthcare services.",
-        "Conduct regular monitoring and supervision visits to health facilities and communities to assess the quality of care and address any issues or challenges.",
-        "Assist in the development and implementation of health education materials, tools, and resources tailored to the needs and cultural context of the community.",
-        "Participate in coordination meetings, workshops, and training sessions to enhance knowledge."
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009630/senior-community-health-extension-worker-at-kalthu.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Health Information Officer",
-      "company": "Kalthum Foundation for Peace",
-      "location": "Rann (Kala Balge), Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Public Health",
-      "salary": "",
-      "experience": "",
-      "qualification": "Diploma in Health Records Management (NDHRM)",
-      "requirements": [
-        "Able to communicate and work well with people in the community",
-        "Able to guide, supervise and give good leadership to his/her subordinates",
-        "Willing work in the outskirt communities",
-        "Matured, approachable, friendly and honest",
-        "Able to work independently when necessary",
-        "Fluency in ENGLISH, KANURI and HAUSA"
-      ],
-      "responsibilities": [
-        "Collect and record accurate and comprehensive medical data and information from patients",
-        "Ensure proper documentation and maintenance of medical records",
-        "Organize and maintain medical records in a systematic and confidential manner",
-        "Enter and update patient information in electronic health record systems",
-        "Assist healthcare professionals in retrieving and interpreting medical records",
-        "Collaborate with healthcare providers to ensure timely and accurate documentation",
-        "Verify and validate medical information for accuracy and completeness",
-        "Compile and prepare reports, summaries, and statistical data",
-        "Assist in the coordination of scheduling and appointment management",
-        "Maintain effective communication and collaboration with other members of the healthcare team",
-        "Follow standard operating procedures and quality control measures"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009629/health-information-officer-at-kalthum-foundation-f.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Nutrition Provider",
-      "company": "Kalthum Foundation for Peace",
-      "location": "Cross Kauwa (Kukawa LGA), Borno, Nigeria",
-      "job_type": "",
-      "job_category": "Public Health",
-      "salary": "",
-      "experience": "Community Health Extension Work (CHEW) / SCHEW, Community Nursing",
-      "qualification": "rn",
-      "requirements": [
-        "Community Health Extension Work (CHEW) / SCHEW",
-        "Minimum of 1-3 years of proven experience in direct implementation of Community-Based Management of Acute Malnutrition (CMAM) programs",
-        "Demonstrated hands-on experience with anthropometric measurements, appetite testing, and administering routine medications within a CMAM context",
-        "Strong experience in providing Infant and Young Child Feeding (IYCF) counselling",
-        "Proficient in data collection, record-keeping, and basic reporting for nutrition programs",
-        "Experience working in community settings and with vulnerable populations",
-        "Prior experience in Kukawa (Cross Kauwwa), Borno State, Nigeria, or similar humanitarian/emergency contexts, is a significant advantage."
-      ],
-      "responsibilities": [
-        "Conduct thorough anthropometric assessments for all children and relevant individuals presenting for CMAM services.",
-        "Assess for medical complications and danger signs, and evaluate appetite using the appetite test.",
-        "Accurately apply admission and discharge criteria for OTP and SFP based on national guidelines.",
-        "Ensure proper registration and documentation of all beneficiaries in relevant registers and individual treatment cards.",
-        "Provide Ready-to-Use Therapeutic Food (RUTF) to children with Severe Acute Malnutrition (SAM) without complications, based on their weight and age.",
-        "Administer routine medications according to protocol.",
-        "Monitor the child's progress weekly, identifying improvements, deterioration, or non-response.",
-        "Provide clear instructions to caregivers on RUTF administration, hygiene, and danger signs requiring immediate return.",
-        "Refer complicated cases or those failing to respond to a Stabilization Centre (SC) or higher-level care.",
-        "Provide Ready-to-Use Supplementary Food (RUSF) to children with Moderate Acute Malnutrition (MAM).",
-        "Conduct regular anthropometric monitoring to ensure progress and prevent deterioration to SAM.",
-        "Provide targeted nutrition and hygiene education."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-17",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009625/nutrition-provider-at-kalthum-foundation-for-peace.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -5881,6 +6158,40 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1008540/analysis-evidence-ae-officer-at-international-comm.html",
       "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "School Nurse",
+      "company": "Rainbow Educational Services Limited",
+      "location": "Maba, Ogun, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "5 years",
+      "qualification": "BSc",
+      "requirements": [
+        "Bachelor's degree in Nursing or Registered Nurse (RN)",
+        "Must have relevant nursing certification",
+        "Minimum of 5 years in a clinical setting",
+        "Proficient in English (oral and written)"
+      ],
+      "responsibilities": [
+        "Responsible for providing first aid care to pupils",
+        "Administration of medication to pupils with chronic illnesses",
+        "Communicating information on health issues to the school community",
+        "Detect health problems through regular screenings",
+        "Keep track of students’ vaccination records",
+        "Update students’ medical history",
+        "Ensure compliance with national and local health laws"
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-16",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/school-nurse-rainbow-educational-services-limited-5",
+      "_source": "myjobmag"
     },
     {
       "job_title": "Female Housekeeper",
@@ -9378,47 +9689,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Pharmacy Technician",
-      "company": "Aniso Specialist Medical Centre",
-      "location": "Benin City, Edo, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "",
-      "experience": "2",
-      "qualification": "OND",
-      "requirements": [
-        "OND/HND in Pharmacy Technology or a related field.",
-        "Minimum of 2 years experience in a pharmacy or hospital setting.",
-        "Strong attention to detail and time management.",
-        "Ability to take instructions and execute them efficiently.",
-        "Respect for workplace structure, teamwork, and professional conduct.",
-        "Excellent communication and customer service skills.",
-        "Must be computer literate and able to use digital systems confidently.",
-        "A valid Pharmacy Technician license must be readily available.",
-        "Must reside in Benin city."
-      ],
-      "responsibilities": [
-        "Assist in filling prescriptions and dispensing medication accurately.",
-        "Receive, store, and manage pharmaceutical stock.",
-        "Ensure accurate labeling and packaging of prescriptions.",
-        "Update patient records and inventory systems.",
-        "Monitor drug usage and stock levels.",
-        "Provide necessary information to patients regarding medication use.",
-        "Ensure the pharmacy workspace is clean and well-organised.",
-        "Comply with hospital rules and pharmaceutical standards."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-10",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1006108/pharmacy-technician-at-aniso-specialist-medical-ce.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Pharmacist",
       "company": "The Pharmacy Chain",
       "location": "Lekki, Ajah - Lagos, Mowe - Ogun, Warri - Delta, Calabar - Cross River",
@@ -10833,41 +11103,6 @@
       "_source": "medicalworldnigeria"
     },
     {
-      "job_title": "School Nurse",
-      "company": "Rainbow Educational Services Limited",
-      "location": "Maba, Ogun, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "3 years in a clinical setting",
-      "qualification": "Bachelor's degree in Nursing or Registered Nurse (RN)",
-      "requirements": [
-        "Bachelor's degree in Nursing or Registered Nurse (RN)",
-        "Must have relevant nursing certification",
-        "Minimum of 3 years in a clinical setting",
-        "Proficient in English (oral and written)"
-      ],
-      "responsibilities": [
-        "Providing first aid care to pupils",
-        "Administration of medication to pupils with chronic illnesses/conditions",
-        "Conducting health awareness/promotion campaigns",
-        "Detecting health problems in early stages through regular screenings",
-        "Keeping track of students’ vaccination records",
-        "Updating students’ medical history",
-        "Ensuring compliance with national and local health laws"
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-07",
-      "deadline": "2026-12-31",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medicalworldnigeria.com/post/School-Nurse-at-Rainbow-Educational-Services-Limited?pid=78819",
-      "_source": "medicalworldnigeria"
-    },
-    {
       "job_title": "Associate Pharmacist",
       "company": "Reliance Health",
       "location": "Lagos, Nigeria",
@@ -11556,45 +11791,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Optometrist",
-      "company": "Lily Hospitals Limited",
-      "location": "Benin, Edo, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "1–2 years of relevant clinical experience is preferred.",
-      "qualification": "Doctor of Optometry (OD) degree from a recognised institution.",
-      "requirements": [
-        "Current registration with the Optometrists and Dispensing Opticians Registration Board of Nigeria (ODORBN).",
-        "Valid practising licence.",
-        "Fresh graduates with the required professional registration and practising licence may be considered."
-      ],
-      "responsibilities": [
-        "Conduct comprehensive eye examinations and visual assessments.",
-        "Perform refraction tests to determine patients' corrective lens requirements.",
-        "Diagnose and manage common visual and ocular conditions within the scope of practice.",
-        "Prescribe spectacles, contact lenses, and other appropriate vision correction options.",
-        "Conduct relevant diagnostic procedures, including visual acuity tests, tonometry, and slit-lamp examinations.",
-        "Identify signs of eye diseases and refer patients to an Ophthalmologist when specialised medical or surgical intervention is required.",
-        "Educate patients on eye health, vision care, and preventive measures.",
-        "Maintain accurate patient records and clinical documentation.",
-        "Monitor patients' progress and provide appropriate follow-up care.",
-        "Ensure proper handling and maintenance of optometry equipment.",
-        "Collaborate with other healthcare professionals to support comprehensive patient care.",
-        "Adhere to professional standards, clinical protocols, and patient safety requirements."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-04",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1002619/optometrist-at-lily-hospitals-limited.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Customer Service / HMO Officer",
       "company": "Lily Hospitals Limited",
       "location": "Benin, Edo, Nigeria",
@@ -12028,49 +12224,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1002104/physiotherapist-certified-pilates-instructor-at-sm.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Medical Lab Scientist - Chemistry Major and Med Lab Tech",
-      "company": "Cypresshill Hospital",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "₦200,000 - ₦300,000/month",
-      "experience": "3 years",
-      "qualification": "BA/BSc/HND",
-      "requirements": [
-        "Proficient use of 5 parts hematology analyzer",
-        "Proficient use of semi-auto chemistry analyzer",
-        "Proficient use of FIA immunoassay machine",
-        "Proficient use of ISE machine",
-        "Proficient use of ABG analyzer",
-        "Proficient use of lab incubator"
-      ],
-      "responsibilities": [
-        "Maintaining accurate, complete health care records and reports",
-        "Monitoring, reporting, recording changes and escalating critical values in patient laboratory results",
-        "Storing and setting up laboratory equipment",
-        "Collecting blood, tissue, and other samples from patients",
-        "Labeling and preparing samples for testing",
-        "Performing routine tests and analyzing samples",
-        "Recording test data and results in patients' medical records",
-        "Using and maintaining laboratory equipment, such as microscopes and cell counters",
-        "Discussing results and findings with physicians or supervisors",
-        "Maintaining quality control of samples and adhering to laboratory standards",
-        "Maintaining accurate records and reporting data",
-        "Matching blood for transfusions",
-        "Testing for drug levels in the blood"
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-03",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-lab-scientist-chemistry-major-and-med-lab-tech-cypresshill-hospital-1",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Health, Safety & Environment (HSE) Lead",
@@ -14237,46 +14390,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Aesthetic Doctor",
-      "company": "HRLeverage Africa",
-      "location": "Victoria Island, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Doctor",
-      "salary": "N900,000 monthly",
-      "experience": "Minimum of 3 years' relevant hands-on experience in aesthetic medicine, dermatology or cosmetic medicine.",
-      "qualification": "MBBS degree or equivalent qualification from a recognised institution.",
-      "requirements": [
-        "Full registration with the Medical and Dental Council of Nigeria (MDCN).",
-        "Current and valid MDCN annual practising licence.",
-        "Proven experience in administering dermal fillers, Botox and other non-surgical aesthetic procedures.",
-        "Practical knowledge of laser treatments and other advanced aesthetic devices.",
-        "Relevant training or certification in Aesthetic Medicine, Dermatology or Cosmetic Medicine is an added advantage.",
-        "Strong knowledge of patient safety, infection prevention and clinical emergency management."
-      ],
-      "responsibilities": [
-        "Conduct patient consultations, assess medical histories and evaluate skin conditions to determine suitable aesthetic treatments.",
-        "Develop personalised treatment plans based on patients' needs, expectations and medical suitability.",
-        "Perform aesthetic procedures, including Botox and dermal filler injections, chemical peels, microneedling, PRP and mesotherapy.",
-        "Administer advanced laser and energy-based treatments, including IPL, HIFU and radiofrequency therapies.",
-        "Monitor patients' progress and provide appropriate post-treatment care and follow-up.",
-        "Identify, manage and respond promptly to treatment complications and medical emergencies.",
-        "Maintain accurate patient records, treatment documentation and before-and-after photographs.",
-        "Ensure proper patient consent and adherence to clinical safety, hygiene and professional standards.",
-        "Supervise and provide clinical guidance to aesthetic nurses, beauty therapists and laser technicians.",
-        "Maintain excellent patient relationships and contribute to client retention and the clinic's reputation."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-26",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/998142/aesthetic-doctor-at-hrleverage-africa.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
       "job_title": "Principal Research Scientist and Director of Health Research",
       "company": "Innovations for Poverty Action (IPA)",
       "location": "Nigeria",
@@ -15315,44 +15428,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/995956/sonographer-at-jv-management-consulting.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Sonographer (Full-Time / Part-Time)",
-      "company": "DLAB Medicare Services Limited",
-      "location": "Ibadan, Oyo, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Allied Health",
-      "salary": "Competitive and commensurate with qualifications, experience, and employment arrangement.",
-      "experience": "Minimum of 2 years’ experience in a diagnostic center or hospital and must be computer literate",
-      "qualification": "BSc / HND in Radiography, Medical Imaging, Ultrasonography, or a related field",
-      "requirements": [
-        "Technical knowledge of ultrasound equipment and techniques",
-        "Demonstrated competence in routine diagnostic ultrasound examinations",
-        "Valid practicing license/registration with the relevant professional regulatory body in Nigeria (RRBN)",
-        "Strong patient-care, communication, documentation, adaptability, teamwork and technical skills."
-      ],
-      "responsibilities": [
-        "Perform ultrasound examinations including abdominal, pelvic, obstetric, gynecological, soft tissue, and other ultrasound examinations",
-        "Verify patient identity, clinical requests, and consent before examinations",
-        "Obtain diagnostic-quality images, measurements, and examination documentation",
-        "Ensure findings are appropriately documented and final reports are accurately issued",
-        "Maintain patient privacy, dignity, comfort, and confidentiality",
-        "Perform routine equipment checks and report defects or maintenance requirements",
-        "Follow infection prevention, transducer cleaning, and patient safety procedures",
-        "Maintain accurate patient records and daily examination statistics",
-        "Communicate urgent or unexpected findings through approved clinical escalation procedures",
-        "Coordinate with DLAB management regarding appointments, clinic schedules, and operational requirements."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites).",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-23",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/995276/sonographer-fulltime-parttime-at-dlab-medicare-ser.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -16594,35 +16669,6 @@
       "contact_phone": "",
       "apply_url": "https://jobsinnigeria.careers/jobs/mental-health-psychosocial-support-mhpss-officer-street-child/",
       "_source": "jobsinnigeria"
-    },
-    {
-      "job_title": "Superintendent Female Pharmacist",
-      "company": "E-Vigor Pharmaceutical",
-      "location": "Ogudu GRA Phase 2, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Pharmacist",
-      "salary": "N250,000 - N300,000 per month",
-      "experience": "1–2 years of post-NYSC professional experience",
-      "qualification": "B.Pharm or Pharm.D degree",
-      "requirements": [
-        "B.Pharm or Pharm.D degree from a recognised institution.",
-        "Fully registered with the Pharmacists Council of Nigeria (PCN).",
-        "Good knowledge of pharmaceutical practice and patient care.",
-        "Excellent communication and interpersonal skills.",
-        "Strong leadership, organisational and managerial abilities.",
-        "High standards of professionalism and ethical conduct"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-19",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/994164/superintendent-female-pharmacist-at-a-reputable-co.html",
-      "_source": "hotnigerianjobs"
     },
     {
       "job_title": "Production Pharmacist",
@@ -20667,49 +20713,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/989745/medical-counsellor-at-skipper-eyeq-hospitals-niger.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Licensed Medical Laboratory Scientist",
-      "company": "BridgeHedge Limited",
-      "location": "Ikeja, Lagos, Nigeria",
-      "job_type": "Full-time",
-      "job_category": "Medical Laboratory Scientist",
-      "salary": "",
-      "experience": "1–2 years is an advantage",
-      "qualification": "Bachelor's degree (BMLS) in Medical Laboratory Science from a recognised institution.",
-      "requirements": [
-        "Must possess a valid practising licence from the Medical Laboratory Science Council of Nigeria (MLSCN).",
-        "Must be duly registered with the appropriate professional regulatory body.",
-        "Strong knowledge of laboratory procedures, diagnostic techniques, and quality management systems.",
-        "Proficiency in operating modern laboratory equipment.",
-        "Excellent analytical, organisational, and problem-solving skills.",
-        "Ability to work independently and as part of a healthcare team.",
-        "Strong attention to detail and commitment to patient confidentiality."
-      ],
-      "responsibilities": [
-        "Perform and supervise laboratory investigations across various disciplines, including haematology, microbiology, chemical pathology, immunology, and parasitology.",
-        "Collect, receive, label, process, and analyse patient specimens in accordance with established laboratory procedures.",
-        "Operate, calibrate, troubleshoot, and maintain laboratory equipment.",
-        "Validate and interpret laboratory results to ensure accuracy and reliability.",
-        "Prepare and release laboratory reports within stipulated turnaround times.",
-        "Maintain proper documentation and records of laboratory investigations.",
-        "Implement and monitor quality control and quality assurance procedures.",
-        "Ensure compliance with laboratory safety protocols, infection prevention measures, and professional standards.",
-        "Identify and report abnormal or critical test results to the appropriate medical personnel.",
-        "Supervise and provide technical guidance to laboratory technicians and other support staff.",
-        "Monitor laboratory reagents, consumables, and equipment inventory.",
-        "Participate in internal audits, external quality assessment programmes, and continuous professional development."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-12",
-      "deadline": "2026-12-24",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/989972/licensed-medical-laboratory-scientist-at-bridgehed.html",
       "_source": "hotnigerianjobs"
     },
     {
