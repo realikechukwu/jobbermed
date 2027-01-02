@@ -1,15 +1,242 @@
 {
   "metadata": {
-    "extracted_at": "2027-01-01T10:46:33.019268",
+    "extracted_at": "2027-01-02T10:07:45.417295",
     "model": "gpt-4o-mini",
-    "total_processed": 872,
+    "total_processed": 868,
     "duplicates_removed": 132,
-    "skipped_old": 17,
+    "skipped_old": 20,
     "skipped_empty": 0,
     "errors": 0,
-    "openai_calls": 148
+    "openai_calls": 145
   },
   "jobs": [
+    {
+      "job_title": "Sales Nurse",
+      "company": "Dokitami",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "₦200,000 - ₦300,000/month",
+      "experience": "1 - 2 years",
+      "qualification": "Professional Certificate",
+      "requirements": [
+        "RN qualification with valid practising licence",
+        "Minimum 1–2 years clinical experience",
+        "Proven sales, telemarketing, or customer conversion experience",
+        "Excellent communication and follow-up skills",
+        "Target-driven and comfortable working with daily sales targets"
+      ],
+      "responsibilities": [
+        "Promote healthcare services",
+        "Follow up leads and convert enquiries to paid consultations/subscriptions"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2027-01-02",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/sales-nurse-dokitami",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Communications Nurse",
+      "company": "Dokitami",
+      "location": "Lagos, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "1 - 2 years",
+      "qualification": "RN",
+      "requirements": [
+        "RN qualification with valid practising licence",
+        "Minimum 1–2 years clinical experience",
+        "Excellent spoken and written communication skills",
+        "Empathetic, patient, and professional",
+        "Good documentation and computer skills"
+      ],
+      "responsibilities": [
+        "Handle patient communication",
+        "Address health enquiries",
+        "Manage follow-ups and appointment coordination",
+        "Educate patients via calls and WhatsApp"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2027-01-02",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/communications-nurse-dokitami",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Medical Officer",
+      "company": "Nizamiye Hospital",
+      "location": "Abuja, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "Location",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "MBBS or MBChB degree, or an equivalent recognized medical qualification.",
+        "Successful completion of a 12-month housemanship programme.",
+        "Full registration with the Medical and Dental Council of Nigeria (MDCN).",
+        "Valid annual practising licence issued by the MDCN.",
+        "NYSC discharge, exemption, or exclusion certificate.",
+        "Sound clinical knowledge, diagnostic skills, and ability to manage medical emergencies.",
+        "Strong decision-making and problem-solving skills with the ability to work effectively under pressure.",
+        "Excellent communication, interpersonal, and teamwork skills, with a commitment to patient-centred care."
+      ],
+      "responsibilities": [
+        "Provide comprehensive medical care to patients, including clinical assessment, diagnosis, treatment, and follow-up.",
+        "Conduct patient examinations, request appropriate diagnostic investigations, and develop individualized treatment plans.",
+        "Attend to medical emergencies and provide timely interventions in accordance with hospital clinical protocols.",
+        "Maintain accurate and up-to-date patient records, medical reports, and clinical documentation.",
+        "Collaborate with consultants, nurses, and other healthcare professionals to ensure effective and coordinated patient care.",
+        "Participate in ward rounds, patient referrals, on-call duties, and continuous medical education activities."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2027-01-02",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/medical-officer-nizamiye-hospital",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Nutrition Assistant",
+      "company": "Global Village Healthcare Initiative for Africa (GHIV Africa)",
+      "location": "Yobe, Nigeria",
+      "job_type": "Contract",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "Location",
+      "qualification": "BA/BSc/HND",
+      "requirements": [
+        "BA/BSc/HND",
+        "Experience",
+        "Location Yobe",
+        "Relevant qualifications"
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2027-01-02",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/nutrition-assistant-global-village-healthcare-initiative-for-africa-ghiv-africa-3",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Sales Development Agent",
+      "company": "Maisha Meds",
+      "location": "Ekiti, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "Location",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "Good communication and persuasion skills",
+        "Confidence in approaching business owners",
+        "Self-motivated and able to work independently",
+        "Experience in sales, business development, FMCG, healthcare, pharmaceuticals or technology sales",
+        "Entry-level candidates welcomed",
+        "Comfortable with field visits and remote follow-ups"
+      ],
+      "responsibilities": [
+        "Identify and approach pharmacies and other relevant healthcare facilities.",
+        "Introduce Maisha Meds POS and demonstrate how it can improve their business operations.",
+        "Generate and manage your own sales leads.",
+        "Follow up with prospects and convert opportunities into active customers.",
+        "Build and maintain relationships with pharmacy owners and decision-makers.",
+        "Keep accurate records of sales activities and pipeline progress."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2027-01-02",
+      "deadline": "",
+      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/sales-development-agent-maisha-meds-1",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Female nurse assistant",
+      "company": "TSA",
+      "location": "Wuse 2, FCT, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Nurse",
+      "salary": "NGN80,000 - NGN90,000 / monthly",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/female-nurse-assistant-2742",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Female mid wife",
+      "company": "TSA",
+      "location": "Banana Island, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Nurse",
+      "salary": "NGN150,000 - NGN170,000 / monthly",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/female-mid-wife-2741",
+      "_source": "medlocum"
+    },
+    {
+      "job_title": "Professional Driver",
+      "company": "TSA",
+      "location": "Mowe ofada, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Other",
+      "salary": "NGN150,000 - NGN160,000 / monthly",
+      "experience": "",
+      "qualification": "",
+      "requirements": [],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://medlocumjobs.com/jobs/professional-driver-2740",
+      "_source": "medlocum"
+    },
     {
       "job_title": "Medical Officer",
       "company": "Medical Locum Jobs",
@@ -34,12 +261,12 @@
     {
       "job_title": "Experienced Midwife",
       "company": "Borat Clinic & Maternity Centre",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full Time",
+      "location": "Kubwa, Abuja, Nigeria",
+      "job_type": "Full-Time",
       "job_category": "Nurse",
       "salary": "",
-      "experience": "2 years",
-      "qualification": "BA/BSc/HND",
+      "experience": "Minimum of 2 years",
+      "qualification": "bsc",
       "requirements": [
         "Minimum of 2 years of relevant working experience.",
         "Must be skilled in providing quality maternal and newborn care.",
@@ -48,13 +275,146 @@
       ],
       "responsibilities": [],
       "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "January 21, 2027",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://jobsinnigeria.careers/jobs/experienced-midwife-borat-clinic-maternity-centre/",
+      "_source": "jobsinnigeria"
+    },
+    {
+      "job_title": "Medical Physics Intern",
+      "company": "NSIA-LUTH Cancer Center (NLCC)",
+      "location": "Lagos, Nigeria",
+      "job_type": "Internship",
+      "job_category": "Other",
+      "salary": "",
+      "experience": "",
+      "qualification": "bsc",
+      "requirements": [
+        "Master’s degree in Medical Physics",
+        "Proficiency in the use of Microsoft Office Suite (Word, Excel, PowerPoint)",
+        "Excellent communication, interpersonal, and organizational skills",
+        "Knowledge of radiation safety, radiotherapy, and imaging technology is preferred",
+        "Ability to work in a team and to a deadline with minimal supervision",
+        "Must reside in Lagos State."
+      ],
+      "responsibilities": [
+        "Working with the Medical Physics team",
+        "Participating in various activities relating to radiation treatment, radiological protection, and healthcare technology management."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "January 11, 2027",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://jobsinnigeria.careers/jobs/medical-physics-intern-nsia-luth-cancer-center-nlcc-2/",
+      "_source": "jobsinnigeria"
+    },
+    {
+      "job_title": "Registered Nurse",
+      "company": "King Solomon Hospital",
+      "location": "Anthony Village, Lagos, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "",
+      "qualification": "bsc",
+      "requirements": [
+        "Must be female",
+        "Must be registered with a practicing license",
+        "Living close to Anthony Village Lagos preferred"
+      ],
+      "responsibilities": [
+        "Registered nurse needed at a hospital in Anthony Village Lagos"
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "January 21, 2027",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://jobsinnigeria.careers/jobs/registered-nurse-king-solomon-hospital-2/",
+      "_source": "jobsinnigeria"
+    },
+    {
+      "job_title": "Technical Officer – Integrated Service Delivery (Malaria)",
+      "company": "Excellence Community Education Welfare Scheme Ltd/Gte (ECEWS)",
+      "location": "Cross River, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Public Health",
+      "salary": "",
+      "experience": "4 years",
+      "qualification": "BSc",
+      "requirements": [
+        "BA/BSc/HND",
+        "At least 4 years of experience in health program implementation, including hands-on malaria programming.",
+        "Experience on donor-funded projects is preferred.",
+        "Good knowledge of national malaria guidelines, including case management and malaria in pregnancy.",
+        "Good understanding of integrated HIV, TB, malaria and MNCH service delivery.",
+        "Working knowledge of malaria data tools and NHMIS/DHIS2 reporting.",
+        "Strong communication, mentoring and facilitation skills."
+      ],
+      "responsibilities": [
+        "Support the implementation of malaria prevention, diagnosis and treatment services at state, facility and community levels, integrated with HIV, TB and MNCH care.",
+        "Provide routine supportive supervision and mentoring to facility and community teams on malaria case management, in line with national guidelines.",
+        "Strengthen malaria in pregnancy services within ANC, including IPTp uptake, distribution of insecticide-treated nets, and case management for pregnant women.",
+        "Support integration at the point of care, including malaria testing for febrile clients in HIV, TB, ANC and child health clinics, with linkage to other services as needed.",
+        "Support the use of national malaria guidelines, SOPs, job aids and quality improvement tools, including quality assurance for RDTs and microscopy.",
+        "Track facility-level malaria data (testing, confirmed cases, treatment, IPTp), support data validation and timely NHMIS/DHIS2 reporting, and use the findings to close performance gaps.",
+        "Monitor stock levels of RDTs, ACTs, SP and nets, and work with facility and state logistics teams to prevent stock-outs and wastage.",
+        "Build the capacity of facility and community health workers through training, on-the-job mentoring and follow-up.",
+        "Work with the State Malaria Elimination Programme, LGA malaria focal persons and other partners on planning, joint supervision and review meetings."
+      ],
+      "how_to_apply": [
         "Apply via the Apply Now button for full details."
       ],
       "date_posted": "2027-01-01",
       "deadline": "",
       "contact_email": "",
       "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/experienced-midwife-borat-clinic-and-maternity-centre",
+      "apply_url": "https://www.myjobmag.com/job/technical-officer-integrated-service-delivery-malaria-excellence-community-education-welfare-scheme-ltd-gte-ecews",
+      "_source": "myjobmag"
+    },
+    {
+      "job_title": "Senior Technical Officer – Malaria",
+      "company": "Excellence Community Education Welfare Scheme Ltd/Gte (ECEWS)",
+      "location": "Cross River, Nigeria",
+      "job_type": "Full Time",
+      "job_category": "Public Health",
+      "salary": "",
+      "experience": "7 years",
+      "qualification": "BSc",
+      "requirements": [
+        "A first degree in Medicine, Public Health, or a related health field.",
+        "At least seven (7) years of experience in malaria programming, with experience on USG-funded projects preferred.",
+        "Strong knowledge of national malaria guidelines.",
+        "Strong supervisory and mentoring skills."
+      ],
+      "responsibilities": [
+        "Provide technical support for the implementation of malaria interventions at state and facility levels.",
+        "Support facility and community teams in delivering quality malaria case management services.",
+        "Conduct routine supportive supervision on malaria diagnosis and treatment protocols.",
+        "Support the use of malaria surveillance data for program monitoring.",
+        "Deliver against the approved GHSD milestone plan and quarterly performance targets, integrating services across the HIV, TB, malaria, and MNCH platform and progressively transferring functions to Government of Nigeria ownership.",
+        "Assist in building the capacity of health workers on malaria case management."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2027-01-01",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.myjobmag.com/job/senior-technical-officer-malaria-excellence-community-education-welfare-scheme-ltd-gte-ecews-1",
       "_source": "myjobmag"
     },
     {
@@ -310,66 +670,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1012605/senior-optometrist-at-mikano-international-limited.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Medical Physics Intern",
-      "company": "NSIA-LUTH Cancer Center (NLCC)",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "0 - 2 years",
-      "qualification": "MBA/MSc/MA",
-      "requirements": [
-        "Master's degree in Medical Physics",
-        "Proficiency in the use of Microsoft Office Suite (Word, Excel, PowerPoint)",
-        "Ability to pay attention to details and maintain accurate records",
-        "Excellent communication, interpersonal, and organizational skills",
-        "Knowledge of radiation safety, radiotherapy, and imaging technology is preferred, though not mandatory.",
-        "Ability to work in a team and to a deadline with minimal supervision",
-        "Must reside in Lagos State."
-      ],
-      "responsibilities": [
-        "Work with the Medical Physics team",
-        "Participate in various activities relating to radiation treatment, radiological protection, imaging, and healthcare technology management."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-31",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/medical-physics-intern-nsia-luth-cancer-center-nlcc-5",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Registered Nurse",
-      "company": "King Solomon Hospital",
-      "location": "Anthony Village, Lagos, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "2 - 5 years",
-      "qualification": "OND",
-      "requirements": [
-        "Must be female",
-        "Must be registered with a practicing license",
-        "Living close to Anthony Village Lagos preferred",
-        "Areas such as Ogudu, Ojota, Shomolu, Gbagada, Ilupeju, Bariga preferred"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-12-31",
-      "deadline": "",
-      "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/registered-nurse-king-solomon-hospital-8",
-      "_source": "myjobmag"
     },
     {
       "job_title": "Clinical Training and Mentoring Officer (CTMO)",
@@ -2458,160 +2758,6 @@
       "_source": "myjobmag"
     },
     {
-      "job_title": "Nursing Tutor",
-      "company": "Federal Medical Centre, Misau",
-      "location": "Bauchi, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "BNSC with NYSC or exemption",
-        "Post-Basic Qualification",
-        "RN or RM or equivalent qualification",
-        "Registration with the Nursing and Midwifery Council of Nigeria (NMCN)"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/nursing-tutor-federal-medical-centre-misau",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Staff Nurse/Midwife",
-      "company": "Federal Medical Centre, Misau",
-      "location": "Bauchi, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "BNSC with NYSC or exemption",
-        "Post-Basic Qualification",
-        "RN or RM or equivalent qualification",
-        "Registration with the Nursing and Midwifery Council of Nigeria (NMCN)"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/staff-nurse-midwife-federal-medical-centre-misau",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Nursing Officer II",
-      "company": "Federal Medical Centre, Misau",
-      "location": "Bauchi, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "BNSC with NYSC or be exempted",
-        "Post-Basic Qualification",
-        "RN or RM or equivalent qualification",
-        "registration with the Nursing and Midwifery Council of Nigeria (NMCN)"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/nursing-officer-ii-federal-medical-centre-misau",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Nursing Officer I",
-      "company": "Federal Medical Centre, Misau",
-      "location": "Bauchi, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "BNSC with NYSC or exemption",
-        "Post-Basic Qualification",
-        "RN or RM or equivalent qualification",
-        "Registration with the Nursing and Midwifery Council of Nigeria (NMCN)"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/nursing-officer-i-federal-medical-centre-misau",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Senior Nursing Officer",
-      "company": "Federal Medical Centre, Misau",
-      "location": "Bauchi, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "Location",
-      "qualification": "BSc",
-      "requirements": [
-        "BNSC with NYSC or be exempted",
-        "Post-Basic Qualification",
-        "RN or RM or equivalent qualification",
-        "Registration with the Nursing and Midwifery Council of Nigeria (NMCN)"
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/senior-nursing-officer-federal-medical-centre-misau",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Dental Officer",
-      "company": "Federal Medical Centre, Misau",
-      "location": "Bauchi, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Dentist",
-      "salary": "",
-      "experience": "",
-      "qualification": "BSc",
-      "requirements": [
-        "Candidates must possess a degree in Dental Surgery obtained from a recognised university, including full registration and practising licence from the Medical and Dental Council of Nigeria (MDCN).",
-        "They must have completed NYSC or be exempted from it."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/dental-officer-federal-medical-centre-misau",
-      "_source": "myjobmag"
-    },
-    {
       "job_title": "Security Officer",
       "company": "Abuja Clinics",
       "location": "Abuja, Nigeria",
@@ -2636,43 +2782,6 @@
       "contact_email": "Email the address shown on the original listing (email is protected on some sites).",
       "contact_phone": "",
       "apply_url": "https://www.myjobmag.com/job/security-officer-abuja-clinics-15",
-      "_source": "myjobmag"
-    },
-    {
-      "job_title": "Accountant",
-      "company": "Pyramids Diagnostics Services",
-      "location": "Port Harcourt, Rivers, Nigeria",
-      "job_type": "Full Time",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "5 years",
-      "qualification": "BSc",
-      "requirements": [
-        "Bachelor’s Degree/HND in Accounting, Finance, or related field.",
-        "ICAN student in Skills Level or part qualification will be an advantage",
-        "Minimum of 5 years accounting experience.",
-        "Experience managing customer, supplier accounts and payments.",
-        "Good knowledge of tax and audit preparation."
-      ],
-      "responsibilities": [
-        "Manage daily accounting operations, financial records, and reconciliations.",
-        "Maintain accurate records of income, expenses, purchases, sales and other business transactions.",
-        "Prepare and issue invoices to clients.",
-        "Manage customer accounts, sales invoices, receivables, credit sales, and outstanding payments among clients and vendors.",
-        "Handle tax compliance, including VAT and CIT, and maintain proper tax records of tax filings, payments, receipts and certificates.",
-        "Manage supplier accounts, invoices, and payment records.",
-        "Monitor inventory, stock movements and stock variances.",
-        "Prepare monthly management accounts and other financial reports.",
-        "Support audits and maintain proper financial documentation and controls."
-      ],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-30",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.myjobmag.com/job/accountant-pyramids-diagnostics-services-2",
       "_source": "myjobmag"
     },
     {
@@ -6044,27 +6153,6 @@
       "_source": "hotnigerianjobs"
     },
     {
-      "job_title": "Female nurse assistant",
-      "company": "TSA",
-      "location": "Ikeja, Lagos, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Nurse",
-      "salary": "NGN90,000 - NGN100,000 / monthly",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-21",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/female-nurse-assistant-2678",
-      "_source": "medlocum"
-    },
-    {
       "job_title": "Radiographer",
       "company": "Workbox Hub LTD",
       "location": "Egbegda, Lagos, Nigeria",
@@ -6679,90 +6767,6 @@
       "_source": "medlocum"
     },
     {
-      "job_title": "Nutrition Specialist",
-      "company": "United Nations International Children's Emergency Fund (UNICEF)",
-      "location": "Abuja, FCT, Nigeria",
-      "job_type": "Temporary",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-18",
-      "deadline": "2026-12-28",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/nutrition-specialist-2661",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "First Aid and Prehospital Emergency Care Officer",
-      "company": "The International Committee of the Red Cross (ICRC)",
-      "location": "Abuja, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Allied Health",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-18",
-      "deadline": "2026-12-27",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/first-aid-and-prehospital-emergency-care-officer-2660",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Medical Officer",
-      "company": "St. Camillus Catholic Hospital & College of Nursing Sciences",
-      "location": "Uromi, Edo, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-18",
-      "deadline": "2027-01-15",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/medical-officer-2659",
-      "_source": "medlocum"
-    },
-    {
-      "job_title": "Medical Officer",
-      "company": "Invealth Partners Limited",
-      "location": "Port Harcourt, Rivers, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "",
-      "requirements": [],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Apply via the Apply Now button for full details."
-      ],
-      "date_posted": "2026-12-18",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medlocumjobs.com/jobs/medical-officer-2658",
-      "_source": "medlocum"
-    },
-    {
       "job_title": "SC Medical Doctor",
       "company": "International Rescue Committee (IRC)",
       "location": "Nigeria",
@@ -6791,6 +6795,42 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://jobsinnigeria.careers/jobs/sc-medical-doctor-international-rescue-committee-irc/",
+      "_source": "jobsinnigeria"
+    },
+    {
+      "job_title": "Medical Officer",
+      "company": "St. Camillus Catholic Hospital & College of Nursing Sciences",
+      "location": "Uromi, Edo, Nigeria",
+      "job_type": "Full-Time",
+      "job_category": "Doctor",
+      "salary": "is very attractive and commensurate with experience and qualifications.",
+      "experience": "",
+      "qualification": "bsc",
+      "requirements": [
+        "MBBS / MBChB or equivalent medical degree from a recognized university.",
+        "Full registration with the Medical and Dental Council of Nigeria (MDCN) with a current, valid practicing license.",
+        "Completion of NYSC (or valid exemption certificate).",
+        "Strong clinical judgment, communication skills, and empathy toward patients.",
+        "Ability to work effectively both independently and within a multidisciplinary team."
+      ],
+      "responsibilities": [
+        "Conduct patient consultations, physical examinations, and accurate clinical diagnoses.",
+        "Develop and implement appropriate treatment and care plans for outpatients and inpatients.",
+        "Manage medical emergencies, routine ward rounds, and minor surgical procedures as required.",
+        "Order and interpret laboratory investigations and diagnostic imaging.",
+        "Maintain accurate, confidential, and up-to-date patient medical records.",
+        "Collaborate with nurses, pharmacists, laboratory staff, and specialists to ensure seamless patient care.",
+        "Participate in call duty rosters and hospital quality-improvement or community outreach activities."
+      ],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites).",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-12-18",
+      "deadline": "January 15, 2027",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://jobsinnigeria.careers/jobs/medical-officer-st-camillus-catholic-hospital-college-nursing-sciences/",
       "_source": "jobsinnigeria"
     },
     {
@@ -7173,6 +7213,43 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009243/pharmacy-assistant-at-elizabeth-maddeux-limited.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Medical Officer",
+      "company": "Invealth Partners Limited",
+      "location": "Port Harcourt, Rivers, Nigeria",
+      "job_type": "",
+      "job_category": "Doctor",
+      "salary": "Paid Leave",
+      "experience": "preferred",
+      "qualification": "rn",
+      "requirements": [
+        "Medical degree (MBBS or equivalent)",
+        "Valid medical license to practice in Nigeria",
+        "Completion of NYSC program with a discharge certificate",
+        "A minimum of 1–2 years of post-NYSC experience preferred"
+      ],
+      "responsibilities": [
+        "Conduct Comprehensive Evaluations: Perform initial assessments of patients, including taking medical histories and conducting physical examinations to identify health issues.",
+        "Develop and Implement Treatment Plans: Create and execute treatment plans based on patient assessments, ensuring adherence to clinical guidelines.",
+        "Administer Medications and Treatments: Prescribe and administer medications as necessary, monitoring patient responses and adjusting treatments accordingly.",
+        "Monitor Patient Health: Regularly assess patient progress and outcomes, documenting findings in medical records to ensure continuity of care.",
+        "Assess Surgical Candidates: Evaluate patients who require surgical procedures, ensuring they meet the necessary health criteria.",
+        "Educate Patients on Procedures: Provide information to patients about upcoming surgeries, including preparation steps and potential risks.",
+        "Assist in Surgical Procedures: Support surgical teams by providing assistance during operations, such as managing instruments and monitoring vital signs.",
+        "Maintain Sterile Environment: Help ensure that all surgical procedures are conducted in a sterile environment to minimize the risk of infection.",
+        "Monitor Recovery Post-Surgery: Observe patients recovering from surgery, managing pain levels and monitoring for complications.",
+        "Provide Discharge Instructions: Educate patients on post-operative care requirements, including medication regimens and activity restrictions."
+      ],
+      "how_to_apply": [
+        "Apply via the Apply Now button for full details."
+      ],
+      "date_posted": "2026-12-17",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/1009665/medical-officer-at-invealth-partners-limited.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -17416,54 +17493,6 @@
       "_source": "jobsinnigeria"
     },
     {
-      "job_title": "Nurse",
-      "company": "Everkind Healthcare",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "",
-      "qualification": "bsc",
-      "requirements": [
-        "Interested candidates should possess a relevant qualification."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://jobsinnigeria.careers/jobs/nurses-everkind-healthcare/",
-      "_source": "jobsinnigeria"
-    },
-    {
-      "job_title": "Medical Doctor",
-      "company": "Everkind Healthcare",
-      "location": "Lagos, Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "",
-      "qualification": "bsc",
-      "requirements": [
-        "Relevant qualification and experience."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-17",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://jobsinnigeria.careers/jobs/medical-doctor-everkind-healthcare/",
-      "_source": "jobsinnigeria"
-    },
-    {
       "job_title": "Superintendent Pharmacist",
       "company": "RxAll (Kwara & Oyo)",
       "location": "Ibadan, Oyo and Ilorin, Kwara, Nigeria",
@@ -17543,6 +17572,54 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/992661/senior-medical-officer-practice-manager-hifu-women.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Medical Doctor",
+      "company": "Everkind Healthcare",
+      "location": "Lagos, Nigeria",
+      "job_type": "remote",
+      "job_category": "Doctor",
+      "salary": "",
+      "experience": "",
+      "qualification": "rn",
+      "requirements": [
+        "Interested candidates should possess a relevant qualification and experience."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-17",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/992373/medical-doctor-at-everkind-healthcare.html",
+      "_source": "hotnigerianjobs"
+    },
+    {
+      "job_title": "Nurse",
+      "company": "Everkind Healthcare",
+      "location": "Lagos, Nigeria",
+      "job_type": "remote",
+      "job_category": "Nurse",
+      "salary": "",
+      "experience": "",
+      "qualification": "rn",
+      "requirements": [
+        "Interested candidates should possess a relevant qualification."
+      ],
+      "responsibilities": [],
+      "how_to_apply": [
+        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
+        "Click Apply Now for full details."
+      ],
+      "date_posted": "2026-11-17",
+      "deadline": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/992381/nurses-at-everkind-healthcare.html",
       "_source": "hotnigerianjobs"
     },
     {
@@ -17808,60 +17885,6 @@
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/992354/health-informatician-officer-at-ehealth4everyone.html",
       "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Senior Medical Officer",
-      "company": "Synapse Services",
-      "location": "Nigeria",
-      "job_type": "Full-Time",
-      "job_category": "Doctor",
-      "salary": "",
-      "experience": "Minimum of 2 years’ post-NYSC experience in Clinical care and patient management.",
-      "qualification": "bsc",
-      "requirements": [
-        "Bachelor of Medicine, Bachelor of Surgery",
-        "Evidence of completion of NYSC /Exemption.",
-        "Up-to-date MDCN licence",
-        "Experience in non-clinical settings that demonstrates exposure to other industries is desirable.",
-        "Strong interest in mental health and Addictions is a pre-requisite for this role",
-        "Relevant experience in mental health is an advantage",
-        "Having or in the Process of obtaining a GMC(General Medical Council) registration is an added advantage."
-      ],
-      "responsibilities": [
-        "Be present and contactable within clinic premises at all times during work hours except when on other official duties.",
-        "To carry out a physical examination on all patients before admission according to the Synapse Services.",
-        "To maintain individual contact with patients, carrying out ward rounds and other duties detailed by the Consultant.",
-        "To update clinical notes on all patients according to best practice for record-keeping.",
-        "To ensure that on admission, patient’s diagnosis in line with ICD is documented on EMR and explained to the patient and Family.",
-        "Ensure that leaflets explaining diagnosis, medication and its effects are given to patient, explained and documented. Follow up that of Consultants, explain the diagnosis to patient and document it.",
-        "To respond promptly to the request of all clinical staff (Consultants, other doctors and nurses) to see patients within the clinic and to advice or start any treatment as indicated.",
-        "Undertake specific medical procedures on patients within the clinic as requested by medical and nursing staff: cannulation, commencing i.v infusions, administration of i.v drugs, etc.",
-        "To type and file discharge summaries on all patients discharged from Synapse Services within 24 hours of discharge.",
-        "Must ensure every patient discharged from Synapse Services sees a doctor for follow up within 7 days post-discharge.",
-        "Run regular follow up clinics and encourage patient attendance.",
-        "Carry out home visits to review patients.",
-        "Lead a clinical team to pick up patients from the community for admission.",
-        "Partake in on-call duties.",
-        "Contribute to and be a part of Synapse Services Business Team.",
-        "Be part of the team that makes contact with Organizations to seek clients for Synapse Services.",
-        "Carry out presentations at clinical meetings in various hospitals to inform them of our clinical services.",
-        "To examine a sick/injured member of clinic staff and offer appropriate advice in respect of treatment.",
-        "Liaise regularly with Service Manager to discuss service improvement.",
-        "Carry out regular teaching sessions directed at Nurses, Support Workers and Psychologists.",
-        "Be a part of interview panels during staff recruitment.",
-        "Be a member of Synapse Services Middle management committee and attend line Management meetings.",
-        "Be a co-chair for Educational meetings."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites).",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-16",
-      "deadline": "December 5, 2026",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://jobsinnigeria.careers/jobs/senior-medical-officer-synapse-services/",
-      "_source": "jobsinnigeria"
     },
     {
       "job_title": "Medical Doctor",
@@ -22692,97 +22715,6 @@
       "contact_email": "",
       "contact_phone": "",
       "apply_url": "https://www.hotnigerianjobs.com/hotjobs/984939/hmo-billing-officer-at-danferd-specialist-clinics.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Medical Radiographer",
-      "company": "St. Dominic Catholic Hospital",
-      "location": "Ibadan, Oyo",
-      "job_type": "Full-time",
-      "job_category": "Allied Health",
-      "salary": "N4,200,000 - N5,400,000 / Annum",
-      "experience": "1 - 8years",
-      "qualification": "BSc in Radiography / Medical Radiography",
-      "requirements": [
-        "BSc in Radiography / Medical Radiography (B.MR) with current practising license",
-        "1 - 8 years of experience"
-      ],
-      "responsibilities": [
-        "Perform high-quality diagnostic X-ray and CT scan procedures."
-      ],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-02",
-      "deadline": "2026-11-30",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://medicalworldnigeria.com/post/Medical-Radiographer-at-St-Dominic-Catholic-Hospital?pid=78637",
-      "_source": "medicalworldnigeria"
-    },
-    {
-      "job_title": "Health Coach (Registered Nurse)",
-      "company": "mDoc Healthcare",
-      "location": "Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Nurse",
-      "salary": "",
-      "experience": "2",
-      "qualification": "Degree",
-      "requirements": [
-        "Minimum of 2 years of experience working as a Registered Nurse or CHEW in health promotion, chronic illness management preferred.",
-        "Degree in Nursing, Psychology, counseling, health education, exercise science, nutrition and dietetics, etc., are preferred.",
-        "Basic Life Support skills are desirable.",
-        "Excellent verbal and written communication skills."
-      ],
-      "responsibilities": [],
-      "how_to_apply": [
-        "Email the address shown on the original listing (email is protected on some sites). Subject: Use the job title as the subject.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-02",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/984453/health-coach-registered-nurse-at-mdoc-healthcare.html",
-      "_source": "hotnigerianjobs"
-    },
-    {
-      "job_title": "Cardiovascular Disease (CVD) Delegate",
-      "company": "Shalina Healthcare",
-      "location": "Lagos, Nigeria",
-      "job_type": "",
-      "job_category": "Other",
-      "salary": "",
-      "experience": "3 years",
-      "qualification": "B.Sc",
-      "requirements": [
-        "B.Sc/HND/ B. Pharm in Pure Science and Pharmacy",
-        "Good communication and presentation skills",
-        "Aggressive and good leadership",
-        "Interpersonal skills",
-        "Good man management skills."
-      ],
-      "responsibilities": [
-        "Achievement of the sales budget for the assigned products within the territory",
-        "Calling on doctors and pharmacies in the assigned territory",
-        "Promotion of the ethical products to healthcare professionals",
-        "Implementation of the marketing activities",
-        "Direct institutional orders & collections",
-        "Provide feedback on response to brand communication",
-        "Providing market feedback on competition and competitor activities",
-        "Provide input in developing pricing."
-      ],
-      "how_to_apply": [
-        "Submit your application through the employer’s online recruitment portal.",
-        "Click Apply Now for full details."
-      ],
-      "date_posted": "2026-11-02",
-      "deadline": "",
-      "contact_email": "",
-      "contact_phone": "",
-      "apply_url": "https://www.hotnigerianjobs.com/hotjobs/983834/cardiovascular-disease-cvd-delegate-at-shalina-hea.html",
       "_source": "hotnigerianjobs"
     }
   ]
